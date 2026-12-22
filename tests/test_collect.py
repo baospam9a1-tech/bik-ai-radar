@@ -58,6 +58,8 @@ class Curated(unittest.TestCase):
             self.assertTrue(1 <= len(x['media']) <= 3 and all(m['by'] and m['cap'] for m in x['media']), x['id'])
             self.assertTrue(all(s['u'].startswith('https://') for s in x['sources']), x['id'])
         ids = [x['id'] for x in j['curated']['items'] + j['curated']['cases']]; self.assertEqual(len(ids), len(set(ids)))
+        G = c_load(D, 'guides.json')['items']; self.assertEqual(set(G), {x['id'] for x in j['curated']['items']})
+        for i, g in G.items(): self.assertTrue(len(g['steps']) >= 4 and g['need'] and g['prompt'] and g['errors'] and g['src'].startswith('https://'), i)
         for g in j['compare']['groups']: self.assertTrue(g['source'].startswith('https://') and g['note'])
         for w in j['workflows']['items']: self.assertTrue(w['sources'] and w['steps'] and w['limit'], w['id'])
 

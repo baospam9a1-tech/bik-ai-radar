@@ -9,22 +9,21 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@350..650&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">Tới nội dung</a>
 <header class="top">
-  <button id="menu" class="icon-btn" aria-label="Mở danh mục" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  <a class="brand" href="#/"><img src="icon.svg" alt="" width="28" height="28"><span>BIK AI Radar</span></a>
-  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><input id="q" type="search" placeholder="Tìm model, tính năng, công cụ" aria-label="Tìm toàn trang"></label>
+  <a class="brand" href="#/"><img src="icon.svg" alt="" width="30" height="30"><span>BIK AI Radar</span></a>
+  <nav id="tabs" aria-label="Mục chính"></nav>
+  <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg><input id="q" type="search" placeholder="Tìm kiếm" aria-label="Tìm toàn trang"></label>
   <button id="theme" class="icon-btn" aria-label="Đổi nền sáng tối"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 0 0 0-16z" class="fill"/></svg></button>
+  <button id="menu" class="icon-btn" aria-label="Mở tất cả mục" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
 </header>
-<div class="shell">
-  <nav id="nav" aria-label="Danh mục"></nav>
-  <main id="main" tabindex="-1"><p class="empty">Đang tải dữ liệu…</p></main>
-</div>
+<nav id="nav" aria-label="Tất cả mục"></nav>
+<main id="main" tabindex="-1"><p class="empty">Đang tải dữ liệu…</p></main>
 <dialog id="box" aria-label="Xem ảnh lớn"><button class="icon-btn close" aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><img alt=""><p></p></dialog>
 <div id="toast" role="status" aria-live="polite"></div>
 <noscript>Trang này cần bật JavaScript.</noscript>
