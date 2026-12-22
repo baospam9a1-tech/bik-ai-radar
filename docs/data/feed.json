@@ -1781,7 +1781,7 @@
    "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-uubsvwg8tza",
@@ -2471,7 +2471,7 @@
    "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-wt4nbxs9hm8",
@@ -2898,7 +2898,7 @@
    "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "simonwillison-net-2026-dec-15-datasette-agent-sandbox",
@@ -2917,7 +2917,7 @@
    "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-rji-xieb9v8",
@@ -3370,7 +3370,7 @@
    "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client…",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-pg61rxsb-sk",
@@ -3561,7 +3561,7 @@
    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-660frljusbm",
@@ -3841,7 +3841,7 @@
    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "bfl-ai-blog-black-forest-labs-acquires-mimic-robotics",
@@ -4433,8 +4433,11 @@
    ],
    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
    "image": "",
-   "video": null,
-   "tries": 1
+   "video": {
+    "type": "mp4",
+    "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/FRa_vkmnYG_Xo-Bv/blog__antigravity_science__figure__04.mp4"
+   },
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-bok4ltxjghc",
@@ -4492,7 +4495,7 @@
    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "blog-comfy-org-p-comfy-desktop-becomes-your-front",
@@ -4526,7 +4529,8 @@
    ],
    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   }
  ]
 }
