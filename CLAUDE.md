@@ -4,6 +4,7 @@
 - Viết bài mới: chỉ sửa `docs/data/curated.json`, đủ trường như bài có sẵn. Mở trang gốc kiểm trước, không viết theo kết quả tìm kiếm. Số liệu nào cũng phải có nguồn, không có thì bỏ trống. Ghi rõ lời quảng bá và demo của chính hãng.
 - Bài mới nào cũng phải có hướng dẫn từng bước trong `docs/data/guides.json` (cùng id), viết theo tài liệu gốc.
 - `docs/data/hubs.json` (Claude, ChatGPT, Higgsfield, Magnific) và `docs/data/academy.json` viết tay. Giá và credit lấy từ trang giá gốc của hãng, sửa xong đổi ngày `checked`. Mỗi công cụ phải có bước làm và link hướng dẫn. Chạy `python -m unittest discover -s tests` trước khi đăng.
+- Case trong `curated.json` có `short` (tên ngắn) và `frame` (khung hình YouTube sạch chữ, dạng `id/maxres1` tới `maxres3`) cho khu cắt chéo ở trang chủ.
 - Media: 1 tới 3 ảnh hoặc video thật từ nguồn, ghi tác giả. Không dùng ảnh minh hoạ tự tạo.
 - `featured` 1, 2, 3 là ba tin đầu trang Hôm nay: thêm tin mới thì hạ tin cũ. Đổi `updated`.
 - Không sửa tay `feed.json`, `status.json`. Trước khi sửa thì `git pull` vì bot commit mỗi ngày.
