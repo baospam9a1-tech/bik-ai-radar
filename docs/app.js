@@ -114,7 +114,7 @@ const P={
   sec('Học bốn nền tảng chính',laps(),MORE('academy'))+
   sec('Mới từ các hãng',`<div class="flow" tabindex="0" role="region" aria-label="Mới từ các hãng, dùng phím trái phải để lướt">${quick.map(mini).join('')}</div>`,MORE('moi'))+
   sec('Thử ngay hôm nay',doors(c.filter(x=>!top.includes(x)).sort((a,b)=>!!b.frame-!!a.frame).map(asHow)),MORE('cachdung'))+
-  sec('Creator đang dùng ra sao',comic(D.curated.cases.slice(0,4)),MORE('creator'))+`<footer class="end"><div class="big" aria-hidden="true"><div class="ship"><img src="bk-lon.webp" alt="" loading="lazy" width="970" height="1020"><i></i></div><img class="ref" src="bk-nuoc.webp" alt="" loading="lazy" width="727" height="474"></div><p class="mark">BIK AI Radar</p><div><p>Đọc được ${D.status.ok}/${D.status.total} nguồn, cập nhật ${ago(l)}. Tự chạy mỗi sáng và chiều.</p><div class="btns"><button class="btn" data-reload>Tải lại dữ liệu</button><a class="btn" href="${REPO}/actions/workflows/update.yml" target="_blank" rel="noopener">Cập nhật ngay</a></div></div></footer>`},
+  sec('Creator đang dùng ra sao',comic(D.curated.cases.slice(0,4)),MORE('creator'))+`<footer class="end"><canvas class="sea" aria-hidden="true"></canvas><p class="mark">BIK AI Radar</p><div><p>Đọc được ${D.status.ok}/${D.status.total} nguồn, cập nhật ${ago(l)}. Tự chạy mỗi sáng và chiều.</p><div class="btns"><button class="btn" data-reload>Tải lại dữ liệu</button><a class="btn" href="${REPO}/actions/workflows/update.yml" target="_blank" rel="noopener">Cập nhật ngay</a></div></div></footer>`},
  moi(){return head('Tất cả tin mới','Bài đã phân tích nằm trên, tin máy tự gom nằm dưới. Tin tự gom giữ tiêu đề gốc tiếng Anh.')+filters()+'<div id="list"></div>'},
  cachdung(){return head('Cách dùng từng tính năng','Từng bước cụ thể: cần gì, bấm vào đâu, lời nhắc mẫu và lỗi hay gặp.')+roster(D.curated.items.map(asHow))+sec('Quy trình ghép nhiều công cụ',wfs(),MORE('workflow'))},
  sosanh(){const g=D.compare.groups,q=new URLSearchParams(location.hash.split('?')[1]),k=g.find(x=>x.id===q.get('nhom'))||g[0];let pick=(q.get('m')||'').split(',').filter(Boolean).map(Number).filter(i=>k.models[i]);if(pick.length<2)pick=k.models.map((_,i)=>i).slice(0,Math.min(3,k.models.length));
@@ -173,7 +173,7 @@ function search(q){const ht=hubs().flatMap(h=>h.tools.map(t=>[t,h])),k=q.toLower
  return head(`Kết quả cho "${esc(q)}"`,`${c.length+s.length+w.length+f.length+tt.length+ll.length} mục`)+(ll.length?sec('Bài học',`<div class="lessons">${ll.map(([l,a])=>lessonRow(a,l,a.lessons.indexOf(l))).join('')}</div>`):'')+(tt.length?sec('Công cụ AI',`<div class="tools">${tt.map(([t,h])=>tool(t,h)).join('')}</div>`):'')+(c.length?doors(c.map(asBai)):'')+(s.length?sec('Creator',doors(s.map(asCase))):'')+(w.length?sec('Workflow',`<ul>${w.map(x=>`<li><a href="#/wf/${x.id}">${esc(x.title)}</a></li>`).join('')}</ul>`):'')+(f.length?sec('Tin tự gom',rows(f.slice(0,40))):'')+(c.length+s.length+w.length+f.length+tt.length+ll.length?'':'<p class="empty">Không tìm thấy. Thử tên model hoặc tên hãng, ví dụ "Kling" hoặc "Claude".</p>')}
 function bad(r){r.querySelectorAll('.media img,.screen img,.door img,.rp img,.dpic img,.peek img,.pn img').forEach(i=>{const f=()=>{const m=i.closest('.media');if(m){m.className='media none';m.textContent='Ảnh gốc không tải được'}else if(!i.closest('.screen')){i.closest('.peek')?.remove();i.remove()}};i.addEventListener('error',f,{once:true});if(i.src.includes('maxres'))i.addEventListener('load',()=>{if(i.naturalWidth<200)i.src=i.src.replace('maxres','hq')});if(i.complete&&!i.naturalWidth&&i.src)f()})}
 const setTheme=t=>{document.documentElement.dataset.theme=t;try{localStorage.setItem('radar.theme',t)}catch{}};
-const TABS=[['','Hôm nay'],['hang/claude','Claude'],['hang/chatgpt','ChatGPT'],['hang/higgsfield','Higgsfield'],['hang/magnific','Magnific'],['academy','Academy'],['congcu','Công cụ AI'],['cachdung','Cách dùng'],['moi','Tin mới'],['sosanh','So sánh']];
+const TABS=[['','Hôm nay'],['moi','Tin mới'],['*','Nền tảng'],['academy','Academy'],['congcu','Công cụ']];
 const fit=()=>document.documentElement.style.setProperty('--vw',document.documentElement.clientWidth+'px');addEventListener('resize',fit);
 const over=()=>{fit();const s=$('.stage');document.body.classList.toggle('over',!!s&&scrollY<120)};addEventListener('scroll',over,{passive:true});
 // chu dong: moi tieu de mot kieu
@@ -189,7 +189,7 @@ function split(h,kind){if(!h||h.dataset.fx||calm)return;h.dataset.fx=kind;const 
 function hold(f){if(f.dataset.held)return;f.dataset.held=1;const c=[...f.querySelectorAll('i')],z=parseFloat(getComputedStyle(f).fontSize),w=c.map(x=>x.offsetWidth/z);c.forEach((x,i)=>x.style.width=(w[i]+.003).toFixed(3)+'em')}
 function decode(f){hold(f);const c=[...f.querySelectorAll('i')],real=c.map(x=>x.textContent),G='AEKMNRSTXZ0123456789/+=<>#';const t0=performance.now();
   const go=n=>{const t=n-t0;let run=false;c.forEach((x,i)=>{const end=260+i*42;if(t<end){run=true;x.textContent=t<i*16?'':G[Math.random()*G.length|0];x.classList.add('code')}else if(x.classList.contains('code')){x.textContent=real[i];x.classList.remove('code')}});if(run&&f.isConnected)setTimeout(()=>requestAnimationFrame(go),34);else c.forEach((x,i)=>{x.textContent=real[i];x.classList.remove('code')})};requestAnimationFrame(go)}
-function fx(root,sceneNo){root.querySelectorAll('.pn h3 a,.lap h3 a,.dpic h2,.ro b,.day'+(calm?',h1,.sec h2,.dopen b,.mark':'')).forEach(mix);if(calm)return;
+function fx(root,sceneNo){const sl=root.querySelector('.sea');if(sl)import('./bien.js').then(m=>m.sea(sl,calm)).catch(()=>{});root.querySelectorAll('.pn h3 a,.lap h3 a,.dpic h2,.ro b,.day'+(calm?',h1,.sec h2,.dopen b,.mark':'')).forEach(mix);if(calm)return;
   root.querySelectorAll('.say h2,.say h1').forEach(h=>split(h,KIND[sceneNo===undefined?turn++%5:(sceneNo+3)%5]));
   root.querySelectorAll('.head h1,.article>h1,.sec h2,.more-h').forEach(h=>split(h,KIND[turn++%5]));
   root.querySelectorAll('.mark').forEach(h=>split(h,'drop'));root.querySelectorAll('.dopen b').forEach(h=>split(h,'door'))}
@@ -209,13 +209,13 @@ function render(keep){const h=location.hash.slice(2).split('?')[0],[p,...r]=h.sp
  else if(p==='wf')main.innerHTML=(x=D.workflows.items.find(i=>i.id===id))?wfView(x):lost();
  else main.innerHTML=(P[p]||lost)();
  drawList();bad(main);over();
- nav.innerHTML=NAV.map(([t,a])=>`<div><p>${t}</p>${a.map(([k,n,c])=>`<a href="#/${k}" ${!q&&(k===p||k===h)?'aria-current="page"':''}>${n}${c?`<span>${c()}</span>`:''}</a>`).join('')}</div>`).join('');
- $('#tabs').innerHTML=TABS.map(([k,n])=>`<a href="#/${k}" ${!q&&(k===p||k===h)?'aria-current="page"':''}>${ROLL(n)}</a>`).join('');
+ nav.innerHTML=NAV.map(([t,a])=>`<div><p>${t}</p>${a.map(([k,n,c])=>`<a href="#/${k}" ${!q&&(k===p||k===h)?'aria-current="page"':''}>${n}${c?`<span>${c()}</span>`:''}</a>`).join('')}</div>`).join('')+`<button class="doi" data-nen>${document.documentElement.dataset.theme==='light'?'Đổi sang nền tối':'Đổi sang nền sáng'}</button>`;
+ $('#tabs').innerHTML=TABS.map(([k,n])=>k==='*'?`<button data-mo aria-controls="nav" ${p==='hang'?'aria-current="page"':''}>${ROLL(n)}</button>`:`<a href="#/${k}" ${!q&&(k===p||k===h)?'aria-current="page"':''}>${ROLL(n)}</a>`).join('');
  document.title=($('h1',main)?.textContent||'')+' · BIK AI Radar';
  fx(main);
  if(!keep&&last!==h){scrollTo(0,0);if(last!==null&&!q)main.focus({preventScroll:true})}last=h}
 const lost=()=>head('Không thấy trang này')+'<p><a href="#/">Về trang Hôm nay</a></p>';
-function menu(o){nav.classList.toggle('open',o);$('#menu').setAttribute('aria-expanded',o)}
+function menu(o){nav.classList.toggle('open',o);document.documentElement.classList.toggle('mo',o);$('#menu').setAttribute('aria-expanded',o)}
 async function load(fresh){const g=async n=>{const r=await fetch(`data/${n}.json`,{cache:fresh?'reload':'no-cache'});if(!r.ok)throw Error(n);return r.json()};
  const n=['feed','curated','compare','workflows','status','guides','hubs','academy'],v=await Promise.all(n.map(g));D=Object.fromEntries(n.map((k,i)=>[k,v[i]]))}
 document.addEventListener('click',async e=>{const b=e.target.closest('button,a');if(!b)return;const d=b.dataset;
@@ -243,7 +243,7 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button,a')
  else if(b.classList.contains('close'))$('#box').close();
  if(b.matches('a[href^="#/"]')){menu(false);if($('#q').value){$('#q').value='';if(b.getAttribute('href')===location.hash)render()}}});
 $('#box').addEventListener('click',e=>{if(e.target.id==='box')e.target.close()});
-document.addEventListener('click',e=>{if(!e.target.closest('#nav,#menu'))menu(false)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-mo]'))return menu(!nav.classList.contains('open'));if(e.target.closest('[data-nen]')){$('#theme').click();e.target.textContent=document.documentElement.dataset.theme==='light'?'Đổi sang nền tối':'Đổi sang nền sáng';return}if(!e.target.closest('#nav a,#menu,#theme')&&(!e.target.closest('#nav')||e.target===nav))menu(false)});
 for(const[t,go]of[['pointerover',1],['pointerout',0]])document.addEventListener(t,e=>{const v=e.target.closest?.('.tile,.strip button,.door,.ro,.dpic')?.querySelector('[data-hover]');if(!v||calm||e.pointerType==='touch')return;if(go)v.play().catch(()=>{});else if(!e.relatedTarget||!v.closest('.tile,button,.door,.ro,.dpic').contains(e.relatedTarget))v.pause()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 document.addEventListener('change',e=>{const k=e.target.dataset.f;if(k){F[k]=e.target.value;drawList.n=40;drawList()}});

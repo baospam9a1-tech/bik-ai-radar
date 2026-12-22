@@ -11,6 +11,7 @@
 - Không đưa tên dự án, email hay thông tin công ty vào repo công khai này.
 - Xong thì chạy `python -m unittest discover -s tests`.
 - Tiết kiệm: đọc `feed.json` bằng lệnh lọc, không mở cả file.
-- Mọi file làm việc của web để trong `_lam-viec/` (không đăng): bản gốc logo, script, ảnh thử. Logo dùng `bk.svg`, `bk-icon.svg`, `bk-lon.webp`, `bk-nuoc.webp`.
+- Mọi file làm việc của web để trong `_lam-viec/` (không đăng): bản gốc logo, script, ảnh thử. Logo dùng `bk.svg`, `bk-icon.svg`, `bk-lon.webp`; cuối trang logo trôi trên mặt nước là biển 3D WebGL trong `bien.js`.
 - `frame` trong `curated.json`, `workflows.json`: `id/maxres1..3` là khung hình YouTube, `@id` là mượn hình của mục khác.
 - Giao diện: tông xanh biển, chữ Plus Jakarta Sans (không dùng chữ có chân), mỗi tiêu đề xen 1 chữ nghiêng và 1 chữ điểm ảnh (`bk-pixel.woff2`). Không dùng thẻ hộp, nút mũi tên, gạch chân.
+- Thanh trên chỉ 5 mục (`TABS` trong app.js), các mục khác nằm trong menu toàn màn hình (`NAV`). Không nhét thêm mục vào thanh trên.
