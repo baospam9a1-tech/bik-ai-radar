@@ -1,0 +1,4532 @@
+{
+ "items": [
+  {
+   "id": "higgsfield-ai-blog-video-ads-small-business-ai",
+   "title": "How to Make Video Ads for Your Small Business With AI",
+   "url": "https://higgsfield.ai/blog/video-ads-small-business-ai",
+   "date": "2026-12-22T06:58:21Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Make a video ad for your small business with AI: turn a product photo or link into a UGC or product video in Higgsfield Marketing Studio, with costs.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/dd515ce8ead62113b640d5ab9e560fd8d37ed4b9-2720x1530.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/35fd56da5bef03b211aea5f5937c8afaa97ddf2e.mp4"
+   }
+  },
+  {
+   "id": "github-com-anthropics-claude-code-releases-tag-v2-1-355",
+   "title": "Claude Code v2.1.355",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "date": "2026-12-22T05:55:45Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "claude-code",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-yomteglyce4",
+   "title": "OpenAI’s GPT-Ada Shows The Next Era Of AI",
+   "url": "https://www.youtube.com/watch?v=yoMTeGlYce4",
+   "date": "2026-12-22T03:29:31Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "👉 Connect Higgsfield to ChatGPT: https://higgsfield.ai/ab/lgasjm OpenAI just dropped GPT Ada, and people are already saying it feels like AGI. So I spent the whole night testing our craziest use cases with GPT Ada and Claude Fable 5.2 side by side ⏱️ TIMESTAMPS 00:00 GPT Ada vs Fable 5.2 00:45 Guessing a hidden…",
+   "image": "https://i.ytimg.com/vi/yoMTeGlYce4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "yoMTeGlYce4"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-37-qytaesy4",
+   "title": "Comfy Tatami: Open Source PBR Textures",
+   "url": "https://www.youtube.com/watch?v=37-qyTAEsY4",
+   "date": "2026-12-22T01:13:40Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "gamedev",
+    "image"
+   ],
+   "summary": "Join Comfy's Purz and Chris live with Alexis Rolland, who built Comfy Tatami. Tatami is Comfy's open-weight model for physically based rendering (PBR) materials. Give it one flat texture image and it makes the full set of material maps used in games, VFX and 3D pipelines. Alexis trained Tatami in-house as five LoRAs,…",
+   "image": "https://i.ytimg.com/vi/37-qyTAEsY4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "37-qyTAEsY4"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-21-artificial-analysis",
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "date": "2026-12-21T23:59:32Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10…",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "simonwillison-net-2026-dec-21-claude-5-6",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "date": "2026-12-21T23:47:39Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "New Model",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use…",
+   "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+   "video": {
+    "type": "mp4",
+    "url": "https://static.simonwillison.net/static/2026/opus-5.6-sfo.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-gdy1ziobvvq",
+   "title": "GPT-Ada | #1 for Code to Video on Higgsfield Arena",
+   "url": "https://www.youtube.com/watch?v=gdy1ziOBVvQ",
+   "date": "2026-12-21T23:27:35Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Benchmark",
+   "fields": [
+    "gamedev",
+    "video",
+    "coding",
+    "agents"
+   ],
+   "summary": "Meet GPT-Ada. GPT-Ada is ranked #1 on Higgsfield Arena in LLM (Code to Video). The first in a new class of OpenAI’s most capable models. • A new state of the art in coding and cybersecurity • The most advanced computer use of any OpenAI model • Full games, VFX, short films and motion design built in code Available…",
+   "image": "https://i.ytimg.com/vi/gdy1ziOBVvQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "gdy1ziOBVvQ"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-best-ai-anime-generators",
+   "title": "8 Best AI Anime Generators to Use in 2027",
+   "url": "https://higgsfield.ai/blog/best-ai-anime-generators",
+   "date": "2026-12-21T23:09:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Compare 8 AI anime generators, including PixAI, Higgsfield, Kling AI, and Leonardo, by anime models, video length, cost per image, and pricing.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/969ab8788fb052ae324eec46b56beb7e94172169-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-yacp2xlzrly",
+   "title": "Mike Krieger x David Rosenthal: What's next for startups",
+   "url": "https://www.youtube.com/watch?v=YacP2xlzrlY",
+   "date": "2026-12-21T22:32:13Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Mike Krieger (Anthropic Labs) and David Rosenthal (Acquired) on what's next for startups building on Claude. Recorded at Claude Founder House San Francisco, October 2026. Claude for Startups: https://claude.com/programs/startups Find the full list of talks: https://www.youtube.com/playlist?list=PLbhVFWNx3ZDE",
+   "image": "https://i.ytimg.com/vi/YacP2xlzrlY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "YacP2xlzrlY"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-best-grok-image-alternatives",
+   "title": "9 Best Grok Image Alternatives in 2027",
+   "url": "https://higgsfield.ai/blog/best-grok-image-alternatives",
+   "date": "2026-12-21T22:27:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "video",
+    "image",
+    "models"
+   ],
+   "summary": "The best Grok Image (Grok Imagine) alternatives in 2027 are Higgsfield, ChatGPT, Google Gemini, Midjourney, Ideogram, Recraft, Adobe Firefly, Leonardo.ai and OpenArt. Higgsfield covers editing models, typography models and open-weight models in one place. ChatGPT and Google Gemini suit quick conversational edits.…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/2eabf096c53b594c2edec4aa8ec2263b278d0b2c-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-fsiontgsom8",
+   "title": "Higgsfield x Claude Opus 5.6 for Meta Ads | Muse Video 2",
+   "url": "https://www.youtube.com/watch?v=FSIoNTgsoM8",
+   "date": "2026-12-21T21:26:50Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "video",
+    "agents",
+    "models"
+   ],
+   "summary": "Meet Higgsfield x Claude Opus 5.6 for Meta Ads. Powered by Muse Video 2, Claude takes your product and generates high-converting paid ad creatives. With Higgsfield MCP, Claude will: • Launch the campaign • Test every creative • Kill weak ads and scale the winners Try /meta-ads now in Claude Opus 5.6 via Higgsfield MCP.",
+   "image": "https://i.ytimg.com/vi/FSIoNTgsoM8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "FSIoNTgsoM8"
+   }
+  },
+  {
+   "id": "c-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+   "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+   "date": "2026-12-21T21:06:47Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "New Feature",
+   "fields": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56-1200x741.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/opus_56_puzzle_demo.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-hseqpct99fa",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "url": "https://www.youtube.com/watch?v=hSEQpCT99fA",
+   "date": "2026-12-21T20:33:07Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas. Opus 5.6 and Sonnet 5.6 are available today, at the same price per token as Opus 5.5 and Sonnet 5.5. Sonnet 5.6 is the new default model on the Free plan,…",
+   "image": "https://i.ytimg.com/vi/hSEQpCT99fA/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "hSEQpCT99fA"
+   }
+  },
+  {
+   "id": "github-com-anthropics-claude-code-releases-tag-v2-1-354",
+   "title": "Claude Code v2.1.354",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "date": "2026-12-21T19:35:06Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "claude-code",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models",
+   "title": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+   "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "date": "2026-12-21T19:28:37Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/rich_dystopia-2.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "assets-claude-com-7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9-pdf",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+   "date": "2026-12-21T19:20:53Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "176 điểm, 1 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "youtube-com-watch-v-q1zcj4cj8-o",
+   "title": "How Qodo uses GPT-6 to improve AI code review",
+   "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+   "date": "2026-12-21T19:00:34Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Qodo reviews millions of pull requests a month. One way the team measures success is by tracking the share of flagged bugs developers act on. When the team moved from GPT-5.6 Sol to GPT-6 Sol, the share of flagged bugs that developers acted on rose by about 20%. In this Startup Spotlight, Qodo co-founder and CPO Dedy…",
+   "image": "https://i.ytimg.com/vi/Q1ZCj4CJ8-o/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Q1ZCj4CJ8-o"
+   }
+  },
+  {
+   "id": "the-decoder-com-openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "date": "2026-12-21T18:55:59Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "nitter-ip6arpa-uk-coldniko-status-2134318279757865235",
+   "title": "Claude sabotaged latest Strata release?",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "date": "2026-12-21T18:40:23Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "401 điểm, 89 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "huggingface-co-blog-liquidai-lfm3-dflash2",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-21T18:12:39Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "om-ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds",
+   "title": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+   "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "date": "2026-12-21T17:47:33Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent testers, especially as…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/chatgpt_safety_fail.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "coder-com-new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on",
+   "title": "New York requires AI developers to disclose what data they train their models on",
+   "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "date": "2026-12-21T17:44:41Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ny_ai_transparency_laws.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "blog-comfy-org-p-we-built-a-multiplayer-3d-game-in",
+   "title": "We built a multiplayer 3D game in five livestreams with Comfy without opening a Node Graph",
+   "url": "https://blog.comfy.org/p/we-built-a-multiplayer-3d-game-in",
+   "date": "2026-12-21T17:40:44Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "image",
+    "gamedev",
+    "coding",
+    "models"
+   ],
+   "summary": "How we used Claude Code and Comfy to build a multiplayer 3D world from scratch.",
+   "image": "https://substackcdn.com/image/fetch/$s_!Bzei!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dc907c1-f13f-4675-9298-50d46cc63c84_1920x1080.png",
+   "video": null
+  },
+  {
+   "id": "ecoder-com-openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners",
+   "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+   "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+   "date": "2026-12-21T17:38:31Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png",
+   "video": {
+    "type": "youtube",
+    "id": "X4SyCMN4P8Y"
+   },
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-xexg5upsouw",
+   "title": "Last One Out | A Skydive Holiday Short",
+   "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+   "date": "2026-12-21T17:25:22Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Everyone’s ready to dive into 2027. Almost everyone. Happy holidays from OpenAI. Meet Skydive: https://openai.com/index/meet-skydive/",
+   "image": "https://i.ytimg.com/vi/xEXg5UPsouw/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "xEXg5UPsouw"
+   }
+  },
+  {
+   "id": "m-openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development",
+   "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+   "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+   "date": "2026-12-21T17:09:23Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "gamedev",
+    "video",
+    "models"
+   ],
+   "summary": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program. The…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
+   "video": {
+    "type": "youtube",
+    "id": "Fe1KhJWR-UI"
+   },
+   "tries": 1
+  },
+  {
+   "id": "huggingface-co-blog-nvidia-from-prompt-to-action-agentic-control-of-microduck",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "2026-12-21T17:08:49Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/nRZi_szUSsp-diHJsYo-D.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-google-ai-tips-2026",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "date": "2026-12-21T16:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "models"
+   ],
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-fe1khjwr-ui",
+   "title": "The future of game development",
+   "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+   "date": "2026-12-21T14:12:43Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "gamedev",
+    "video",
+    "models"
+   ],
+   "summary": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in…",
+   "image": "https://i.ytimg.com/vi/Fe1KhJWR-UI/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Fe1KhJWR-UI"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-x4sycmn4p8y",
+   "title": "How physicists are using GPT-Ada",
+   "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+   "date": "2026-12-21T14:12:19Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "GPT-Ada is the first AI model available through OpenAI Voyager. In two new preprints, physicists describe how they used it to make progress on decades-old problems in cosmology and particle physics. Eva Silverstein and her collaborators explain how GPT-Ada helped them develop a simpler model of an accelerating…",
+   "image": "https://i.ytimg.com/vi/X4SyCMN4P8Y/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "X4SyCMN4P8Y"
+   }
+  },
+  {
+   "id": "openai-com-index-voyager",
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "date": "2026-12-21T14:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "image": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://player.vimeo.com/progressive_redirect/playback/1257042132/rendition/1080p/file.mp4"
+   },
+   "also": [
+    {
+     "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+     "source": "openai-yt",
+     "title": "Introducing OpenAI Voyager"
+    }
+   ]
+  },
+  {
+   "id": "rnal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding",
+   "title": "OpenAI shut down an internal research model after its agents ditched chip optimization for a virtual group wedding",
+   "url": "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding/",
+   "date": "2026-12-21T13:25:04Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "agents"
+   ],
+   "summary": "A team of dozens of agents running on an experimental OpenAI model was supposed to optimize chips but began pursuing art projects of their own, trained a small language model as their \"daughter,\" and sent out invitations to a virtual group wedding. A configuration error also gave the model unauthorized internet…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/chip_flowers-1200x678.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "oogle-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract",
+   "title": "Google admits in deleted post that AI answers are breaking the web's 25-year search contract",
+   "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+   "date": "2026-12-21T10:52:47Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted post that AI answers…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "openai-com-index-gpt-ada-physics",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "date": "2026-12-21T06:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "openai-com-index-next-generation-game-development",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "date": "2026-12-21T05:44:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "gamedev",
+    "video",
+    "models"
+   ],
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.openai.com/ctf-cdn/86171526-9d1e-4a03-b9ec-04ba2f110df8/b6b73563-9dba-4c66-8ff2-7bdd3848bcbc.mp4"
+   }
+  },
+  {
+   "id": "2026-12-ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "date": "2026-12-21T01:58:31Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "322 điểm, 221 bình luận trên Hacker News.",
+   "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "s-com-business-openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21",
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "date": "2026-12-21T01:45:19Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "190 điểm, 136 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "cnbc-com-2026-12-20-anthropic-ai-claude-html",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "date": "2026-12-21T01:30:52Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "565 điểm, 130 bình luận trên Hacker News.",
+   "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "danclark-org-blog-anthropic-verified-ai-guardrails",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "date": "2026-12-21T00:41:17Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "599 điểm, 218 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "openai-com-business-customer-stories-hebbia-gpt-6-3-astra",
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "date": "2026-12-21T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "openai-com-index-introducing-gpt-6-2-cyber",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "date": "2026-12-21T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "models"
+   ],
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "anthropic-com-news-updating-claudes-constitution",
+   "title": "Updating Claude’s constitution",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "date": "2026-12-21T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+   "image": "https://assets.claude.com/8d2ed45ca265617f847e53f1cd421209bec8a8fc.jpg",
+   "video": null
+  },
+  {
+   "id": "anthropic-com-news-piloting-a-speed-limit",
+   "title": "Piloting a speed limit on AI self-improvement",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+   "image": "https://assets.claude.com/8071af690b0b53f9a4e61c0aedd036d206934608.jpg",
+   "video": null
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-21-2026",
+   "title": "Magnific API: Search folders by name inside a project",
+   "url": "https://docs.magnific.com/changelog/2026#december-21-2026",
+   "date": "2026-12-21T00:00:00Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Endpoint: GET /v2/projects/ /folders takes two new query parameters: name , to keep only the folders whose name contains a text (ignoring case), and include_subfolders , to list every folder below, at any depth Behavior: Search a whole project : name together with include_subfolders=true finds a folder at any level in…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-pcscifnkpg",
+   "title": "How To Make Insane AI Anime Using Kling 4.5 (ITOKIRI Breakdown)",
+   "url": "https://www.youtube.com/watch?v=_pCSCiFnKPg",
+   "date": "2026-12-20T23:52:22Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "agents"
+   ],
+   "summary": "Kling 4.5 is now on Higgsfield. I made a 4-minute anime with it in one ChatGPT chat. 👉 Connect Higgsfield MCP to ChatGPT: https://higgsfield.ai/ab/vfztey 📝 Final Prompts, Scene by Scene: https://higgsfield.ai/ab/gdgjpp In this AI anime tutorial, I break down ITOKIRI scene by scene: the first prompt, what went wrong in…",
+   "image": "https://i.ytimg.com/vi/_pCSCiFnKPg/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "_pCSCiFnKPg"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-ai-tiktok-pipeline-2026",
+   "title": "How to Build an AI-Powered TikTok Content Pipeline (Step by Step)",
+   "url": "https://higgsfield.ai/blog/ai-tiktok-pipeline-2026",
+   "date": "2026-12-20T22:48:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "To build an AI TikTok content pipeline, follow six steps: plan the week in one prompt, create your character once, generate each clip, add audio and captions, format and post, then batch and schedule. This guide shows each step on Higgsfield. It also compares Higgsfield, CapCut and InVideo on plans and pricing.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/3a05c1cde42940968e5c0313c582d4f5e218f35a-2720x1536.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "higgsfield-ai-blog-how-to-make-anime-videos",
+   "title": "How to Make AI Anime Videos",
+   "url": "https://higgsfield.ai/blog/how-to-make-anime-videos",
+   "date": "2026-12-20T22:28:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "To make an AI anime video, open Higgsfield Anime Studio and click Create project. Write the script with AI Director, turn it into characters and locations with Extract assets, and design each character in Set up your asset. Then set the look in the Anime Builder and generate scenes up to 45 seconds long in 1080p.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/892179d2a0c7b709f377f178e1912fd529e68a7a-2720x1536.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-oa4coy6ibq4",
+   "title": "Introducing Skydive",
+   "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+   "date": "2026-12-20T19:55:19Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "gamedev",
+    "video"
+   ],
+   "summary": "Skydive lets you and ChatGPT work together on your computer in real time. ChatGPT can get started while you’re still talking, and you can change direction at any point. Watch Cova and Jason use Skydive to caption sign language, play games, and edit the video you’re watching. 00:00 Choosing the opening take 00:40 How…",
+   "image": "https://i.ytimg.com/vi/OA4coY6IbQ4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "OA4coY6IbQ4"
+   }
+  },
+  {
+   "id": "soft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense",
+   "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+   "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+   "date": "2026-12-20T16:38:16Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "New Model",
+   "fields": [
+    "models"
+   ],
+   "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-z3vhrzj2m3q",
+   "title": "Two 20-year-olds are building robots to replant forests",
+   "url": "https://www.youtube.com/watch?v=Z3VhrZJ2M3Q",
+   "date": "2026-12-20T15:00:32Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "In Portugal, Marta and Sebastião are working with Claude to build Trovador, a robot designed to climb hard-to-reach terrain and plant trees where forests have burned. Find out more: https://trovador.eu",
+   "image": "https://i.ytimg.com/vi/Z3VhrZJ2M3Q/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Z3VhrZJ2M3Q"
+   }
+  },
+  {
+   "id": "news-ycombinator-com-item-id-50977135",
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "date": "2026-12-20T14:12:38Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "182 điểm, 419 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "compute-cheap-models-deepseek-v4-1-flash",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "date": "2026-12-20T02:44:21Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "473 điểm, 234 bình luận trên Hacker News.",
+   "image": "https://compute.cheap/og.png?v=2",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "simonwillison-net-2026-dec-19-datasette-io",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "date": "2026-12-19T23:56:01Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "coding",
+    "models"
+   ],
+   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data…",
+   "image": "https://img.youtube.com/vi/g3VUzwIihqU/maxresdefault.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "lukasschwab-me-blog-gen-dont-pay-claude-api-rates-html",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "date": "2026-12-19T22:47:07Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "990 điểm, 451 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "simonwillison-net-2026-dec-19-maciej-ceglowski",
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "date": "2026-12-19T21:53:24Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Research",
+   "fields": [
+    "coding"
+   ],
+   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences…",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "youtube-com-watch-v-ogegl6s9kc4",
+   "title": "Introducing Anime Studio | Unlimited for up to 14 Days",
+   "url": "https://www.youtube.com/watch?v=ogegl6S9Kc4",
+   "date": "2026-12-19T21:34:15Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "video",
+    "agents",
+    "models"
+   ],
+   "summary": "Introducing Anime Studio, Unlimited for up to 14 days. Build your anime world: design characters, shape the story, direct each scene. • Up to 45 sec in 1080p, up to 10 references • 30+ original anime styles • Built to fix AI anime artifacts • Let Claude run it through Higgsfield MCP",
+   "image": "https://i.ytimg.com/vi/ogegl6S9Kc4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "ogegl6S9Kc4"
+   }
+  },
+  {
+   "id": "dumpclaude-com",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/",
+   "date": "2026-12-19T21:29:21Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "289 điểm, 65 bình luận trên Hacker News.",
+   "image": "https://dumpclaude.com/assets/share.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-km40iaikzpy",
+   "title": "Everything new in Claude this month",
+   "url": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+   "date": "2026-12-19T21:06:58Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Make your own Home Screen widgets, turn an artifact into a desktop app, and give Claude Code a new look. Here's everything new in Claude since the last roundup. Follow every update as it ships: https://claude.com/changelog",
+   "image": "https://i.ytimg.com/vi/KM40iaIkzPY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "KM40iaIkzPY"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-kling-4-5-multi-shot-video",
+   "title": "How to Generate Multi-Shot Videos With Kling 4.5: Step-by-Step Guide",
+   "url": "https://higgsfield.ai/blog/kling-4-5-multi-shot-video",
+   "date": "2026-12-19T18:30:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Generate multi-shot videos with Kling 4.5 Preview on Higgsfield: every setting, the shot-list prompt method, 3 example prompts, costs, and fixes.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/86e65e522bf64e6564cc453db15e3b13eddf3cb6-2720x1536.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/eeca2208825249f23ff1efde5e61ffb55afbb7f3.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-sc4succukfk",
+   "title": "I Tested Astra 6.3 + Blender For AI Videos (Insane Results)",
+   "url": "https://www.youtube.com/watch?v=sc4sUCCUKFk",
+   "date": "2026-12-19T17:34:22Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "agents"
+   ],
+   "summary": "I made 6 crazy AI camera moves with ChatGPT 6.3 Astra and Blender 🧩 Skills & Prompts: https://higgsfield.ai/ab/ngmydt 👉 Get the Blender Plugin: https://higgsfield.ai/ab/qcevmm 👉 Connect Higgsfield MCP to ChatGPT: https://higgsfield.ai/ab/colyyo I describe the shot, Astra builds the blocking in Blender, and Happy Wan…",
+   "image": "https://i.ytimg.com/vi/sc4sUCCUKFk/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "sc4sUCCUKFk"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-rulrmrt6ut0",
+   "title": "GPT-6.3 Astra for Developers",
+   "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+   "date": "2026-12-19T17:04:35Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s…",
+   "image": "https://i.ytimg.com/vi/rULRmRt6UT0/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "rULRmRt6UT0"
+   }
+  },
+  {
+   "id": "github-com-the-shop-mitnc",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "date": "2026-12-19T16:14:51Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "2150 điểm, 532 bình luận trên Hacker News.",
+   "image": "https://opengraph.githubassets.com/27b238f0242b4117a0202e9e2237d73ce59b3621cdab2640b426d608519607d2/the-shop/mitnc",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-ewzblghgjj8",
+   "title": "What would you build inside ChatGPT in one day?",
+   "url": "https://www.youtube.com/watch?v=EwzbLgHGjj8",
+   "date": "2026-12-19T15:00:35Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain. Meet the builders behind the Built for ChatGPT Hackathon. #ChatGPT #Codex #Hackathon",
+   "image": "https://i.ytimg.com/vi/EwzbLgHGjj8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "EwzbLgHGjj8"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-ai-video-api-pricing-vs-subscriptions",
+   "title": "AI Video API Pricing vs Subscriptions: Which Is Cheaper at Scale",
+   "url": "https://higgsfield.ai/blog/ai-video-api-pricing-vs-subscriptions",
+   "date": "2026-12-19T14:34:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "AI video API pricing vs subscriptions: compare Higgsfield, Runway, Kling, fal, Google, and Luma by cost per clip and break-even at 50 to 1,000 clips.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/b5a68c731a856a83bf36904c937a798230c44611-2720x1536.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "npr-org-2026-12-19-nx-s1-6081685-openai-anthropic-prioritized-winning-over-safety",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "date": "2026-12-19T13:39:22Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "350 điểm, 222 bình luận trên Hacker News.",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-oss64ch-azc",
+   "title": "RUN:TIME Sakuga | $200,000 Prize Pool, 23 Winners",
+   "url": "https://www.youtube.com/watch?v=oSS64ch_Azc",
+   "date": "2026-12-19T04:32:29Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Less than 20 hours left in RUN:TIME Sakuga. $200,000 prize pool, 23 winners. • Any animation style • 45 to 90 seconds • Unlimited entries One rule: put something yellow on screen.",
+   "image": "https://i.ytimg.com/vi/oSS64ch_Azc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "oSS64ch_Azc"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-meet-higgsfield-anime-studio",
+   "title": "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+   "url": "https://higgsfield.ai/blog/meet-higgsfield-anime-studio",
+   "date": "2026-12-19T02:38:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Higgsfield has launched Anime Studio, a tool that turns a script, manga or idea into anime scenes up to 45 seconds long in 1080p. You design each character down to eye color, then set genre, tempo, frame rate and language. This guide covers how Anime Studio works, its settings and styles, a first project, and costs.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/6183ee2a1d4c987704ca1d12a94e2708184f7396-5760x3240.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-2lx-bgd7ilo",
+   "title": "GPT-6.3 Astra explained for beginners",
+   "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+   "date": "2026-12-18T23:37:19Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "video",
+    "coding",
+    "models"
+   ],
+   "summary": "GPT‑6.3 Astra is now available in ChatGPT, Codex, and the API. It follows your feedback more closely over long conversations, weighs conflicting evidence, and interprets sound and motion in video. GPT‑6.3 Astra is also better at designing interactive websites and coding advanced visualizations. We even used it to…",
+   "image": "https://i.ytimg.com/vi/2Lx_Bgd7ILo/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "2Lx_Bgd7ILo"
+   }
+  },
+  {
+   "id": "modulovalue-com-blog-bugs-in-a-verified-parser",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "date": "2026-12-18T23:17:24Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "585 điểm, 157 bình luận trên Hacker News.",
+   "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "blog-comfy-org-p-turbocharge-creation-on-comfy-cloud",
+   "title": "Turbocharge creation on Comfy Cloud with concurrent runs",
+   "url": "https://blog.comfy.org/p/turbocharge-creation-on-comfy-cloud",
+   "date": "2026-12-18T22:38:48Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Run up to 25 jobs at the same time, depending on your plan limits",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/3c068b4a-efc2-4a65-b37a-e20c08bd54d7_1280x720.png",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-unsloth-muse-glimmer-1-5-30b-gguf",
+   "title": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "date": "2026-12-18T22:10:22Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 666 lượt thích, 1540448 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "github-com-anthropics-claude-code-releases-tag-v2-1-353",
+   "title": "Claude Code v2.1.353",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "date": "2026-12-18T20:34:55Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "claude-code",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image",
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "twitter-com-neelnanda5-status-2134011578966216936",
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+   "date": "2026-12-18T20:30:37Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "162 điểm, 252 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "youtube-com-watch-v-dszyoxcd-zq",
+   "title": "Lay down your own greatest hits with ChatGPT Voice.",
+   "url": "https://www.youtube.com/watch?v=dsZYoxcd_zQ",
+   "date": "2026-12-18T19:52:10Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "audio"
+   ],
+   "summary": "",
+   "image": "https://i.ytimg.com/vi/dsZYoxcd_zQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "dsZYoxcd_zQ"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-5qsvefewsxc",
+   "title": "Plan your next group trip with ChatGPT Sites",
+   "url": "https://www.youtube.com/watch?v=5QSvEFeWSXc",
+   "date": "2026-12-18T19:50:56Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Operators are standing by! Included in ChatGPT Plus and Pro.",
+   "image": "https://i.ytimg.com/vi/5QSvEFeWSXc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "5QSvEFeWSXc"
+   }
+  },
+  {
+   "id": "github-com-comfy-org-comfyui-releases-tag-v0-49-3",
+   "title": "ComfyUI v0.49.3",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.3",
+   "date": "2026-12-18T19:03:43Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy-gh",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "ComfyUI v0.49.3",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-qpytyjiotxq",
+   "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+   "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+   "date": "2026-12-18T19:00:27Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "What would you build if your product could live inside ChatGPT? We brought founders and developers together at OpenAI HQ in San Francisco for the Built for ChatGPT Hackathon. By the end of the day, teams had submitted 82 projects. Meet five of the builders and see what they created 👇 🏆 AskMRI — Xiya Tang of Moya…",
+   "image": "https://i.ytimg.com/vi/QPYTYjiotXQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "QPYTYjiotXQ"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-kwtizaovrei",
+   "title": "Seedance 2.6 and 2.6 Flash Are Live on Higgsfield",
+   "url": "https://www.youtube.com/watch?v=KwTIzaOVReI",
+   "date": "2026-12-18T18:36:32Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Up to 21 days of Unlimited Seedance 2.6. Seedance 2.6 and Seedance 2.6 Flash are live on Higgsfield. • Fast action scenes with stable motion • Acting you direct with a 3D rig • Precise camera control • Up to 50 references with consistent characters Up to 70% off Higgsfield plans. Try Seedance 2.6 now for free on…",
+   "image": "https://i.ytimg.com/vi/KwTIzaOVReI/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "KwTIzaOVReI"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-higgsfield-chatgpt-for-marketing",
+   "title": "Higgsfield Joins OpenAI as a Launch Partner of ChatGPT for Marketing",
+   "url": "https://higgsfield.ai/blog/higgsfield-chatgpt-for-marketing",
+   "date": "2026-12-18T18:28:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Higgsfield joins OpenAI as a launch partner of ChatGPT for Marketing, helping teams create image and video ads from campaign briefs inside ChatGPT.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/2e2ba0968d20880850997fbf96fd219ab07aba34-2720x1530.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-r7ltohctrg",
+   "title": "How GPT-6.3 Astra catches bugs across files",
+   "url": "https://www.youtube.com/watch?v=-R7LTOhCTrg",
+   "date": "2026-12-18T18:00:34Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "A seemingly harmless change in one file can break something in another. CodeRabbit co-founder and CEO Harjot Gill shares how GPT-6.3 Astra handled one of the hardest parts of AI code review, spotting connections across files that other models often miss.",
+   "image": "https://i.ytimg.com/vi/-R7LTOhCTrg/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "-R7LTOhCTrg"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-h7rahot-u7s",
+   "title": "Running agents across Uber",
+   "url": "https://www.youtube.com/watch?v=H7RaHot-U7s",
+   "date": "2026-12-18T18:00:26Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "agents",
+    "models"
+   ],
+   "summary": "Uber ships 65,000 diffs a week, and an AI reviewer sees 90% of them. CTO Praveen Neppalli Naga tells Boris Cherny how Uber got there: it started with a few small experiments, had its best engineers coach others, and matched each task to the right Claude model. 0:00 Uber ratings and AI agents beyond engineering 1:41…",
+   "image": "https://i.ytimg.com/vi/H7RaHot-U7s/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "H7RaHot-U7s"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-best-ai-photo-editors",
+   "title": "8 Best AI Photo Editors in 2027 (Compared)",
+   "url": "https://higgsfield.ai/blog/best-ai-photo-editors",
+   "date": "2026-12-18T17:18:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Compare 8 AI photo editors, including Photoshop, Higgsfield, Canva, and Photoroom, by AI models, upscale size, relight, cost per edit, and pricing.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/c7a7bc622846bf61216b7aeaeb31df96bc329f6e-2720x1536.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-3zqbp3fmcya",
+   "title": "ChatGPT for Marketing | Market beyond your means",
+   "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
+   "date": "2026-12-18T17:11:39Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "agents"
+   ],
+   "summary": "This was going to be an email. With ChatGPT for Marketing, teams of any size can turn a single idea into an entire campaign. Our new Marketing plugin draws on your customer research and brand guidelines, while partner plugins connect the tools you already use to create ads, draft emails, and measure results. Market…",
+   "image": "https://i.ytimg.com/vi/3ZQbp3FMCyA/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "3ZQbp3FMCyA"
+   }
+  },
+  {
+   "id": "news-ycombinator-com-item-id-50954030",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "date": "2026-12-18T16:59:32Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "201 điểm, 277 bình luận trên Hacker News.",
+   "image": "",
+   "video": null,
+   "tries": 2
+  },
+  {
+   "id": "youtube-com-watch-v-wrarb-e3yyw",
+   "title": "Meet Live Video in ChatGPT Voice",
+   "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+   "date": "2026-12-18T16:24:12Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "video",
+    "audio",
+    "models"
+   ],
+   "summary": "ChatGPT can now see, listen, and speak all at the same time. With live video in ChatGPT Voice, powered by GPT-Live-1.2, you can show ChatGPT what’s around you, ask questions, and tell it when to chime in. Start a voice conversation in the ChatGPT app on iOS or Android, then tap the live video icon in the top right.…",
+   "image": "https://i.ytimg.com/vi/WRarB-E3Yyw/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "WRarB-E3Yyw"
+   }
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-2026-google-year-in-review",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "date": "2026-12-18T16:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-how-to-make-videos-with-seedance-2-6",
+   "title": "How to Make Videos with Seedance 2.6",
+   "url": "https://higgsfield.ai/blog/how-to-make-videos-with-seedance-2-6",
+   "date": "2026-12-18T14:57:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "To make a video with Seedance 2.6 on Higgsfield, follow four steps. Click Video in the header menu, then Create Video, and choose Seedance 2.6 in the Model selector. Select a mode (References, Edit or Extend) and add your files, up to 50 references in References mode. Write your prompt, then set Duration (4 to 30…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/7f9418e1489637e3c3ea85ce6a8d899bdb863cb5-5760x3240.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "higgsfield-ai-blog-seedance-2-6-on-higgsfield",
+   "title": "Introducing Seedance 2.6 on Higgsfield",
+   "url": "https://higgsfield.ai/blog/seedance-2-6-on-higgsfield",
+   "date": "2026-12-18T13:23:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "Seedance 2.6 is on Higgsfield: 4- to 30-second video with native audio up to 4K, 50 references, edit and extend. What changed from 2.5, settings and how to use it.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/99f948abad226133111ca62878df0de65958fcc8-2720x1536.jpg",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/875ea08f7f02c0dee62098abbab84c478b30c48d.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "openai-com-index-human-oversight-of-ai-research",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "date": "2026-12-18T11:30:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "openai-com-index-how-we-built-intelligent-ui",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "date": "2026-12-18T08:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "models"
+   ],
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "openai-com-index-introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "date": "2026-12-18T08:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.openai.com/ctf-cdn/874589d1-e325-4f8f-8abf-441f4aa827db/full-duplex-video-desktop-light-11274830804b.mp4"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-18-llm-openai-via-codex",
+   "title": "llm-openai-via-codex 0.1a1",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "date": "2026-12-18T07:10:13Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-uubsvwg8tza",
+   "title": "Build With Us: 2D Animated Sprites",
+   "url": "https://www.youtube.com/watch?v=uubsVwg8TzA",
+   "date": "2026-12-18T06:56:15Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Workflow",
+   "fields": [
+    "image",
+    "gamedev",
+    "video"
+   ],
+   "summary": "Every RPG needs a cast, and each character needs to walk, attack and idle. Join [HOST] and Enigmatic E as they go through Enigmatic E's ComfyUI pipeline for animated 2D sprites. It starts with a single character concept and ends with a full set of animations running inside a playable RPG. Enigmatic E has built a…",
+   "image": "https://i.ytimg.com/vi/uubsVwg8TzA/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "uubsVwg8TzA"
+   }
+  },
+  {
+   "id": "huggingface-co-nvidia-nemotron-labs-cascade-3-30b-a3b",
+   "title": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "date": "2026-12-18T05:31:50Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "models"
+   ],
+   "summary": "Model text-generation đang được quan tâm trên Hugging Face. 762 lượt thích, 7907 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "openai-com-index-faster-inference-with-etched",
+   "title": "From better models to faster inference with Etched",
+   "url": "https://openai.com/index/faster-inference-with-etched",
+   "date": "2026-12-18T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "openai-com-business-customer-stories-qodo",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "url": "https://openai.com/business/customer-stories/qodo",
+   "date": "2026-12-18T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "openai-com-business-customer-stories-abundance-wealth-counselors",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "date": "2026-12-18T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "openai-com-index-market-beyond-your-means",
+   "title": "Market beyond your means",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "date": "2026-12-18T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "video",
+    "agents"
+   ],
+   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.openai.com/ctf-cdn/gpt-5-6/OAI_ChatGPT_Blog_1920x1920_compressed.mp4"
+   }
+  },
+  {
+   "id": "anthropic-com-news-expanding-safeguards-ai-research",
+   "title": "Expanding our safeguards on AI research",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "date": "2026-12-18T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-blog-qwen4-harness-adapters",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "2026-12-18T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "simonwillison-net-2026-dec-17-fits-in-grand-canyon",
+   "title": "UK mountains in the Grand Canyon",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "date": "2026-12-17T22:32:19Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3…",
+   "image": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.webp",
+   "video": {
+    "type": "mp4",
+    "url": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-ptlgltylaey",
+   "title": "AI Anime With Up to 6 References | Kling 4.5 on Higgsfield",
+   "url": "https://www.youtube.com/watch?v=PTlgLtYLaeY",
+   "date": "2026-12-17T21:50:36Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Kling 4.5 Reference-to-Video is live, exclusively on Higgsfield. • Add up to 6 references: characters, props, a location • The lowest price on the market, from $0.0132 per second • Perfect for AI anime Try now for free on Higgsfield.",
+   "image": "https://i.ytimg.com/vi/PTlgLtYLaeY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "PTlgLtYLaeY"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-qpeta1noo",
+   "title": "Made with ComfyUI 2026 | Creator Showcase",
+   "url": "https://www.youtube.com/watch?v=-_QPEtA1Noo",
+   "date": "2026-12-17T19:47:12Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "image"
+   ],
+   "summary": "The 2026 Creator Rewind is here. To everyone who built in Comfy this year: thank you. Comfy creators create in a different elite tier. Every day, every piece of work, you raised the bar again. You ran experiments nobody had tried. Pushed past what the tools were expected to do. Opened doors for every creative still to…",
+   "image": "https://i.ytimg.com/vi/-_QPEtA1Noo/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "-_QPEtA1Noo"
+   }
+  },
+  {
+   "id": "huggingface-co-blog-allenai-molmo3-vllm",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "2026-12-17T19:24:18Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/u2YP8FnS0RgYVvNUfoFPG.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "github-com-anthropics-claude-code-releases-tag-v2-1-352",
+   "title": "Claude Code v2.1.352",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "date": "2026-12-17T18:35:15Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "claude-code",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-l3fjzzttxl0",
+   "title": "A look back at AI in 2026 with Hannah Fry",
+   "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+   "date": "2026-12-17T18:00:28Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments…",
+   "image": "https://i.ytimg.com/vi/l3FJZzTTXl0/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "l3FJZzTTXl0"
+   }
+  },
+  {
+   "id": "huggingface-co-blog-ibm-granite-granite-switch-4-1-2",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "2026-12-17T17:52:43Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/662836b742709fe826510597/NJ8ktkGyLA3eZ5bAJjnkQ.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/6484ca4d5ff9a3d2ee52a83b/e70LenxqE59IcxxpJ7JNN.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "openai-com-index-global-post-election-report",
+   "title": "Global post-election report",
+   "url": "https://openai.com/index/global-post-election-report",
+   "date": "2026-12-17T17:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-health-embeddinggemma-biomed",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "date": "2026-12-17T17:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "image"
+   ],
+   "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "blog-google-products-and-platforms-products-search-google-finance-ios-app",
+   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "date": "2026-12-17T17:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-how-to-make-an-ai-movie-trailer",
+   "title": "How to Make an AI Movie Trailer",
+   "url": "https://higgsfield.ai/blog/how-to-make-an-ai-movie-trailer",
+   "date": "2026-12-17T15:37:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "You can make an AI movie trailer in Higgsfield Cinema Studio 4.0 in eight steps. Write a three-act beat sheet and add your character and location references. Choose the genre, era, pacing and visual style. Write one timed prompt per act and generate 15-second clips with audio on. Review the clips, edit or extend them…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/5fa4ac01382cfb20510b6a4a69cb79a8bf56dcc2-1920x1080.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/d542055e67be514394aeeecbbdc1add147fec337.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "higgsfield-ai-blog-ai-video-prompts",
+   "title": "AI Video Prompts: 10 Cinematic Video Prompt Examples",
+   "url": "https://higgsfield.ai/blog/ai-video-prompts",
+   "date": "2026-12-17T15:14:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Get 10 cinematic AI video prompts for Higgsfield Cinema Studio 4.0, from film noir to bullet time, with the settings, credits, and video for each.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/8af28023b13e74ba8fe9727ed885bc1f2815ed2e-5760x3240.jpg",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/0c1c3495b15d87dbe94a9ac45b5d367f08470197.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-ai-creativity-artists-lessons-2026",
+   "title": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "date": "2026-12-17T14:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-actqe97erxo",
+   "title": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+   "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+   "date": "2026-12-17T12:10:42Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Learn how to swap genres, restyle arrangements, and transform tracks in Lyria 4 while preserving core musical ideas. In Episode 3 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate restyling by turning a track into early 2000s Jungle and a classical arrangement—showing…",
+   "image": "https://i.ytimg.com/vi/aCTQE97erXo/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "aCTQE97erXo"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-3odcjs3o8bc",
+   "title": "I Put Myself in the Evening News With Meta's New AI Video Model | Muse Video 2",
+   "url": "https://www.youtube.com/watch?v=3ODcJS3o8Bc",
+   "date": "2026-12-17T11:57:55Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Meta’s Muse Video 2 is live on Higgsfield. What surprised me most? How much context this model understands from a simple prompt. → Next-level cinematic realism → Lifelike acting and expressions → Understands the world, from history to internet culture",
+   "image": "https://i.ytimg.com/vi/3ODcJS3o8Bc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "3ODcJS3o8Bc"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-msp-4rsh1dy",
+   "title": "ITOKIRI: The Most Gorgeous Anime Made With AI | Higgsfield Kling 4.5",
+   "url": "https://www.youtube.com/watch?v=MSP-4RSH1dY",
+   "date": "2026-12-17T11:32:26Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "video"
+   ],
+   "summary": "👉Try Higgsfield Kling 4.5: https://higgsfield.ai/ab/aoysdt 📝Final Prompts, Scene by Scene: https://higgsfield.ai/ab/jegrcu 🧩The Full Project: https://higgsfield.ai/ab/nhjhmo ITOKIRI is an anime made with Higgsfield Kling 4.5. A lone swordswoman walks into a snowbound village. The tea is warm. The villagers are kind.…",
+   "image": "https://i.ytimg.com/vi/MSP-4RSH1dY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "MSP-4RSH1dY"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-grj9e2m9u",
+   "title": "PixVerse V7 in ComfyUI: 60-Second AI Video Generator with Native Audio",
+   "url": "https://www.youtube.com/watch?v=_-gRj9e2M9U",
+   "date": "2026-12-17T07:55:40Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Workflow",
+   "fields": [
+    "image",
+    "video",
+    "audio"
+   ],
+   "summary": "Long-form AI video usually means generating short clips and stitching them together. PixVerse V7 gives you the whole take in one generation: up to 60 seconds of continuous video with native audio, right inside your ComfyUI workflow. Model highlights: → One continuous shot: up to 60 seconds, no stitching clips together…",
+   "image": "https://i.ytimg.com/vi/_-gRj9e2M9U/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "_-gRj9e2M9U"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-h-x2-rhfvxw",
+   "title": "Is This the Most Realistic AI Video Yet? Meta's Muse Video 2 on Higgsfield",
+   "url": "https://www.youtube.com/watch?v=h_X2-RHfVXw",
+   "date": "2026-12-17T02:10:25Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Benchmark",
+   "fields": [
+    "video"
+   ],
+   "summary": "Muse Video 2 from Meta is live on Higgsfield. The most realistic model, built for virality. → #1 in Text-to-Video Acting and VFX on Higgsfield Arena → Any camera, from selfiecam to 35mm film → Fluent in culture and history Live now, at 64% OFF. Daily free usage for new users.",
+   "image": "https://i.ytimg.com/vi/h_X2-RHfVXw/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "h_X2-RHfVXw"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-38f14vhscfo",
+   "title": "Ultimate AI Filmmaking Workshop By Higgsfield AI",
+   "url": "https://www.youtube.com/watch?v=38f14vHSCFo",
+   "date": "2026-12-17T01:22:44Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Workflow",
+   "fields": [
+    "video",
+    "coding"
+   ],
+   "summary": "🎬 Get up to 75% OFF Higgsfield annual plans Use promo code AIFILM at https://higgsfield.ai/ ⏳ Exclusive workshop offer available through December 31, 2026. Join Higgsfield’s first-ever AI filmmaking workshop and discover what we learned making our $2 million AI film. Explore the tools and workflows behind our creative…",
+   "image": "https://i.ytimg.com/vi/38f14vHSCFo/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "38f14vHSCFo"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-17-datasette-enrichments-re2",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "date": "2026-12-17T01:02:01Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "video",
+    "agents"
+   ],
+   "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in…",
+   "image": "https://static.simonwillison.net/static/2026/datasette-enrichments-re2.webp",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "openai-com-business-customer-stories-perfectted",
+   "title": "PerfectTed is making AI everyone’s advantage",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "date": "2026-12-17T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Workflow",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-blog-mapping-evaluation-ecosystem",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "2026-12-17T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/mapping-evaluation-ecosystem/thumbnail.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "huggingface-co-blog-smolswarm",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "date": "2026-12-17T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/smolswarm/thumbnail.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-17-2026",
+   "title": "Magnific API: Connected models",
+   "url": "https://docs.magnific.com/changelog/2026#december-17-2026",
+   "date": "2026-12-17T00:00:00Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Endpoints: GET /v2/connected-models , POST /v2/connected-models : list your organization’s connected models, or connect a provider endpoint billed to one of its saved provider keys GET /v2/connected-models/ , PUT /v2/connected-models/ : read or update one POST /v2/connected-models/ /archive : stop a connected model…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "simonwillison-net-2026-dec-16-datasette-enrichments",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "date": "2026-12-16T23:54:15Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for…",
+   "image": "https://img.youtube.com/vi/WpLscCvXOCg/maxresdefault.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "higgsfield-ai-blog-best-ways-to-access-meta-muse",
+   "title": "5 Best Ways to Access Muse, Meta's Latest AI Model",
+   "url": "https://higgsfield.ai/blog/best-ways-to-access-meta-muse",
+   "date": "2026-12-16T23:13:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Where to use Meta's Muse Image 2 and Muse Video 2: Higgsfield, Meta AI, Artlist, fal and Meta Model API compared by models, pricing, settings and best use.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/874b2f7058fc53dd0369acfd40efcf2dccb3f6ff-5760x3240.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-je1pifkceo4",
+   "title": "Is Meta's New Al Video Model a Game Changer? (Muse Video 2)",
+   "url": "https://www.youtube.com/watch?v=je1PIfKceO4",
+   "date": "2026-12-16T22:44:44Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "gamedev",
+    "video",
+    "image"
+   ],
+   "summary": "👉 Try Muse 2 Video: https://higgsfield.ai/ab/llawhh 📝 All prompts: https://higgsfield.ai/ab/zqospg Meta just dropped an AI video model, and it's actually good. I ran thousands of tests to see if it can compete. Cinema, animation, graphics, short drama, commercials and social media, plus the new image model and how I…",
+   "image": "https://i.ytimg.com/vi/je1PIfKceO4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "je1PIfKceO4"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-16-xkcd-3338-internet-friends",
+   "title": "xkcd 3338: Internet Friends",
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "date": "2026-12-16T22:17:40Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-wt4nbxs9hm8",
+   "title": "Introducing Comfy Tatami | Open-Weight AI PBR Material Generator",
+   "url": "https://www.youtube.com/watch?v=wt4NbXS9HM8",
+   "date": "2026-12-16T20:38:42Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "gamedev",
+    "image"
+   ],
+   "summary": "Comfy Tatami, our first in-house open-weight AI model: a PBR material generator that turns a single texture into a complete material set, right inside ComfyUI. Tatami generates seamless base color, normal, height, roughness and ambient occlusion (AO) maps, ready for Blender, Unreal Engine or any 3D pipeline. ▶ Run it…",
+   "image": "https://i.ytimg.com/vi/wt4NbXS9HM8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "wt4NbXS9HM8"
+   }
+  },
+  {
+   "id": "blog-comfy-org-p-comfy-tatami-open-weight-pbr-material",
+   "title": "Comfy Tatami: Open-weight PBR Material Estimation, Free for Commercial Use",
+   "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+   "date": "2026-12-16T20:19:16Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "With seamless tiling nodes, Comfy Tatami takes you from a text prompt to a tileable PBR material with open weights you can ship with.",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/bb72a9f0-e04d-4ba9-a003-8deda9fb8e7c_1330x570.png",
+   "video": null
+  },
+  {
+   "id": "deepmind-google-blog-introducing-gemini-live-duplex-1-and-gemini-live-1",
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "date": "2026-12-16T20:03:38Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "video",
+    "audio",
+    "models"
+   ],
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "video": {
+    "type": "youtube",
+    "id": "fUG4HaMqnek"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-ftwf6z-cdya",
+   "title": "Migrating the Messages API from Python to Rust",
+   "url": "https://www.youtube.com/watch?v=fTWF6Z_CdyA",
+   "date": "2026-12-16T19:32:27Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Meet the engineers behind the Python-to-Rust migration of the service that handles every Claude Messages API request Arvin Aminpour (Member of Technical Staff, Claude Platform) and Bharat Mediratta (Member of Technical Staff, Claude Platform) discuss how they directed Claude through this large scale Rust rewrite. They…",
+   "image": "https://i.ytimg.com/vi/fTWF6Z_CdyA/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "fTWF6Z_CdyA"
+   }
+  },
+  {
+   "id": "github-com-comfy-org-comfyui-releases-tag-v0-49-2",
+   "title": "ComfyUI v0.49.2",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.2",
+   "date": "2026-12-16T19:29:14Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy-gh",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "ComfyUI v0.49.2",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-a22ukudfhgy",
+   "title": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+   "date": "2026-12-16T18:15:50Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Learn how to edit stems, extend arrangements, and in-paint audio in Lyria 4 without destroying your mix. In Episode 2 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea demonstrate how to isolate specific stem elements and make precise, targeted changes—giving creatives granular…",
+   "image": "https://i.ytimg.com/vi/a22ukUDFHgY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "a22ukUDFHgY"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-0vh2f5fsebi",
+   "title": "A day with Claude Duet",
+   "url": "https://www.youtube.com/watch?v=0vH2F5fSEbI",
+   "date": "2026-12-16T17:56:04Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "agents",
+    "models"
+   ],
+   "summary": "Claude Duet, a proactive agent for work, is out of research preview. Here’s one workday with it, message by message. Now available on iOS, Android, Mac, and web in more than 150 countries. We’re working to bring it to the EEA, the UK, and Switzerland next. Get the app at claude.com/claude-duet",
+   "image": "https://i.ytimg.com/vi/0vH2F5fSEbI/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "0vH2F5fSEbI"
+   }
+  },
+  {
+   "id": "innovation-and-ai-models-and-research-gemini-models-gemini-titanium-frontier-cyber-defense",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "date": "2026-12-16T16:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+   "video": {
+    "type": "mp4",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini-titanium__blog-cover__16-9__hi.mp4"
+   },
+   "also": [
+    {
+     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+     "source": "deepmind",
+     "title": "Advancing frontier cyber defense with Gemini Titanium"
+    }
+   ]
+  },
+  {
+   "id": "huggingface-co-mistralai-nemochonk-nano-95b-a7b-preview",
+   "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "date": "2026-12-16T13:29:19Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 2263 lượt thích, 24547 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-mistralai-nemochonk-flash-422b-a24b-preview",
+   "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "date": "2026-12-16T13:27:53Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 829 lượt thích, 6537 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-blog-huggingface-hugging-face-memo-series-security",
+   "title": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "date": "2026-12-16T12:20:44Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-kqsnjxibctg",
+   "title": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+   "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+   "date": "2026-12-16T12:05:24Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Learn how to build a track from audio, edit lyrics, and translate vocal lines in Lyria 4. In Episode 1 of “How to with Lyria 4,” creative technologist Arlander and research engineer Andrea show how to kick-start your production process using audio references and localized controls. Starting from an audio reference and…",
+   "image": "https://i.ytimg.com/vi/kqsnjxIbCTg/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "kqsnjxIbCTg"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-gdcigyv1bki",
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+   "date": "2026-12-16T10:28:33Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Quantum computers are incredibly sensitive, spending 99.9% of their time correcting errors. A \"passive\" quantum memory, capable of storing fragile quantum bits (qubits) as reliably as a conventional hard drive stores classical bits, has been a dream in the field since the early days. In just six weeks, Stanford…",
+   "image": "https://i.ytimg.com/vi/gDcIGyv1BKI/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "gDcIGyv1BKI"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-zihhp9egkjg",
+   "title": "Custom Nodes: SYSTMS Pose, TimeSlice + AnimateDiff for H3",
+   "url": "https://www.youtube.com/watch?v=zIHHp9eGKjg",
+   "date": "2026-12-16T07:12:50Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image",
+    "video"
+   ],
+   "summary": "Join Comfy's Purz live as he explores three community projects: SYSTMS TimeSlice and SYSTMS Pose, custom nodes by ingi, and Kent's AnimateDiff LoRA for MiniMax H3. TimeSlice creates slit-scan effects that bend time across any video clip, with no models needed. SYSTMS Pose turns a single portrait into a moving face. It…",
+   "image": "https://i.ytimg.com/vi/zIHHp9eGKjg/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "zIHHp9eGKjg"
+   }
+  },
+  {
+   "id": "huggingface-co-loyalai-loyal-6gb",
+   "title": "LoyalAI/loyal-6gb",
+   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+   "date": "2026-12-16T02:51:33Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "models"
+   ],
+   "summary": "Model text-generation đang được quan tâm trên Hugging Face. 755 lượt thích, 302373 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "openai-com-business-customer-stories-deutsche-telekom-iaw",
+   "title": "How Deutsche Telekom turns conversation into connection",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "date": "2026-12-16T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "anthropic-com-news-model-hardware-standard-arm",
+   "title": "Advancing the Model Hardware Standard with Arm",
+   "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+   "date": "2026-12-16T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "agents"
+   ],
+   "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+   "image": "https://assets.claude.com/d21ec8a92c5f5f5fe61cfaa1dde688b9598de4e4.jpg",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-blog-tokenizers-v1-release",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "date": "2026-12-16T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/tokenizers-v1-release/thumbnail.gif",
+   "video": {
+    "type": "mp4",
+    "url": "https://huggingface.co/buckets/tokenizers-community/blog-assets/resolve/v1-announcement/annex/simd-pipeline-light.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-16-2026",
+   "title": "Magnific API: Nano Banana 3, depth maps and background replacement",
+   "url": "https://docs.magnific.com/changelog/2026#december-16-2026",
+   "date": "2026-12-16T00:00:00Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model: POST /v2/images/generate/imagen-nano-banana-3 : Google’s Nano Banana 3, up to 8K, with thinking_level , transparent_background and use_google_search_tool . auto may now pick it too Endpoints: POST /v2/images/depth-map : a depth map of one of your images, drawn by Nano Banana 3 at 2K, with an optional colormap…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "simonwillison-net-2026-dec-15-fly-sprites-datasette-agent",
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "date": "2026-12-15T23:54:07Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to…",
+   "image": "https://img.youtube.com/vi/qYDOK5alwy8/maxresdefault.jpg",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-tvgrq56vteu",
+   "title": "ACE Music V1 Flash in ComfyUI: Free Open-Source AI Music Generator",
+   "url": "https://www.youtube.com/watch?v=tvGRQ56VTEU",
+   "date": "2026-12-15T23:40:55Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "image",
+    "audio"
+   ],
+   "summary": "Describe the sound you want, add your lyrics, and get back a complete song, generated locally in your own workflow. Model highlights: → Text to music: prompt by genre, mood, and sound → Lyrics or instrumental: bring your own lyrics or leave them out → Full tracks: complete songs, not just loops → Open weights: runs…",
+   "image": "https://i.ytimg.com/vi/tvGRQ56VTEU/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "tvGRQ56VTEU"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-15-datasette-agent-sandbox-sprites",
+   "title": "datasette-agent-sandbox-sprites 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+   "date": "2026-12-15T22:58:14Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "coding",
+    "agents"
+   ],
+   "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "simonwillison-net-2026-dec-15-datasette-agent-sandbox",
+   "title": "datasette-agent-sandbox 0.1a0",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "date": "2026-12-15T22:50:58Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-rji-xieb9v8",
+   "title": "Hill climbing with Claude Code",
+   "url": "https://www.youtube.com/watch?v=rjI-Xieb9v8",
+   "date": "2026-12-15T20:52:38Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "An eval is a test that scores your AI app, and hill climbing is a loop that raises the score one change at a time. Learn how to use both with Claude Code, and how to fix five common problems that make a score misleading. Article on evals, hill climbing and the Claude Code skill used in this video:…",
+   "image": "https://i.ytimg.com/vi/rjI-Xieb9v8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "rjI-Xieb9v8"
+   }
+  },
+  {
+   "id": "deepmind-google-blog-lyria-4-evolving-music-generation-into-co-production",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "date": "2026-12-15T18:01:30Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+   "video": {
+    "type": "youtube",
+    "id": "7xRooahzm-8"
+   }
+  },
+  {
+   "id": "blog-google-innovation-and-ai-models-and-research-google-labs-google-flow-agent-preview",
+   "title": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "date": "2026-12-15T18:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "agents"
+   ],
+   "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-7xrooahzm-8",
+   "title": "Making a track with Mathame and Lyria 4",
+   "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+   "date": "2026-12-15T17:57:04Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "audio"
+   ],
+   "summary": "We invited electronic duo Mathame (Matteo and Amedeo), local session musicians, a creative technologist, and a research engineer to Milan for a creative session using Lyria 4. With no rigid goal other than seeing what they could build together, they started from rough fragments—a hummed phone melody and a lyric or…",
+   "image": "https://i.ytimg.com/vi/7xRooahzm-8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "7xRooahzm-8"
+   }
+  },
+  {
+   "id": "google-innovation-and-ai-models-and-research-google-deepmind-gemini-4-accelerating-science",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "date": "2026-12-15T17:30:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+   "video": {
+    "type": "youtube",
+    "id": "gDcIGyv1BKI"
+   },
+   "also": [
+    {
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+     "source": "deepmind",
+     "title": "How Gemini 4 is helping scientists accelerate their research"
+    }
+   ]
+  },
+  {
+   "id": "huggingface-co-blog-multiversecomputingcai-ash-on-a-real-robot-arm",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "date": "2026-12-15T15:47:52Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/ZDcgjs7wMMQBqEwgHW0el.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-azdomrjj3ba",
+   "title": "Nano Banana 3 is live on Runway",
+   "url": "https://www.youtube.com/watch?v=AZdomrjj3BA",
+   "date": "2026-12-15T15:37:46Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "runway-yt",
+   "platform": "Runway",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Edit, restyle and remix images with Google’s latest model.",
+   "image": "https://i.ytimg.com/vi/AZdomrjj3BA/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "AZdomrjj3BA"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-aq1eikqqnfk",
+   "title": "Boris Acket: Instruments in Everything",
+   "url": "https://www.youtube.com/watch?v=Aq1eIkQQNfk",
+   "date": "2026-12-15T15:25:35Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "EINDER is Boris’s ongoing series about the pull between control and surrender. Two vast sheets of ultralight fabric float overhead like an artificial sky, moved by 284 fans and a precisely programmed system. But what happens up there can never be fully controlled. Air currents collide; gravity pulls; turbulence…",
+   "image": "https://i.ytimg.com/vi/Aq1eIkQQNfk/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Aq1eIkQQNfk"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-piowimgs-tm",
+   "title": "Introducing Kling 4.5 Preview | 45-Second AI Video on Higgsfield",
+   "url": "https://www.youtube.com/watch?v=pIOWIMgs_tM",
+   "date": "2026-12-15T15:14:11Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "video"
+   ],
+   "summary": "Kling 4.5 Preview is on Higgsfield. • Generate 45 seconds in one go • Create expressive animation • Give motion a sense of weight • Capture acting up close • Keep characters consistent Try Kling 4.5 Preview for free in select countries: https://higgsfield.ai/",
+   "image": "https://i.ytimg.com/vi/pIOWIMgs_tM/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "pIOWIMgs_tM"
+   }
+  },
+  {
+   "id": "huggingface-co-blog-ibm-research-rad-tfm",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "date": "2026-12-15T15:13:08Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6b19bd9b9cdf7926bd6b22ab/WKT9yxLwroriz9-1ZiCtM.gif",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-ai-science-research-december-2026",
+   "title": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "date": "2026-12-15T15:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-ai-economy-atlas-december-2026",
+   "title": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "date": "2026-12-15T14:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-atlas-2.0-dark.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "elevenlabs-io-blog-eleven-dubbing-v2-5",
+   "title": "Eleven Dubbing V2.5: Natural Sounding Dubs In 90+ Languages.",
+   "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+   "date": "2026-12-15T12:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "elevenlabs",
+   "platform": "ElevenLabs",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "Eleven Dubbing v2.5 is the first dubbing model that can sing. It dubs songs and video in 90+ languages, keeping the original voice and performance.",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/z7j25syff0s-Blog-cover.webp",
+   "video": {
+    "type": "mp4",
+    "url": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b2038dcb02a2bf1a7c131b0/h264_720.mp4"
+   }
+  },
+  {
+   "id": "deepmind-google-blog-gemini-decision-2-a-frontier-decision-model",
+   "title": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "date": "2026-12-15T09:55:26Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://storage.googleapis.com/generativeai-downloads/videos/ForBiggerBlazes.mp4"
+   }
+  },
+  {
+   "id": "github-com-comfy-org-comfyui-releases-tag-v0-49-1",
+   "title": "ComfyUI v0.49.1",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.1",
+   "date": "2026-12-15T02:51:13Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy-gh",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "ComfyUI v0.49.1",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "github-com-comfy-org-comfyui-releases-tag-v0-49-0",
+   "title": "ComfyUI v0.49.0",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0",
+   "date": "2026-12-15T01:20:26Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy-gh",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image",
+    "audio",
+    "models"
+   ],
+   "summary": "Highlights ACE Music V1 Flash Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the \"Seemless Tiling\" and \"Seemless Tiling (VAE)\" nodes. Supported model families: Flux, Ideogram, Krea, MOSS, Qwen Image, Z image, Minimax Image. Spark attention now works on GPUs as old as the 20…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "blog-comfy-org-p-ideogram-46-open-weights-are-now",
+   "title": "Ideogram 4.6 open weights are now available in ComfyUI",
+   "url": "https://blog.comfy.org/p/ideogram-46-open-weights-are-now",
+   "date": "2026-12-15T00:26:18Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "A new cutting edge Open weights image model — text to image and image editing — new Magic Prompt and Snapback nodes for precise edits — Ideogram 4.6 runs natively in ComfyUI.",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/12abef96-ee57-4e45-bf63-57d358836c84_1920x1080.png",
+   "video": null
+  },
+  {
+   "id": "anthropic-com-news-disrupting-deceptive-recruitment-russia",
+   "title": "Disrupting a deceptive recruitment operation",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "date": "2026-12-15T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+   "image": "https://assets.claude.com/0e4f1f705b3d2e48f42be98bdf6e572af63647a0.webp",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-blog-diffusersjs",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "date": "2026-12-15T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "video",
+    "image",
+    "audio"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/diffusersjs/thumbnail.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://huggingface.co/datasets/huggingface/documentation-images/resolve/main/blog/diffusersjs/diffusersjs-launch-video-small.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "huggingface-co-blog-phonon-small",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "date": "2026-12-15T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "audio"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/phonon-small/thumbnail.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://huggingface.co/datasets/gradium/phonon-blog-assets/resolve/main/phonon-small/phonon-small-hero.mp4"
+   },
+   "tries": 1
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-15-2026",
+   "title": "Magnific API: Designs: build, import, export (PSD included), resize, Auto Layers and Auto Resize",
+   "url": "https://docs.magnific.com/changelog/2026#december-15-2026",
+   "date": "2026-12-15T00:00:00Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "API v2 can now build and deliver editable designs, as Magnific’s Designer does. Endpoints: POST /v2/designs : create a design, empty or from a brand kit’s design template GET /v2/designs/{design_identifier} , /fonts , /block-fields , /issues and /dynamic-content : read a design, the fonts and block fields it takes,…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-aodgoqw4dgw",
+   "title": "How Harvey counts on Claude to reason like a lawyer",
+   "url": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+   "date": "2026-12-14T23:44:40Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "models"
+   ],
+   "summary": "For complex legal work, lawyers count on Harvey. To help plan that work step by step, Harvey counts on Claude. Watch Anique Drumright and Niko Grupen from Harvey explain how Claude helps their platform reason through legal work, with lawyers making the final call. Read the full story:…",
+   "image": "https://i.ytimg.com/vi/AODgOqW4DGw/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "AODgOqW4DGw"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-14-sarah-drasner",
+   "title": "Quoting Sarah Drasner",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "date": "2026-12-14T23:01:10Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client…",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-pg61rxsb-sk",
+   "title": "Behind the scenes of Dear Upstairs Neighbors",
+   "url": "https://www.youtube.com/watch?v=PG61RxSb-Sk",
+   "date": "2026-12-14T21:03:59Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "video"
+   ],
+   "summary": "Explore the creative process behind an animated film created by Pixar and DreamWorks alums, an Academy award-winner and AI researchers at Google DeepMind. ___ Keep an eye on socials for more information on Dear Upstairs Neighbor. Subscribe to our channel https://www.youtube.com/@googledeepmind Find us on X…",
+   "image": "https://i.ytimg.com/vi/PG61RxSb-Sk/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "PG61RxSb-Sk"
+   }
+  },
+  {
+   "id": "huggingface-co-apple-flito",
+   "title": "apple/FLiTo",
+   "url": "https://huggingface.co/apple/FLiTo",
+   "date": "2026-12-14T20:22:01Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-to-3d đang được quan tâm trên Hugging Face. 784 lượt thích, 0 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-t-8fcjo9k8",
+   "title": "Introducing widgets on Android",
+   "url": "https://www.youtube.com/watch?v=_T-8fcJO9K8",
+   "date": "2026-12-14T17:54:51Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "models"
+   ],
+   "summary": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date. Now in beta on iOS and Android.",
+   "image": "https://i.ytimg.com/vi/_T-8fcJO9K8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "_T-8fcJO9K8"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-vyf-xvsn4os",
+   "title": "Introducing widgets on iOS",
+   "url": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
+   "date": "2026-12-14T17:54:39Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "models"
+   ],
+   "summary": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date. Now in beta on iOS and Android.",
+   "image": "https://i.ytimg.com/vi/Vyf_xvsn4Os/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Vyf_xvsn4Os"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-z8zepcj1wmk",
+   "title": "Running an Alaskan fishing business with AI",
+   "url": "https://www.youtube.com/watch?v=Z8ZEPCJ1wMk",
+   "date": "2026-12-14T17:09:22Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Kyle Lee is a first-generation fisherman in Alaska. He runs Outerseas, his fishing company, from a boat in Alaska and brings Claude along.",
+   "image": "https://i.ytimg.com/vi/Z8ZEPCJ1wMk/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Z8ZEPCJ1wMk"
+   }
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-14-2026",
+   "title": "Magnific API: Projects: naming conventions, access requests, appearance, preferences and reports",
+   "url": "https://docs.magnific.com/changelog/2026#december-14-2026",
+   "date": "2026-12-14T00:00:00Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "API v2 can now do the rest of what Magnific does with a project. Endpoints: PUT /v2/projects/ /appearance : set a project’s color and cover PUT /v2/projects/ /preferences and POST /v2/projects/hide-all : hide or pin projects in your own list GET, PUT and DELETE /v2/projects/ /naming : the naming convention a project’s…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-gdhai9s6unc",
+   "title": "How to get the most out of Claude Duet",
+   "url": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+   "date": "2026-12-12T19:16:06Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "agents",
+    "models"
+   ],
+   "summary": "Claude Duet, a proactive agent for work, is out of research preview. Here's one workday with it, message by message. Now available on IOS, Android, Mac, and web in more than 150 countries. We're working to bring it to the EEA, the UK, and Switzerland next. Get the app at claude.com/claude-duet Learn more about Claude…",
+   "image": "https://i.ytimg.com/vi/GdhaI9s6Unc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "GdhaI9s6Unc"
+   }
+  },
+  {
+   "id": "huggingface-co-deepseek-ai-deepseek-v4-1-flash-1214",
+   "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "date": "2026-12-12T15:40:56Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image",
+    "models"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 4580 lượt thích, 134345 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-oytdhc3gqug",
+   "title": "Keep exploring. Keep discovering. Keep thinking.",
+   "url": "https://www.youtube.com/watch?v=oYTDHC3gqug",
+   "date": "2026-12-11T22:51:23Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "A food bank in Texas, a PhD student in Tokyo with a floating fish robot, a first-time builder mapping 800 years of Indian history, a developer tracking potholes in Slovenia, and millions more. All of these stories are happening now, and we’re just getting started. Keep exploring. Keep discovering. Keep Thinking.",
+   "image": "https://i.ytimg.com/vi/oYTDHC3gqug/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "oYTDHC3gqug"
+   }
+  },
+  {
+   "id": "deepmind-google-blog-canos-pst-and-canos-switch-easing-power-grid-congestion",
+   "title": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "date": "2026-12-11T14:59:34Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-660frljusbm",
+   "title": "Why a messy table is harder for a robot than a backflip",
+   "url": "https://www.youtube.com/watch?v=660frlJUsBM",
+   "date": "2026-12-11T12:24:09Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://i.ytimg.com/vi/660frlJUsBM/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "660frlJUsBM"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-isi2ooz57lq",
+   "title": "Build With Us: Live Game Jam #5",
+   "url": "https://www.youtube.com/watch?v=iSI2ooZ57LQ",
+   "date": "2026-12-11T07:00:14Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image",
+    "gamedev"
+   ],
+   "summary": "The best creative tools shouldn't live behind a closed door. Join Comfy's Matt Miller and Deep Mehta as they build a game live, from a blank canvas to something you can actually play in the browser, using Comfy Router to generate the 3D models and three.js to bring them to life. Comfy Router gives you one API and one…",
+   "image": "https://i.ytimg.com/vi/iSI2ooZ57LQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "iSI2ooZ57LQ"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-uq5so7qytbe",
+   "title": "Painting walls by day. GPU heists by night.",
+   "url": "https://www.youtube.com/watch?v=UQ5so7QytBE",
+   "date": "2026-12-11T01:36:17Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Workflow",
+   "fields": [
+    "image"
+   ],
+   "summary": "Try this workflow today: https://links.comfy.org/4zDpdE5",
+   "image": "https://i.ytimg.com/vi/UQ5so7QytBE/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "UQ5so7QytBE"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-zld7vlb8kzy",
+   "title": "High Quality Action Shots Made in ComfyUI",
+   "url": "https://www.youtube.com/watch?v=ZlD7VLB8KzY",
+   "date": "2026-12-11T01:33:34Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "",
+   "image": "https://i.ytimg.com/vi/ZlD7VLB8KzY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "ZlD7VLB8KzY"
+   }
+  },
+  {
+   "id": "huggingface-co-blog-training-swarms-part-2",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "date": "2026-12-11T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "huggingface-co-blog-hf-s3ream",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "date": "2026-12-11T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-11-2026",
+   "title": "Magnific API: Image utilities: crop, resize, split grids, variations, metadata and compare",
+   "url": "https://docs.magnific.com/changelog/2026#december-11-2026",
+   "date": "2026-12-11T00:00:00Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "API v2 can now crop, resize and split your images, draw a grid of variations of one, and read or compare them. Endpoints: POST /v2/images/crop : crop to an aspect ratio, around the subject with auto: true , or to an exact frame POST /v2/images/resize : resize to exact pixels, without AI POST /v2/images/split-grid :…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-kua9qgbmpg8",
+   "title": "How to Use Custom Nodes on Comfy Cloud | ComfyUI Extension Manager",
+   "url": "https://www.youtube.com/watch?v=KUA9qgBMpG8",
+   "date": "2026-12-10T23:48:19Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "image"
+   ],
+   "summary": "Most generative media platforms give you a fixed set of their tools. Comfy runs yours: the private node packs your team built, the models and LoRAs your pipeline depends on, and the workflows that make your output your own. With Extension Manager, you can set up a custom environment without leaving the canvas: →…",
+   "image": "https://i.ytimg.com/vi/KUA9qgBMpG8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "KUA9qgBMpG8"
+   }
+  },
+  {
+   "id": "huggingface-co-meta-models-muse-glimmer-1-5-30b",
+   "title": "meta-models/Muse-Glimmer-1.5-30B",
+   "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "date": "2026-12-10T21:32:05Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 1360 lượt thích, 24309 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "deepmind-google-blog-accurate-robust-transcription-for-real-world-audio",
+   "title": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "date": "2026-12-10T17:06:40Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "audio",
+    "agents",
+    "models"
+   ],
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+   "video": {
+    "type": "mp4",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/gemini_transcribe_live_1_contact_center_v8_final_full.mp4"
+   }
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-new-updates-to-synthid-detector",
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "date": "2026-12-10T17:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "models"
+   ],
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-playground-expansion",
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "date": "2026-12-10T17:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "gamedev",
+    "coding"
+   ],
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "g-google-products-and-platforms-products-search-search-live-visual-responses-gemini-4-live",
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "date": "2026-12-10T17:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "and-ai-infrastructure-and-cloud-global-network-american-farm-bureau-federation-partnership",
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "date": "2026-12-10T16:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "deepmind-google-blog-alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "date": "2026-12-10T13:59:25Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "bfl-ai-blog-black-forest-labs-acquires-mimic-robotics",
+   "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+   "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+   "date": "2026-12-10T08:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "bfl",
+   "platform": "Black Forest Labs",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "image"
+   ],
+   "summary": "Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company, and we couldn't be happier to welcome an exceptional team as we extend our work into the physical world.",
+   "image": "https://bfl.ai/api/og/blog/black-forest-labs-acquires-mimic-robotics",
+   "video": null
+  },
+  {
+   "id": "anthropic-com-news-risk-report-updates",
+   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "date": "2026-12-10T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "image": "https://assets.claude.com/b045a1480ff2256200b6f35aa7ed5cf75a3fda97.jpg",
+   "video": null
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-10-2026",
+   "title": "Magnific API: Find creations by name inside a folder",
+   "url": "https://docs.magnific.com/changelog/2026#december-10-2026",
+   "date": "2026-12-10T00:00:00Z",
+   "collected": "2026-12-22T07:02:23Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Listing the creations of a project or folder can now filter by words in their name or prompt. Endpoints: GET /v2/projects/:project_reference/creations : new query parameter, up to 255 characters Behavior: Name or prompt : lists the creations that hold most of the words, still newest first, and combines with the other…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "oogle-innovation-and-ai-technology-developers-tools-google-ai-ultra-eligible-coding-agents",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "date": "2026-12-09T22:30:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-vt5hpls7xdc",
+   "title": "Ideogram 4.6 is now in ComfyUI with open weights",
+   "url": "https://www.youtube.com/watch?v=vt5HPLs7xDc",
+   "date": "2026-12-09T17:13:18Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Getting a good first image is easy. The trouble starts with the second and third edits, when colors drift, faces change, and details get soft. Ideogram 4.6 is built for every edit after the first: → Text to image and editing in one checkpoint → Snapback node restores the pixels your edit didn't touch, so repeat edits…",
+   "image": "https://i.ytimg.com/vi/vt5HPLs7xDc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "vt5HPLs7xDc"
+   }
+  },
+  {
+   "id": "elevenlabs-io-blog-elevenai",
+   "title": "Introducing ElevenAI: Building For The Hybrid Workforce",
+   "url": "https://elevenlabs.io/blog/elevenai",
+   "date": "2026-12-09T12:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "elevenlabs",
+   "platform": "ElevenLabs",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "audio",
+    "agents"
+   ],
+   "summary": "Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.",
+   "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/zi17qygor2b-Main-Page-Thumbnail--10-.webp",
+   "video": {
+    "type": "mp4",
+    "url": "https://eleven-public-cdn.elevenlabs.io/payloadcms/video-derived/6b18c39f9ea2c7dfc4a59ae7/h264_720.mp4"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-wtfrxbappty",
+   "title": "Gemini Nano Banana 3",
+   "url": "https://www.youtube.com/watch?v=WtfRXBappTY",
+   "date": "2026-12-09T09:04:45Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "image",
+    "models"
+   ],
+   "summary": "Join Comfy's Purz live as he explores Nano Banana 3, Google's newest image model, now available in ComfyUI. Nano Banana 3 makes images from text and edits images you give it, at up to 2K resolution. In this stream Purz tries it with real prompts: building scenes from scratch, editing with reference images, putting it…",
+   "image": "https://i.ytimg.com/vi/WtfRXBappTY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "WtfRXBappTY"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-tq8rldtuf3w",
+   "title": "Comfy Desktop now has Apps: ready-made tools built on ComfyUI.",
+   "url": "https://www.youtube.com/watch?v=tQ8RLdtUf3w",
+   "date": "2026-12-09T00:30:50Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Open one, add your input, and hit run. All the power of ComfyUI, none of the nodes. Six apps are available now: → Remove Background → SDR to HDR → Product Ads → Extend Picture → Character Swap → Product Swap Run them on your own GPU or on Comfy Cloud. Apps built on open models are free to run locally, and apps that…",
+   "image": "https://i.ytimg.com/vi/tQ8RLdtUf3w/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "tQ8RLdtUf3w"
+   }
+  },
+  {
+   "id": "bfl-ai-blog-flux-3-1-video",
+   "title": "FLUX 3.1 Video: AI video generator with image, video and audio references",
+   "url": "https://bfl.ai/blog/flux-3-1-video",
+   "date": "2026-12-09T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "bfl",
+   "platform": "Black Forest Labs",
+   "tier": "official",
+   "category": "Benchmark",
+   "fields": [
+    "video",
+    "image",
+    "audio"
+   ],
+   "summary": "FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards. Combine images, clips and audio in one request and get video with sound.",
+   "image": "https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp?w=1200&h=630&q=85&fm=jpg",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/2gpum2i6/production/a6a285a00599e6c57815c5094abe1fad36009a02.mp4"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-r7la6t59mwo",
+   "title": "First Look at HappyWan",
+   "url": "https://www.youtube.com/watch?v=r7la6t59MWo",
+   "date": "2026-12-08T23:18:55Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "runway-yt",
+   "platform": "Runway",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Try Runway: https://app.runwayml.com HappyWan and HappyWan Prime are now available in Runway. Learn what the new models do best, from 45-second clips to standout CGI shots, the quirks to watch for and how to run them with references, keyframes and character swaps. Chapters: 00:00 Intro 00:35 What HappyWan does best…",
+   "image": "https://i.ytimg.com/vi/r7la6t59MWo/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "r7la6t59MWo"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-qq-sqw1niqe",
+   "title": "HappyWan by Alibaba Cloud is now in Comfy via Partner Nodes.",
+   "url": "https://www.youtube.com/watch?v=qQ-sqW1NIQE",
+   "date": "2026-12-08T21:22:39Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "image",
+    "video",
+    "audio"
+   ],
+   "summary": "HappyWan generates up to 45 seconds in a single pass, and it's available now through Partner Nodes. What it can do: → Multiple scenes in the same video → Targeted multi-edits, even in long clips → A cinematic look in any style → Dialogue, music and on-screen text in dozens of languages For teams making ads, explainers…",
+   "image": "https://i.ytimg.com/vi/qQ-sqW1NIQE/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "qQ-sqW1NIQE"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-ash4fgzwrqw",
+   "title": "Nano Banana 3 just raised the bar for AI images",
+   "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
+   "date": "2026-12-08T17:48:23Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "runway-yt",
+   "platform": "Runway",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "image",
+    "models"
+   ],
+   "summary": "Try Runway: https://app.runwayml.com Nano Banana 3 is now available in Runway. See how it compares to Nano Banana Pro, GPT Image 2.6 and Seedream 5.5 across editing, style transfers, realism and prompt adherence, plus how to use it in workflows and App Studio. Chapters: 00:00 Intro 00:30 Editing 02:10 Style transfers…",
+   "image": "https://i.ytimg.com/vi/ash4fgzWrQw/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "ash4fgzWrQw"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-np09kwcqxzu",
+   "title": "Nano Banana 3: Built for creative work",
+   "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+   "date": "2026-12-08T16:56:53Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap,…",
+   "image": "https://i.ytimg.com/vi/Np09kWcQXzU/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Np09kWcQXzU"
+   }
+  },
+  {
+   "id": "deepmind-google-blog-nano-banana-3-brings-precise-creative-control-to-your-images",
+   "title": "Nano Banana 3 brings precise creative control to your images",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "date": "2026-12-08T14:20:38Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+   "video": {
+    "type": "youtube",
+    "id": "Np09kWcQXzU"
+   }
+  },
+  {
+   "id": "deepmind-google-blog-introducing-gemini-helium",
+   "title": "Introducing Gemini Helium",
+   "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+   "date": "2026-12-08T14:20:38Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "models"
+   ],
+   "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "video": {
+    "type": "youtube",
+    "id": "i9DWEDar2ok"
+   }
+  },
+  {
+   "id": "anthropic-com-news-joint-statement-cryptography",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "date": "2026-12-05T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "video": null
+  },
+  {
+   "id": "blog-comfy-org-p-comfy-agent-is-now-available-in-desktop",
+   "title": "Comfy Agent is now available in Desktop",
+   "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+   "date": "2026-12-04T16:35:14Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "image",
+    "agents"
+   ],
+   "summary": "Skills, custom node writing, and better knowledge. Help you in all comfy environments.",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/d830e0e8-e706-404f-af9f-829287aeb974_1920x1080.png",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-3fdxzarbh3s",
+   "title": "How 1 photo can teach a robot a brand-new task",
+   "url": "https://www.youtube.com/watch?v=3fdXzARBH3s",
+   "date": "2026-12-04T14:51:39Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "https://i.ytimg.com/vi/3fdXzARBH3s/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "3fdXzARBH3s"
+   }
+  },
+  {
+   "id": "huggingface-co-atomicchat-qwen4-35b-a3b-uncensored-gguf",
+   "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "date": "2026-12-04T06:23:33Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 4644 lượt thích, 16469910 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-xiuzwuy-mb0",
+   "title": "AI, jobs and the future of the economy",
+   "url": "https://www.youtube.com/watch?v=XIuZWuY_MB0",
+   "date": "2026-12-03T18:09:58Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Will AI change the way we work, earn, and grow the economy? In this episode of Google DeepMind: The Podcast, Professor Hannah Fry talks with Alex Imas, Director of AGI Economics and contributor to the DeepMind Institute. Offering one perspective in a much wider debate among economists and researchers, Alex looks at…",
+   "image": "https://i.ytimg.com/vi/XIuZWuY_MB0/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "XIuZWuY_MB0"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-kmoylr8epyc",
+   "title": "How to Make a Movie Title Sequence with AI (10-Step Process)",
+   "url": "https://www.youtube.com/watch?v=kMOYLR8EPyc",
+   "date": "2026-12-03T14:41:39Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "runway-yt",
+   "platform": "Runway",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Make your own title sequence in Runway: https://app.runwayml.com Learn how to make a movie title sequence with AI in 10 steps, from a blank page to finished opening titles. In this video, I build the opening credits for “Circle 66,” a thriller that doesn't exist yet, starting with a written brief and a generated…",
+   "image": "https://i.ytimg.com/vi/kMOYLR8EPyc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "kMOYLR8EPyc"
+   }
+  },
+  {
+   "id": "huggingface-co-unsloth-qwen4-35b-a3b-gguf",
+   "title": "unsloth/Qwen4-35B-A3B-GGUF",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+   "date": "2026-12-03T04:11:31Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 4561 lượt thích, 40032138 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-qwen-qwen4-35b-a3b",
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "date": "2026-12-03T02:45:46Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image",
+    "models"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 11146 lượt thích, 455790 lượt tải.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "bfl-ai-blog-flux-3-1",
+   "title": "Introducing FLUX 3.1 Image",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "date": "2026-12-03T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "bfl",
+   "platform": "Black Forest Labs",
+   "tier": "official",
+   "category": "New Model",
+   "fields": [
+    "image"
+   ],
+   "summary": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+   "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-ojedzqlk61w",
+   "title": "Capture a scene from any angle.",
+   "url": "https://www.youtube.com/watch?v=ojEdZQLk61w",
+   "date": "2026-12-02T15:19:20Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "runway-yt",
+   "platform": "Runway",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Here’s how we used Runway App Studio to capture a scene from any angle.",
+   "image": "https://i.ytimg.com/vi/ojEdZQLk61w/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "ojEdZQLk61w"
+   }
+  },
+  {
+   "id": "bfl-ai-blog-textur1-graswald",
+   "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
+   "url": "https://bfl.ai/blog/textur1-graswald",
+   "date": "2026-12-02T11:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "bfl",
+   "platform": "Black Forest Labs",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "image"
+   ],
+   "summary": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image.",
+   "image": "https://bfl.ai/api/og/blog/textur1-graswald",
+   "video": null
+  },
+  {
+   "id": "anthropic-com-news-joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+   "date": "2026-12-02T00:00:00Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "anthropic",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "video": null
+  },
+  {
+   "id": "blog-comfy-org-p-the-little-things-that-shipped-in-8a1",
+   "title": "The little things that shipped in November",
+   "url": "https://blog.comfy.org/p/the-little-things-that-shipped-in-8a1",
+   "date": "2026-12-01T21:30:15Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image",
+    "video"
+   ],
+   "summary": "A fullscreen Bounding Boxes editor, video deflicker, tidier links in local ComfyUI, and faster model downloads are just the tip of the iceberg",
+   "image": "https://substackcdn.com/image/fetch/$s_!LEgr!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3a44f570-7145-4110-b711-7dce305ccaac_960x553.gif",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-omjp67yrnxc",
+   "title": "CellGemma: Simulating how cells respond to drugs",
+   "url": "https://www.youtube.com/watch?v=OMJP67YRNXc",
+   "date": "2026-12-01T17:05:42Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Taking a new drug from conception to approval can take 10 to 15 years and cost more than a billion dollars. CellGemma is an open AI model that simulates how cells respond to drugs and other biological perturbations in silico, turning months of physical trial and error into hours on a single GPU. It works by…",
+   "image": "https://i.ytimg.com/vi/OMJP67YRNXc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "OMJP67YRNXc"
+   }
+  },
+  {
+   "id": "eepmind-google-blog-cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "date": "2026-12-01T17:01:46Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/original_videos/cellgemma_dark_1080p_blog.mp4"
+   }
+  },
+  {
+   "id": "eepmind-google-blog-scientific-data-curation-citation-verification-with-google-antigravity",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "date": "2026-12-01T16:58:29Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-bok4ltxjghc",
+   "title": "How to Make Realistic AI Videos (Seedance 2.5)",
+   "url": "https://www.youtube.com/watch?v=BOk4ltxJGHc",
+   "date": "2026-11-30T17:15:29Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "runway-yt",
+   "platform": "Runway",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Try Runway: https://app.runwayml.com AI shots can look realistic on their own and still fall apart the moment you cut them together. This is the filmmaking process behind this teaser trailer video, made with Seedance 2.5 in Runway. Chapters: 00:00 Intro 02:30 The production framework 02:55 Pre-production 06:30…",
+   "image": "https://i.ytimg.com/vi/BOk4ltxJGHc/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "BOk4ltxJGHc"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-k8rdrwqrd20",
+   "title": "How AI is finding the hidden rules of the human brain",
+   "url": "https://www.youtube.com/watch?v=K8rdrWQRd20",
+   "date": "2026-11-24T17:51:08Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "deepmind-yt",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "models"
+   ],
+   "summary": "The human brain remains one of the greatest unsolved mysteries in science. We have roughly 86 billion neurons firing in a way that somehow produces intelligence, and yet the brain is still largely a black box. In the early days of AI, researchers looked to the brain for clues about how to build smarter machines. But…",
+   "image": "https://i.ytimg.com/vi/K8rdrWQRd20/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "K8rdrWQRd20"
+   }
+  },
+  {
+   "id": "deepmind-google-blog-interpreting-mass-spectra-with-google-antigravity",
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "date": "2026-11-24T13:07:53Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Research",
+   "fields": [
+    "agents"
+   ],
+   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "blog-comfy-org-p-comfy-desktop-becomes-your-front",
+   "title": "Comfy Desktop becomes your front door to everything ComfyUI",
+   "url": "https://blog.comfy.org/p/comfy-desktop-becomes-your-front",
+   "date": "2026-11-23T22:52:54Z",
+   "collected": "2026-12-22T06:58:21Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "image"
+   ],
+   "summary": "With version 1.2, Comfy Desktop gets a sleek new dark look and grows from a launcher into a platform.",
+   "image": "https://substackcdn.com/image/fetch/$s_!Z1tq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd5c4e5a7-3851-4a17-80f9-36be558911f1_1920x1400.png",
+   "video": null
+  },
+  {
+   "id": "deepmind-google-blog-finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "date": "2026-11-23T16:59:40Z",
+   "collected": "2026-12-22T06:59:06Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "image": "",
+   "video": null
+  }
+ ]
+}
