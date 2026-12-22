@@ -1,0 +1,2096 @@
+{
+ "checked": "2026-12-22",
+ "picks": [
+  [
+   "Viết kịch bản hook, chia cảnh",
+   "claude",
+   "Claude, Projects",
+   "Giữ được brief và luật thương hiệu trong một chỗ, làm việc dài tốt."
+  ],
+  [
+   "Vẽ concept, storyboard, icon nền trong",
+   "chatgpt",
+   "ChatGPT Images 2.6",
+   "Vẽ và sửa ngay trong chat, có nền trong suốt, có ở mọi gói."
+  ],
+  [
+   "Làm video quảng cáo từ ảnh nhân vật",
+   "higgsfield",
+   "Higgsfield, model video ngoài",
+   "Nhiều model trong một ví credit, so được cùng một lời nhắc."
+  ],
+  [
+   "Nhân biến thể từ một mẫu đang thắng",
+   "higgsfield",
+   "Ad Multiplier",
+   "Đổi hook, nhân vật, CTA từ video 4 đến 30 giây."
+  ],
+  [
+   "Làm trailer hoặc cutscene anime",
+   "higgsfield",
+   "Anime Studio",
+   "Giữ nhân vật, bối cảnh, đạo cụ qua nhiều cảnh, có tiếng."
+  ],
+  [
+   "Chép động tác từ video mẫu",
+   "magnific",
+   "Kling 3.0 Motion Control",
+   "Đưa ảnh nhân vật và video động tác là chạy."
+  ],
+  [
+   "Chữ động, end card, đổi tỉ lệ",
+   "magnific",
+   "Magnific Move",
+   "Sửa bằng lời, xếp lại bố cục khi đổi tỉ lệ, xuất MP4."
+  ],
+  [
+   "Làm nét ảnh hoặc video trước khi giao",
+   "magnific",
+   "Upscaler",
+   "Có kiểu giữ sát ảnh gốc và kiểu vẽ thêm chi tiết."
+  ],
+  [
+   "Làm game mini, playable, tool nội bộ",
+   "claude",
+   "Claude Code",
+   "Đọc cả dự án, tự sửa và chạy thử. Codex của ChatGPT là lựa chọn tương đương."
+  ],
+  [
+   "Tra đối thủ và xu hướng",
+   "chatgpt",
+   "Deep research",
+   "Báo cáo có trích nguồn, sửa được kế hoạch trước khi chạy."
+  ]
+ ],
+ "items": [
+  {
+   "id": "claude",
+   "name": "Claude",
+   "line": "Mạnh nhất ở code, việc nhiều bước và điều khiển công cụ khác",
+   "verdict": "Claude hợp nhất khi việc cần suy nghĩ và làm nhiều bước: viết kịch bản, code game, phân tích số liệu, điều khiển phần mềm khác. Claude không tạo ảnh chụp, tranh minh họa hay video bằng model sinh; Higgsfield và Magnific làm phần đó, ChatGPT cũng tạo được ảnh ngay trong chat. Với video, Claude giúp bằng cách viết kịch bản, làm motion bằng code (Motion, gói Team và Enterprise) và ra lệnh cho công cụ khác qua MCP. Dùng Claude làm đạo diễn và thợ code, còn cảnh quay AI thì lấy ở công cụ chuyên.",
+   "best": [
+    "Claude Code làm được việc lập trình dài: game HTML, playable, script, sửa lỗi nhiều file.",
+    "Nối công cụ ngoài qua MCP, có sẵn connector cho Blender, Adobe, Autodesk Fusion, SketchUp.",
+    "Motion làm animation sửa được từng chữ, từng mốc thời gian và xuất MOV nền trong (Team, Enterprise).",
+    "Skills giữ quy trình riêng, có cả ở gói Free.",
+    "Cowork, Duet, Chrome làm hộ việc vặt trên file, email và web, có bước chờ duyệt."
+   ],
+   "weak": [
+    "Không sinh ảnh chụp, tranh minh họa hay cảnh video; chỉ vẽ sơ đồ, hình bằng code.",
+    "Hạn mức theo cửa sổ 5 giờ và tuần, không công bố con số rõ; việc agent ăn rất nhanh (Ultra bỏ mốc 5 giờ cho tài khoản đã xác minh).",
+    "Motion chỉ có ở Team và Enterprise; không tải được file âm thanh lên, nhạc do nó tự tổng hợp bằng code.",
+    "Nhiều tính năng mới còn beta, như 3D Builds.",
+    "Agent thao tác web có thể bị lệnh ẩn lừa hoặc làm sai, phải xem lại."
+   ],
+   "ads": "Dùng Claude để nghiên cứu đối thủ, viết hook và kịch bản, dựng playable ad bằng code, viết script cho After Effects, Blender hay Unity. Motion hợp làm chữ, số, end card và lớp phủ nền trong; cảnh nhân vật hay gameplay kiểu điện ảnh phải lấy từ công cụ video khác hoặc quay thật.",
+   "plans": [
+    [
+     "Free",
+     "$0",
+     "Chat, web search, chạy code, Artifacts, Design, connectors, với hạn mức thấp."
+    ],
+    [
+     "Pro",
+     "$20/tháng (trả năm $200, khoảng $17/tháng)",
+     "Thêm lượt dùng, Claude Code, Cowork, Duet, Research, Chrome, Microsoft 365, model Opus."
+    ],
+    [
+     "Max",
+     "$100/tháng",
+     "Gấp 5 lượt dùng của Pro, có $100 credit API mỗi tháng và ưu tiên lúc đông."
+    ],
+    [
+     "Ultra",
+     "$200/tháng",
+     "Gấp 10 lượt dùng tuần của Pro, bỏ hạn mức 5 giờ cho tài khoản xác minh, $200 credit API."
+    ],
+    [
+     "Team",
+     "$25/người/tháng (trả năm $20); Premium $125 (trả năm $100)",
+     "Cho 2 đến 150 người, có Motion, quản lý chung; Premium gấp 5 lượt dùng ghế thường."
+    ],
+    [
+     "Enterprise",
+     "$20/người/tháng, trả năm, tối thiểu 20 người",
+     "Cộng phí dùng theo giá API, thêm quản trị và bảo mật."
+    ]
+   ],
+   "tools": [
+    {
+     "name": "Claude Motion",
+     "kind": "video",
+     "what": "Làm animation từ chữ, số liệu, hình, clip bằng code; xuất MP4, GIF hoặc MOV nền trong.",
+     "when": "Khi cần motion chữ, số, overlay, end card mà không cần cảnh quay thật hay nhân vật do AI sinh.",
+     "how": [
+      "Mở claude.ai bằng tài khoản gói Team hoặc Enterprise và đăng nhập.",
+      "Trong ô nhắn tin, bấm Output rồi chọn Motion. Cách khác: mở tab Artifacts và chọn một template Motion.",
+      "Gõ mô tả: ai xem, phát ở đâu, dài bao lâu, khung dọc hay ngang, chữ nào phải hiện.",
+      "Đính kèm logo, ảnh game hoặc số liệu rồi bấm gửi. Chờ đến khi bản animation hiện bên cạnh khung chat và bấm chạy được.",
+      "Sửa bằng chat, ví dụ đổi một dòng chữ hay một mốc giây, hoặc sửa trực tiếp trong editor.",
+      "Muốn chèn clip của mình thì bấm Add video or photo, chọn Video, chọn đoạn cần lấy rồi bấm Add.",
+      "Bấm Share, chọn Export, chọn MP4 hoặc GIF. Nền trong thì có thêm MOV. File tải về máy, thường ở thư mục Downloads."
+     ],
+     "price": "Chỉ gói Team và Enterprise; tính chung vào hạn mức của gói.",
+     "limit": "Không dùng model video, không nhận file âm thanh tải lên; tối đa 5 phút, 12 clip chèn, mỗi clip 60 giây.",
+     "url": "https://support.claude.com/en/articles/17454997-get-started-with-claude-motion",
+     "sample": "Làm animation dọc 9:16 dài 8 giây làm end card cho game mobile bắn rồng. Người xem là game thủ lướt video ngắn. Giây 0 đến 2 logo đập vào, giây 2 đến 5 hiện chữ 'Đổi rồng, đổi vận', giây 5 đến 8 nút 'Chơi ngay' nhấp nháy. Màu cam và tím đậm, chữ to, dễ đọc trên điện thoại.",
+     "links": [
+      {
+       "n": "Get started with Claude Motion",
+       "u": "https://support.claude.com/en/articles/17454997-get-started-with-claude-motion",
+       "vi": "Cách tạo, sửa, chèn video, thu giọng và xuất file."
+      },
+      {
+       "n": "Dashboards và animation với Claude",
+       "u": "https://claude.com/resources/articles/dashboards-and-motion",
+       "vi": "Giới thiệu cách dùng Motion để làm video giải thích."
+      }
+     ]
+    },
+    {
+     "name": "Claude Design",
+     "kind": "image",
+     "what": "Dựng màn hình, bố cục, slide, prototype trên canvas rồi xuất hoặc gửi sang công cụ khác.",
+     "when": "Khi cần mockup UI game, storyboard, bố cục end card, landing page.",
+     "how": [
+      "Mở claude.ai và đăng nhập. Gói Free cũng dùng được.",
+      "Gõ yêu cầu thiết kế ngay trong chat, hoặc mở tab Artifacts để bắt đầu một design mới.",
+      "Đính kèm ảnh chụp màn hình game, design cũ hoặc bộ màu, font của bạn.",
+      "Tả mục tiêu, bố cục, nội dung chữ và người xem. Claude có thể hỏi lại, bạn trả lời ngắn.",
+      "Chờ đến khi thiết kế hiện trên canvas (mặt vẽ) thì xem tổng thể.",
+      "Sửa lớn thì nhắn trong chat. Sửa một chỗ thì để comment ngay chỗ đó. Chỉnh vị trí thì kéo trực tiếp.",
+      "Bấm Export và chọn .zip, PDF, PPTX, Google Slides hoặc HTML. File tải về thư mục Downloads của trình duyệt."
+     ],
+     "price": "Có ở mọi gói, kể cả Free; dùng chung hạn mức, hết hạn mức thì chờ reset.",
+     "limit": "Không sinh ảnh chụp hay tranh minh họa kiểu model ảnh; bản đứng riêng đã đóng ngày 14/12/2026.",
+     "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+     "sample": "Thiết kế 3 phương án end card dọc 9:16 cho game mobile nuôi rồng. Mỗi phương án có logo ở trên, một con rồng chiếm giữa khung, nút 'Chơi ngay' ở dưới. Để chỗ trống an toàn ở mép trên và dưới. Chữ tiếng Việt có dấu, cỡ to.",
+     "links": [
+      {
+       "n": "Get started with Claude Design",
+       "u": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design",
+       "vi": "Cách bắt đầu, sửa trên canvas và các kiểu xuất file."
+      }
+     ]
+    },
+    {
+     "name": "Connectors sáng tạo (Adobe, Blender, Fusion, SketchUp, Ableton, Splice...)",
+     "kind": "agent",
+     "what": "Cho Claude điều khiển hoặc tra cứu phần mềm sáng tạo qua MCP.",
+     "when": "Khi muốn ra lệnh bằng lời để làm việc lặp trong Blender, Adobe hoặc tìm sample âm thanh.",
+     "how": [
+      "Ví dụ với Blender: cài Claude Desktop và Blender (tài liệu ghi từ bản 4.2 trở lên, nên dùng bản mới nhất). Claude trên trình duyệt không nối được Blender.",
+      "Trong Claude Desktop, mở danh mục Connectors, tìm Blender rồi bấm Install.",
+      "Mở trang blender.org/lab/mcp-server, kéo link cài đặt vào cửa sổ Blender và cho phép thêm kho 'lab'.",
+      "Kéo cùng link đó vào Blender lần thứ hai để cài add-on.",
+      "Trong Blender vào Edit, Preferences, Add-ons, tìm BlenderMCP, bật lên và bấm start MCP server. Bước này làm lại mỗi lần mở Blender.",
+      "Về Claude, mở chat mới và nhắc đến Blender. Duyệt quyền khi được hỏi.",
+      "Thấy Claude đọc đúng tên các vật trong cảnh là đã nối được. Lưu file trong Blender để giữ thay đổi."
+     ],
+     "price": "Blender dùng được cả Free (cần Claude Desktop); connector khác trang công bố không nêu gói; Fusion cần thuê bao Fusion.",
+     "limit": "Claude chỉ làm được phần connector mở ra, không thay được người biết dùng phần mềm; cần kiểm kết quả.",
+     "url": "https://www.anthropic.com/news/claude-for-creative-work",
+     "sample": "Dùng Blender: nhìn cảnh đang mở và liệt kê mọi vật kèm số polygon. Đánh dấu vật nào nặng mà hiện rất nhỏ trong camera. Chỉ báo cáo, chưa sửa gì.",
+     "links": [
+      {
+       "n": "Using the Blender Connector in Claude",
+       "u": "https://academy.claude.com/tutorials/using-the-blender-connector-in-claude",
+       "vi": "Cài connector và add-on Blender từng bước, kèm lời nhắc mẫu."
+      },
+      {
+       "n": "Add a custom connector",
+       "u": "https://claude.com/docs/connectors/custom/remote-mcp",
+       "vi": "Cách thêm công cụ chưa có trong danh mục bằng URL."
+      },
+      {
+       "n": "Claude for Creative Work",
+       "u": "https://www.anthropic.com/news/claude-for-creative-work",
+       "vi": "Danh sách connector sáng tạo và mỗi cái làm gì."
+      }
+     ]
+    },
+    {
+     "name": "Claude 3D Builds (beta)",
+     "kind": "3d",
+     "what": "Tả bằng lời, ảnh hay bản vẽ, Claude dựng model 3D sửa được và xuất STL, 3MF, STEP.",
+     "when": "Khi cần đạo cụ, mô hình in 3D, khối thử kích thước; không dành cho nhân vật game có rig.",
+     "how": [
+      "Cần gói Pro, Max hoặc Ultra. Vào Settings, Capabilities và bật Cloud code execution and file creation (giao diện mới ghi Create and edit files).",
+      "Di chuột lên Your library hoặc Artifacts ở thanh bên, bấm dấu +, chọn 3D Builds (có thể nằm trong More).",
+      "Tả vật cần làm, kích thước phải vừa và cách chế tạo, ví dụ loại máy in và nhựa. Trả lời câu Claude hỏi.",
+      "Chờ: thiết kế đầu tiên thường mất vài phút. Thấy mô hình 3D xoay được là đúng.",
+      "Sửa bằng nút Change (khoanh chỗ cần sửa), Parts (gõ số mới), Measure, Section, Explode.",
+      "Bấm Try it để thử trong cảnh vật lý. Muốn thử tải thì nhờ trong chat.",
+      "Bấm Share, chọn Export, chọn STL, 3MF hoặc STEP. File tải về thư mục Downloads."
+     ],
+     "price": "Gói Pro, Max, Ultra (beta); mỗi thiết kế tốn hạn mức hơn một tin chat.",
+     "limit": "Mô phỏng tải chỉ là ước lượng; Claude từ chối vũ khí và nhân vật có bản quyền.",
+     "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+     "sample": "Dùng 3D Builds: làm chân đế để bàn cho một mô hình rồng trang trí. Đường kính 80 mm, cao 20 mm, có rãnh tròn đường kính 50 mm sâu 3 mm để đặt mô hình, mặt trước khắc chữ BOSS. In bằng máy in FDM nhựa PLA.",
+     "links": [
+      {
+       "n": "Get started with Claude 3D Builds",
+       "u": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+       "vi": "Tạo, sửa, thử, in và xuất file từng bước."
+      },
+      {
+       "n": "Claude 3D Builds",
+       "u": "https://claude.com/resources/articles/claude-3d-builds",
+       "vi": "Giới thiệu tính năng và giới hạn."
+      }
+     ]
+    },
+    {
+     "name": "Claude Code",
+     "kind": "code",
+     "what": "Agent lập trình đọc cả dự án, sửa code, chạy test, làm việc nhiều bước.",
+     "when": "Khi làm game HTML, playable ad, tool nội bộ, script cho Unity hay After Effects.",
+     "how": [
+      "Cần gói Pro, Max, Ultra, Team hoặc Enterprise. Tải Claude Desktop cho Windows hoặc macOS từ trang hướng dẫn, chạy file cài.",
+      "Mở Claude, đăng nhập, rồi bấm tab Code ở đầu thanh bên.",
+      "Tạo một thư mục trống trên máy, ví dụ game-thu.",
+      "Ở hàng dưới ô nhắn, chọn môi trường trong nhóm Local, rồi bấm ô chọn thư mục, chọn Open folder… và trỏ vào thư mục đó.",
+      "Chọn chế độ quyền Manual để Claude hỏi trước khi sửa file.",
+      "Gõ việc cần làm bằng tiếng Việt và bấm Enter.",
+      "Xem phần thay đổi (diff), bấm đồng ý hoặc từ chối từng cái. File nằm ngay trong thư mục bạn đã chọn."
+     ],
+     "price": "Pro, Max, Ultra, Team, Enterprise; hoặc trả theo API qua Claude Console.",
+     "limit": "Việc dài ăn hạn mức rất nhanh; người dùng từng phàn nàn chuyện này trong năm 2026.",
+     "url": "https://claude.com/product/claude-code",
+     "sample": "Tôi không biết code. Hãy tạo trong thư mục này một playable ad một file index.html: chạm để bắn bóng nước vào quái, hạ 10 con thì hiện nút 'Chơi ngay'. Màn dọc, chạy được trên điện thoại, không tải gì từ mạng. Làm xong chỉ tôi cách mở để chơi thử.",
+     "links": [
+      {
+       "n": "Get started with the desktop app",
+       "u": "https://code.claude.com/docs/en/desktop-quickstart",
+       "vi": "Cài app, mở tab Code và làm phiên đầu tiên, không cần terminal."
+      },
+      {
+       "n": "Claude Code",
+       "u": "https://claude.com/product/claude-code",
+       "vi": "Các nơi dùng được Claude Code và gói cần có."
+      }
+     ]
+    },
+    {
+     "name": "Claude Cowork",
+     "kind": "agent",
+     "what": "Giao một mục tiêu, Claude làm trên file và công cụ đã nối rồi trả sản phẩm để duyệt.",
+     "when": "Khi cần gom brief, đổi tên và xếp file, làm báo cáo, việc lặp theo lịch.",
+     "how": [
+      "Cần gói trả phí. Cài Claude Desktop nếu muốn Claude làm với file trên máy.",
+      "Tạo một thư mục riêng cho việc này và chép bản sao file vào đó, giữ file gốc ở chỗ khác.",
+      "Mở Claude, đăng nhập. Trong ô nhắn chọn Cowork. Nếu không thấy hai lựa chọn Chat và Cowork thì bạn đang ở giao diện mới, cứ gõ luôn.",
+      "Nối thư mục vừa tạo khi Claude hỏi quyền truy cập file.",
+      "Tả việc và kết quả muốn có, rồi gửi.",
+      "Đọc cách Claude định làm, sửa nếu sai, rồi để nó chạy. Giữ app mở khi đang làm với file trên máy.",
+      "Xem trước và tải kết quả ngay trong phiên, hoặc mở chỗ Claude báo đã ghi file."
+     ],
+     "price": "Pro trở lên, Team và Enterprise.",
+     "limit": "Tốn hạn mức hơn chat thường; điều khiển màn hình vẫn là research preview.",
+     "url": "https://claude.com/product/cowork",
+     "sample": "Trong thư mục này có các video quảng cáo đặt tên lộn xộn. Lập bảng gồm tên file, dung lượng, và tên mới theo mẫu Game_NoiDung_TiLe_Ngay. Chưa đổi tên và không xóa gì cho đến khi tôi duyệt bảng.",
+     "links": [
+      {
+       "n": "Get started with Claude Cowork",
+       "u": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+       "vi": "Cách giao việc đầu tiên và nối thư mục."
+      },
+      {
+       "n": "Cowork trong ba bước",
+       "u": "https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps",
+       "vi": "Bài nhập môn của Claude Academy."
+      }
+     ]
+    },
+    {
+     "name": "Claude Duet",
+     "kind": "agent",
+     "what": "Trợ lý chủ động: gửi tóm tắt đầu ngày, theo dõi email, lịch và nhận việc lớn chạy nền.",
+     "when": "Khi muốn có người nhắc việc, theo dõi phản hồi của khách hay đội.",
+     "how": [
+      "Cần gói Pro, Max, Ultra hoặc Team ở nước được hỗ trợ. Team thì chủ tổ chức phải bật.",
+      "Mở claude.ai/duet trên web, hoặc tải app cho iPhone, Android, Mac.",
+      "Đăng nhập bằng tài khoản Claude.",
+      "Nối email, lịch và các app hằng ngày. Chỉ nối thứ bạn thật sự muốn nó đọc.",
+      "Nhắn việc bằng chữ hoặc giọng nói.",
+      "Đọc kỹ bản nháp và yêu cầu duyệt trước khi đồng ý gửi.",
+      "File hoàn chỉnh nằm ở tab Make."
+     ],
+     "price": "Pro, Max, Ultra, Team ở nước được hỗ trợ, không tính thêm tiền; dùng chung hạn mức.",
+     "limit": "Chạy nền cũng trừ hạn mức tuần; chưa hỗ trợ gói trả phí thanh toán ở EEA, Anh, Thụy Sĩ.",
+     "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+     "sample": "Mỗi sáng thứ Hai, tóm tắt email chưa trả lời về các task video quảng cáo và lịch trong tuần. Xếp theo hạn gần nhất. Chỉ soạn nháp trả lời, không tự gửi.",
+     "links": [
+      {
+       "n": "Get started with Claude Duet",
+       "u": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+       "vi": "Duet làm được gì, cách bắt đầu và giới hạn."
+      }
+     ]
+    },
+    {
+     "name": "Claude in Chrome",
+     "kind": "agent",
+     "what": "Tiện ích Chrome đọc trang, bấm, điền form trên các web bạn đã đăng nhập.",
+     "when": "Khi cần gom ref quảng cáo, đối thủ, hoặc thao tác lặp trên web.",
+     "how": [
+      "Mở Google Chrome trên máy tính. Trình duyệt khác và điện thoại không dùng được.",
+      "Vào Chrome Web Store, tìm Claude in Chrome, bấm Add to Chrome.",
+      "Đăng nhập tài khoản Claude gói trả phí khi được hỏi.",
+      "Bấm biểu tượng mảnh ghép trên thanh công cụ, bấm ghim cạnh Claude, rồi cấp quyền nó yêu cầu.",
+      "Bấm biểu tượng Claude để mở bảng bên.",
+      "Gõ việc cần làm. Claude đọc trang đang mở và có thể bấm, gõ, điền form.",
+      "Theo dõi và duyệt. Thấy nó làm lạ thì dừng lại."
+     ],
+     "price": "Mọi gói trả phí.",
+     "limit": "Trang web có thể cài lệnh ẩn để lái Claude; tránh dùng cho ngân hàng, mật khẩu, dữ liệu nhạy cảm.",
+     "url": "https://claude.com/claude-for-chrome",
+     "sample": "Đọc trang đang mở và lập bảng các video quảng cáo game đang hiện: tên game, câu chữ đầu tiên, kiểu hook. Chỉ đọc, không bấm mua, không đăng nhập thêm, không gửi gì.",
+     "links": [
+      {
+       "n": "Get started with Claude in Chrome",
+       "u": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
+       "vi": "Cài tiện ích và dùng lần đầu."
+      }
+     ]
+    },
+    {
+     "name": "Research",
+     "kind": "research",
+     "what": "Tự tìm nhiều nguồn rồi tổng hợp báo cáo có dẫn nguồn.",
+     "when": "Khi nghiên cứu thị trường game, đối thủ, xu hướng creative.",
+     "how": [
+      "Cần gói trả phí. Bật web search trước.",
+      "Mở chat mới trên web hoặc Claude Desktop.",
+      "Bấm dấu + ở góc dưới bên trái khung chat, chọn Research.",
+      "Thấy chỉ báo màu xanh ở dưới khung chat là đã bật.",
+      "Gõ câu hỏi có phạm vi, thị trường và mốc thời gian rồi gửi.",
+      "Chờ đến khi báo cáo hiện ra. Mở lại các nguồn quan trọng để kiểm.",
+      "Bấm vào chỉ báo xanh để tắt Research khi xong."
+     ],
+     "price": "Pro, Max, Ultra, Team, Enterprise.",
+     "limit": "Ăn hạn mức nhanh hơn chat thường; trên điện thoại chỉ tìm web, bỏ qua connectors.",
+     "url": "https://support.claude.com/en/articles/11088861-use-research-on-claude",
+     "sample": "Nghiên cứu xu hướng video quảng cáo game mobile thể loại bắn súng trong 3 tháng gần đây. Cho tôi 5 kiểu hook hay gặp, mỗi kiểu có nguồn dẫn. Chỗ nào không chắc thì ghi rõ là không chắc.",
+     "links": [
+      {
+       "n": "Use research on Claude",
+       "u": "https://support.claude.com/en/articles/11088861-use-research-on-claude",
+       "vi": "Cách bật Research và giới hạn."
+      }
+     ]
+    },
+    {
+     "name": "Skills",
+     "kind": "agent",
+     "what": "Đóng gói quy trình thành bộ hướng dẫn để Claude làm đúng kiểu của bạn mỗi lần.",
+     "when": "Khi có việc lặp như checklist QA video, quy tắc đặt tên, công thức hook.",
+     "how": [
+      "Vào Settings, Capabilities và bật code execution cùng file creation.",
+      "Mở danh sách skills, bật hoặc tắt từng cái.",
+      "Cách dễ nhất cho người mới: nhờ Claude viết skill từ quy trình của bạn rồi đọc lại cho đúng.",
+      "Nén thư mục skill thành file ZIP. Trong thư mục phải có file SKILL.md và tên thư mục trùng tên skill.",
+      "Vào Plugins, bấm Add, chọn Upload plugin và tải file ZIP lên.",
+      "Mở chat mới, nhờ một việc đúng loại đó. Thấy Claude làm theo quy tắc của bạn là được."
+     ],
+     "price": "Mọi gói, kể cả Free.",
+     "limit": "Chỉ cài skill từ nguồn tin cậy vì skill có thể chứa code và lệnh gọi mạng.",
+     "url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude",
+     "sample": "Giúp tôi tạo một skill tên qa-video-quang-cao. Mỗi lần tôi gửi ảnh khung hình, hãy kiểm: chữ có đọc được trên điện thoại, chữ có lấn mép, nút kêu gọi có rõ, 3 giây đầu có hook. Trả kết quả thành bảng lỗi và cách sửa. Hỏi tôi nếu còn thiếu thông tin.",
+     "links": [
+      {
+       "n": "Use skills in Claude",
+       "u": "https://support.claude.com/en/articles/12512180-use-skills-in-claude",
+       "vi": "Bật, tải lên và chia sẻ skill."
+      },
+      {
+       "n": "Creating your first skill",
+       "u": "https://academy.claude.com/tutorials/creating-your-first-skill",
+       "vi": "Bài tạo skill đầu tiên của Claude Academy."
+      }
+     ]
+    },
+    {
+     "name": "Artifacts",
+     "kind": "code",
+     "what": "Tạo trang, công cụ tương tác, dashboard, tài liệu chạy ngay trong Claude và chia sẻ được.",
+     "when": "Khi muốn thử nhanh cơ chế game, làm máy tính chỉ số, trang duyệt ý tưởng.",
+     "how": [
+      "Mở claude.ai và đăng nhập.",
+      "Nhờ một thứ cụ thể ngay trong chat, ví dụ một trò chơi nhỏ hoặc một máy tính chỉ số.",
+      "Chờ đến khi sản phẩm mở ra bên cạnh khung chat.",
+      "Bấm thử. Muốn sửa thì tả lỗi hoặc thay đổi trong chat.",
+      "Tìm lại ở claude.ai/artifacts (có gói gọi là Your library, chọn tab Artifacts).",
+      "Với tài liệu, slide, design, animation thì bấm Export. Với bản cũ thì dùng nút tải ở đầu khung artifact.",
+      "Muốn chia sẻ thì dùng web hoặc Claude Desktop. Mặc định là riêng tư."
+     ],
+     "price": "Có ở gói Free trở lên; tính vào hạn mức.",
+     "limit": "Hợp với bản thử và công cụ nhỏ, chưa phải nơi phát hành game hoàn chỉnh.",
+     "url": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+     "sample": "Làm một công cụ nhỏ tính chi phí quảng cáo game: tôi nhập số tiền chi, số lượt cài và doanh thu, nó hiện CPI và ROAS. Giao diện tiếng Việt, có ví dụ sẵn và giải thích CPI, ROAS bằng một câu dễ hiểu.",
+     "links": [
+      {
+       "n": "What are artifacts",
+       "u": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them",
+       "vi": "Tạo, sửa, tìm lại và xuất artifact."
+      },
+      {
+       "n": "Custom artifacts",
+       "u": "https://academy.claude.com/tutorials/build-custom-artifacts-with-claude",
+       "vi": "Bài làm và chia sẻ công cụ bằng artifact."
+      }
+     ]
+    },
+    {
+     "name": "Claude for Microsoft 365",
+     "kind": "office",
+     "what": "Add-in đưa Claude vào Excel, PowerPoint, Word và Outlook.",
+     "when": "Khi làm bảng chi phí UA, phân tích số liệu creative, slide pitch game.",
+     "how": [
+      "Cần gói Claude trả phí và Excel, PowerPoint hoặc Word.",
+      "Vào Microsoft Marketplace (AppSource), tìm Claude for Microsoft 365 và cài.",
+      "Mở Excel hoặc PowerPoint, vào menu Add-ins và bật Claude.",
+      "Đăng nhập tài khoản Claude trong bảng hiện ra.",
+      "Mở đúng file cần làm vì add-in chỉ đọc file đang mở.",
+      "Gõ yêu cầu, xem thay đổi và duyệt.",
+      "Lưu file như bình thường trong Office."
+     ],
+     "price": "Mọi gói trả phí.",
+     "limit": "Chỉ đọc và ghi file đang mở.",
+     "url": "https://claude.com/claude-for-excel",
+     "sample": "Trong sheet này mỗi dòng là một video quảng cáo. Thêm cột CPI và CTR bằng công thức, tô đậm 5 video CPI thấp nhất, và viết 3 nhận xét ngắn. Không xóa dữ liệu gốc.",
+     "links": [
+      {
+       "n": "Claude for Microsoft 365",
+       "u": "https://claude.com/claude-for-excel",
+       "vi": "Trang cài đặt add-in cho Office."
+      },
+      {
+       "n": "Work across Microsoft 365 apps",
+       "u": "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps",
+       "vi": "Cách để Claude làm liên nhiều app Office."
+      }
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "id": "UAmKyyZ-b9E",
+     "title": "Introducing Cowork: Claude Code for the rest of your work",
+     "by": "Anthropic",
+     "what": "Giới thiệu cách giao việc cho Cowork và nhận lại sản phẩm."
+    },
+    {
+     "id": "AJpK3YTTKZ4",
+     "title": "Introducing Claude Code",
+     "by": "Anthropic",
+     "what": "Video ra mắt Claude Code, bản cũ từ lúc còn preview, giao diện đã khác nhiều."
+    },
+    {
+     "id": "KA-eZWPJMVY",
+     "title": "Claude Motion Tutorial for Beginners: How It Works + Step-by-Step Guide",
+     "by": "Enkay Studio",
+     "what": "Hướng dẫn làm animation đầu tiên bằng Claude Motion."
+    },
+    {
+     "id": "uWNWc6rQtcg",
+     "title": "Claude Motion Tutorial in 9 mins : AI video & Motion Graphics With Claude AI",
+     "by": "Beyond Hype by Bverse",
+     "what": "Làm motion graphics bằng Claude trong khoảng 9 phút."
+    },
+    {
+     "id": "0YWdV0wYOtM",
+     "title": "How to Connect Claude to Blender tutorial: The Official Way (2026)",
+     "by": "Dexter Tutorials",
+     "what": "Nối Claude với Blender bằng connector chính thức."
+    },
+    {
+     "id": "WaGIc9KJRwE",
+     "title": "How to Connect Blender to Claude AI (Official Method) - Blender MCP Setup",
+     "by": "AI Wired Official",
+     "what": "Cài Blender MCP để điều khiển Blender bằng lời."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Claude Pricing",
+     "u": "https://claude.com/pricing"
+    },
+    {
+     "n": "Claude Changelog",
+     "u": "https://claude.com/changelog"
+    },
+    {
+     "n": "Claude Changelog trang 2",
+     "u": "https://claude.com/changelog?page=2"
+    },
+    {
+     "n": "Can Claude produce images?",
+     "u": "https://support.claude.com/en/articles/9002504-can-claude-produce-images"
+    },
+    {
+     "n": "Get started with Claude Motion",
+     "u": "https://support.claude.com/en/articles/17454997-get-started-with-claude-motion"
+    },
+    {
+     "n": "Claude for Creative Work",
+     "u": "https://www.anthropic.com/news/claude-for-creative-work"
+    },
+    {
+     "n": "Claude 3D Builds",
+     "u": "https://claude.com/resources/articles/claude-3d-builds"
+    },
+    {
+     "n": "Get started with Claude Design",
+     "u": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+    },
+    {
+     "n": "Custom connectors",
+     "u": "https://claude.com/docs/connectors/custom/remote-mcp"
+    },
+    {
+     "n": "The Register: phàn nàn hạn mức",
+     "u": "https://www.theregister.com/2026/01/05/claude_devs_usage_limits/"
+    },
+    {
+     "n": "MacRumors: hạn mức Claude Code",
+     "u": "https://www.macrumors.com/2026/03/26/claude-code-users-rapid-rate-limit-drain-bug/"
+    },
+    {
+     "n": "Claude Code",
+     "u": "https://claude.com/product/claude-code"
+    },
+    {
+     "n": "Claude Cowork",
+     "u": "https://claude.com/product/cowork"
+    },
+    {
+     "n": "Claude Duet",
+     "u": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+    },
+    {
+     "n": "Claude in Chrome",
+     "u": "https://claude.com/claude-for-chrome"
+    },
+    {
+     "n": "Research",
+     "u": "https://support.claude.com/en/articles/11088861-use-research-on-claude"
+    },
+    {
+     "n": "Skills",
+     "u": "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+    },
+    {
+     "n": "Claude for Microsoft 365",
+     "u": "https://claude.com/claude-for-excel"
+    },
+    {
+     "n": "Dashboards và animation với Claude",
+     "u": "https://claude.com/resources/articles/dashboards-and-motion"
+    },
+    {
+     "n": "Using the Blender Connector in Claude",
+     "u": "https://academy.claude.com/tutorials/using-the-blender-connector-in-claude"
+    },
+    {
+     "n": "Get started with Claude 3D Builds",
+     "u": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds"
+    },
+    {
+     "n": "Get started with the desktop app",
+     "u": "https://code.claude.com/docs/en/desktop-quickstart"
+    },
+    {
+     "n": "Get started with Claude Cowork",
+     "u": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork"
+    },
+    {
+     "n": "Cowork trong ba bước",
+     "u": "https://academy.claude.com/tutorials/get-started-in-claude-cowork-in-three-steps"
+    },
+    {
+     "n": "Get started with Claude in Chrome",
+     "u": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome"
+    },
+    {
+     "n": "Creating your first skill",
+     "u": "https://academy.claude.com/tutorials/creating-your-first-skill"
+    },
+    {
+     "n": "What are artifacts",
+     "u": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+    },
+    {
+     "n": "Custom artifacts",
+     "u": "https://academy.claude.com/tutorials/build-custom-artifacts-with-claude"
+    },
+    {
+     "n": "Work across Microsoft 365 apps",
+     "u": "https://support.claude.com/en/articles/13892150-work-across-microsoft-365-apps"
+    }
+   ],
+   "platform": "Anthropic",
+   "cover": "claude-5-6",
+   "site": "https://claude.ai/"
+  },
+  {
+   "id": "chatgpt",
+   "name": "ChatGPT",
+   "line": "Trợ lý đa năng: tạo ảnh và GIF, viết code, làm việc nhiều bước trong một chỗ",
+   "verdict": "ChatGPT hợp làm trung tâm hằng ngày: nghĩ ý tưởng, vẽ ảnh, làm GIF, nghiên cứu và viết code game. Sora đã đóng, nên nó không còn tự làm video mà phải gọi Runway hoặc HeyGen qua plugin. So với Claude, điểm khác rõ là có sẵn tạo ảnh; còn Higgsfield và Magnific chuyên sâu hơn cho việc sản xuất hình và video. Dùng ChatGPT khi cần một chỗ lo từ brief, concept, ảnh đến tool nhỏ, rồi chuyển khâu video sang dịch vụ chuyên.",
+   "best": [
+    "Tạo và sửa ảnh ngay trong chat bằng Images 2.6, có ở mọi gói, làm được nền trong suốt",
+    "Làm GIF lặp từ chữ hoặc từ ảnh tĩnh, hợp để thử chuyển động nhanh",
+    "Codex viết, chạy và sửa code; dùng được trên web, desktop, điện thoại",
+    "Work làm việc nhiều bước và xuất file; GPT-6.3 Astra trong Work và Codex đọc được video, âm thanh",
+    "Kho plugin nối sang dịch vụ ngoài, trong đó có Runway và HeyGen để làm video"
+   ],
+   "weak": [
+    "Không còn trình tạo video riêng: Sora web và app đóng 26/4/2026, API đóng 24/9/2026",
+    "Muốn làm video phải nối tài khoản dịch vụ ngoài và có thể tốn thêm credit của dịch vụ đó",
+    "Agent mode đã bỏ, trình duyệt Atlas ngừng từ 9/8/2026, custom GPT ngừng ngày 11/12/2026 (một số Enterprise được hoãn)",
+    "Canvas không còn trên các model từ GPT-5.5 trở đi",
+    "Plus và Business Standard có hạn mức 5 giờ và hạn mức tuần, dùng chung giữa ChatGPT và Codex, tạo ảnh cũng trừ vào đó"
+   ],
+   "ads": "Dùng để viết kịch bản hook, phân tích video quảng cáo mẫu bằng Work, vẽ storyboard, key art, end card và GIF thử chuyển động. Với game, Codex giúp dựng nguyên mẫu chạy trên trình duyệt, viết script công cụ và sửa lỗi. Video hoàn chỉnh vẫn nên làm ở Runway, HeyGen hoặc nền tảng video chuyên.",
+   "plans": [
+    [
+     "Free",
+     "$0",
+     "Chat cơ bản, tạo ảnh và voice có giới hạn, thử Codex việc nhỏ."
+    ],
+    [
+     "Go",
+     "$8/tháng",
+     "Nhiều tin nhắn, ảnh và upload hơn Free, có thể có quảng cáo."
+    ],
+    [
+     "Plus",
+     "$20/tháng",
+     "Model mạnh, Codex, Work, Sites, voice có video và chia sẻ màn hình."
+    ],
+    [
+     "Pro",
+     "$100, $200 hoặc $500/tháng",
+     "Ba mức dùng cao hơn, không có hạn mức 5 giờ."
+    ],
+    [
+     "Business",
+     "$20/người/tháng (trả năm) hoặc $25 (trả tháng), từ 2 người",
+     "Không gian làm việc chung có quản trị, mặc định không lấy dữ liệu để huấn luyện."
+    ],
+    [
+     "Enterprise",
+     "Chưa tìm thấy giá công bố",
+     "Thêm bảo mật và quản trị cho tổ chức lớn, liên hệ bán hàng."
+    ]
+   ],
+   "tools": [
+    {
+     "name": "Runway plugin trong ChatGPT",
+     "kind": "video",
+     "what": "Tạo và sửa video, ảnh, âm thanh bằng tài khoản Runway ngay trong chat, có Ad Director.",
+     "when": "Khi đã có brief hoặc ảnh sản phẩm, game và muốn ra video quảng cáo nhiều cảnh.",
+     "how": [
+      "Vào chatgpt.com, đăng nhập. Chuẩn bị sẵn một tài khoản Runway còn credit.",
+      "Mở Plugins ở thanh bên và tìm Runway.",
+      "Bấm Install plugin rồi đăng nhập Runway, đọc quyền được xin trước khi đồng ý.",
+      "Vào phần cài đặt plugin, mục Runway, Permissions và chọn Always ask, để ChatGPT phải hỏi trước khi tạo (vì tạo là tốn credit).",
+      "Mở chat mới, gõ @ rồi chọn Runway. Đính kèm ảnh game của bạn bằng nút +.",
+      "Dán lời nhắc, đọc đề xuất, đồng ý thì mới cho tạo.",
+      "Chờ đến khi video xem trước hiện trong chat. File gốc nằm trong workspace Runway của bạn, mở Runway để tải về."
+     ],
+     "price": "Tùy gói ChatGPT và tài khoản Runway. Chưa tìm thấy giá công bố cho riêng plugin.",
+     "limit": "Model và tính năng dùng được phụ thuộc gói Runway bạn nối vào.",
+     "url": "https://openai.com/business/plugins/runway/",
+     "sample": "@Runway Make a 5 second vertical 9:16 video from the attached image. The small dragon flies toward the camera over a burning village, the camera slowly pulls back. Stylized 3D game look. No text, no logo. Ask me before generating. (Nghĩa: video dọc 5 giây từ ảnh đính kèm, rồng nhỏ bay về phía máy quay, máy lùi chậm, phong cách game 3D, không chữ.)",
+     "links": [
+      {
+       "n": "Runway plugin",
+       "u": "https://openai.com/business/plugins/runway/",
+       "vi": "Plugin làm được gì và cài thế nào."
+      },
+      {
+       "n": "Connecting to Runway MCP",
+       "u": "https://help.runwayml.com/hc/en-us/articles/51931843164691-Connecting-to-Runway-MCP",
+       "vi": "Nối Runway với ChatGPT, credit và quyền Always ask."
+      }
+     ]
+    },
+    {
+     "name": "HeyGen plugin trong ChatGPT",
+     "kind": "video",
+     "what": "Làm video từ chữ hoặc ảnh, nổi bật là video người dẫn ảo, qua tài khoản HeyGen.",
+     "when": "Khi cần video có người nói, giới thiệu game hoặc bản lồng tiếng thử.",
+     "how": [
+      "Vào chatgpt.com và đăng nhập.",
+      "Mở Plugins ở thanh bên và tìm HeyGen.",
+      "Bấm Connect HeyGen và duyệt quyền. Chưa có tài khoản HeyGen thì tạo ngay ở bước này.",
+      "Mở chat mới, gõ @ rồi chọn HeyGen.",
+      "Dán lời nhắc, ghi rõ độ dài, khung dọc hay ngang, ngôn ngữ và lời thoại.",
+      "Chờ đến khi video hiện trong chat, bấm xem và nghe hết một lượt.",
+      "Sai lời hay giọng thì nhắn sửa đúng một điểm. Mỗi lần tạo lại có thể tốn credit HeyGen."
+     ],
+     "price": "Tốn credit của gói HeyGen. Chưa tìm thấy giá công bố cho riêng plugin.",
+     "limit": "Phải có tài khoản HeyGen, hạn mức tính theo bên HeyGen.",
+     "url": "https://www.heygen.com/docs/mcp/open-ai",
+     "sample": "@HeyGen Create a 15 second vertical video. A friendly virtual presenter (not a real person) says in Vietnamese: \"Làng đang cháy! Chọn đúng rồng để cứu mọi người.\" Energetic tone, simple fantasy background. (Nghĩa: video dọc 15 giây, người dẫn ảo đọc câu thoại tiếng Việt, giọng sôi nổi.)",
+     "links": [
+      {
+       "n": "HeyGen trong ChatGPT",
+       "u": "https://www.heygen.com/docs/mcp/open-ai",
+       "vi": "Ba bước tìm, nối và tạo video đầu tiên."
+      }
+     ]
+    },
+    {
+     "name": "ChatGPT Images 2.6",
+     "kind": "image",
+     "what": "Tạo và sửa ảnh, làm GIF, nền trong suốt, vẽ phác rồi dựng ảnh, lưu ảnh tham chiếu.",
+     "when": "Khi cần concept, storyboard, icon, end card hoặc GIF thử chuyển động.",
+     "how": [
+      "Vào chatgpt.com và đăng nhập.",
+      "Mở Images (nếu thấy nút Create thì bấm trước), hoặc tả ảnh ngay trong ô chat.",
+      "Chọn tỉ lệ khung ở menu, ví dụ dọc cho quảng cáo điện thoại.",
+      "Có ảnh nhân vật hay UI của mình thì đính kèm và nói rõ ảnh đó dùng để làm gì.",
+      "Dán lời nhắc, gửi đi và chờ ảnh hiện ra.",
+      "Sửa trên web: mở ảnh, bấm Comment, bấm vào chỗ cần sửa, gõ yêu cầu, bấm Send. Trên điện thoại dùng Edit.",
+      "Ưng thì mở ảnh và bấm Download (điện thoại bấm Save, mũi tên xuống). Ảnh cũng nằm lại trong mục Images."
+     ],
+     "price": "Mọi gói. Images with thinking cần Plus, Pro hoặc Business.",
+     "limit": "Vùng sửa có thể lan ra ngoài chỗ chọn, và không sửa được GIF tải từ ngoài lên.",
+     "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+     "sample": "Vertical 9:16 key art for a mobile game ad. A small original blue dragon stands on a broken castle wall, a huge lava monster rises behind it. Low camera angle, warm orange light from the right, stylized 3D cartoon. Big title text \"SAVE THE VILLAGE\" at the top, no other text. (Nghĩa: ảnh dọc cho quảng cáo, rồng xanh trước quái dung nham, góc thấp, chữ lớn ở trên.)",
+     "links": [
+      {
+       "n": "Images in ChatGPT",
+       "u": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+       "vi": "Tạo, sửa, đổi tỉ lệ, làm GIF và nền trong suốt."
+      },
+      {
+       "n": "Image prompting",
+       "u": "https://developers.openai.com/api/docs/guides/image-prompting",
+       "vi": "Cách viết lời nhắc ảnh theo hướng dẫn của OpenAI."
+      }
+     ]
+    },
+    {
+     "name": "ChatGPT Work",
+     "kind": "agent",
+     "what": "Agent làm việc nhiều bước: nghiên cứu, phân tích, tạo file, xem video và âm thanh.",
+     "when": "Khi cần thành phẩm, ví dụ bảng phân tích quảng cáo mẫu hoặc kế hoạch A/B.",
+     "how": [
+      "Vào chatgpt.com hoặc mở app ChatGPT, đăng nhập tài khoản gói trả phí.",
+      "Nếu thấy nút chuyển Chat/Work thì chọn Work. Không thấy thì cứ tả việc trong ô chat.",
+      "Bấm + để đính kèm file, ví dụ video quảng cáo mẫu hoặc bảng số liệu.",
+      "Viết rõ thành phẩm cần nhận: bảng gì, mấy cột, bao nhiêu ý.",
+      "Gửi đi và để nó làm. Nếu nó hỏi hay xin phép thì đọc kỹ rồi trả lời.",
+      "Xong thì mở file kết quả, kiểm vài chỗ bằng mắt.",
+      "Nhắn yêu cầu sửa ngay trong chat đó, rồi tải file về."
+     ],
+     "price": "Gói trả phí đủ điều kiện, dùng hạn mức chung với Codex.",
+     "limit": "Web và điện thoại không đọc trực tiếp được file trong máy.",
+     "url": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt",
+     "sample": "Xem video quảng cáo tôi đính kèm. Lập bảng theo từng giây: trên hình có gì, chữ gì, âm thanh gì. Sau đó đề xuất 3 ý hook khác cho 3 giây đầu của game đánh quái của tôi. Viết tiếng Việt, câu ngắn.",
+     "links": [
+      {
+       "n": "Agentic tools in ChatGPT",
+       "u": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt",
+       "vi": "Khi nào dùng Chat, Work, Codex và cách bắt đầu."
+      }
+     ]
+    },
+    {
+     "name": "Codex",
+     "kind": "code",
+     "what": "Agent lập trình: viết, chạy test, sửa lỗi và làm việc với repository.",
+     "when": "Khi làm game web, tool cho Unity hoặc script tự động hóa việc lặp.",
+     "how": [
+      "Tải app ChatGPT cho máy tính bằng nút Download ChatGPT ở trang hướng dẫn, rồi đăng nhập.",
+      "Tạo một thư mục trống mới, ví dụ game-thu. Không dùng thư mục có file quan trọng.",
+      "Trong ô chọn sản phẩm của app, chọn Codex.",
+      "Mở thư mục game-thu làm dự án và bắt đầu chat mới.",
+      "Dán lời nhắc. Khi nó xin chạy lệnh hay sửa file thì đọc rồi mới đồng ý.",
+      "Chờ nó báo xong, mở file index.html trong thư mục bằng trình duyệt để chơi thử.",
+      "Gặp lỗi thì tả đúng điều bạn thấy, ví dụ bấm nút không có gì xảy ra. Game nằm ngay trong thư mục đó."
+     ],
+     "price": "Free và Go chỉ việc nhẹ; Plus trở lên đầy đủ hơn, hết hạn mức thì mua thêm credit.",
+     "limit": "Việc lớn ăn hạn mức nhanh, xem ở Settings > Usage.",
+     "url": "https://learn.chatgpt.com/docs/pricing",
+     "sample": "Làm cho tôi một game nhỏ chạy trên trình duyệt, gói trong một file index.html. Người chơi kéo rồng sang trái phải để né đá rơi, trúng đá thì thua, có điểm và nút Chơi lại. Chơi được bằng chuột và cảm ứng. Làm xong hãy chạy thử và nói tôi cách mở.",
+     "links": [
+      {
+       "n": "Quickstart",
+       "u": "https://learn.chatgpt.com/docs/quickstart",
+       "vi": "Tải app, đăng nhập, chọn thư mục và Codex."
+      },
+      {
+       "n": "Using Codex with your ChatGPT plan",
+       "u": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan",
+       "vi": "Gói nào dùng được và cách đỡ tốn hạn mức."
+      }
+     ]
+    },
+    {
+     "name": "dots",
+     "kind": "agent",
+     "what": "Agent chạy thường trực, tự làm việc qua các app đã nối giữa các lần trò chuyện.",
+     "when": "Khi muốn giao việc theo dõi lâu dài, nhắc việc hoặc nhận việc qua email.",
+     "how": [
+      "Trên máy tính, mở chatgpt.com/dots bằng trình duyệt hoặc mở app ChatGPT. Trên điện thoại, mở app và vào tab Dot.",
+      "Làm theo màn hình thiết lập. Không thấy thì có thể tài khoản chưa được mở.",
+      "Đặt tên cho dot.",
+      "Chọn một nhân vật hoặc thú cưng làm hình đại diện.",
+      "Chỉ nối app nào thật sự cần cho việc bạn giao.",
+      "Nhắn một việc nhỏ, rõ, để thử trước.",
+      "Xem kết quả và kiểm lại quyền đã cấp."
+     ],
+     "price": "Plus, Pro, Business, Enterprise; người từ 18 tuổi ở vùng được hỗ trợ.",
+     "limit": "Đang mở dần nên tài khoản có thể chưa thấy; việc giao sang Work, Codex vẫn trừ hạn mức.",
+     "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+     "sample": "Mỗi sáng thứ Hai, tóm tắt cho tôi 5 xu hướng quảng cáo game mobile mới, kèm link nguồn. Chỉ gửi trong chat này, không gửi cho ai khác.",
+     "links": [
+      {
+       "n": "Getting started with your dot",
+       "u": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+       "vi": "Thiết lập dot trên web, app và điện thoại."
+      }
+     ]
+    },
+    {
+     "name": "ChatGPT Sites",
+     "kind": "code",
+     "what": "Tả bằng lời để tạo website hoặc web app nhỏ, rồi bấm xuất bản lấy link.",
+     "when": "Khi cần trang giới thiệu game, trang gom mẫu quảng cáo hoặc tool nội bộ.",
+     "how": [
+      "Vào chatgpt.com bằng gói Plus, Pro, Business hoặc Enterprise.",
+      "Trong chat mới, gõ @Sites.",
+      "Tả trang cần làm, dán chữ và đính kèm ảnh bạn được quyền dùng.",
+      "Chờ bản xem trước hiện ra, bấm thử các nút.",
+      "Nhắn sửa từng điểm cho đến khi ưng.",
+      "Deploy để có đường link. Trang mới mặc định là riêng tư.",
+      "Vào Share, chọn Just me, người được mời hoặc Public, rồi Publish. Sửa sau này tìm trang trong mục Sites."
+     ],
+     "price": "Plus, Pro, Business, Enterprise; hosting trên Plus và Pro miễn phí đến 31/1/2027.",
+     "limit": "Không có trên Free và Go, và có thể giới hạn số trang mới theo tuần.",
+     "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+     "sample": "@Sites Làm website một trang giới thiệu game mobile đánh quái của tôi. Gồm ảnh lớn trên cùng, 3 tính năng, ảnh chụp màn hình và nút Tải game. Nền tối, chữ to, xem tốt trên điện thoại. Không thu thập thông tin người xem.",
+     "links": [
+      {
+       "n": "Creating and using ChatGPT Sites",
+       "u": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+       "vi": "Tạo, xem trước, xuất bản và chia sẻ trang."
+      }
+     ]
+    },
+    {
+     "name": "Deep research",
+     "kind": "research",
+     "what": "Tự tra nhiều nguồn và viết báo cáo có trích dẫn, tải về Markdown, Word hoặc PDF.",
+     "when": "Khi cần nghiên cứu đối thủ, xu hướng quảng cáo game hoặc thị trường.",
+     "how": [
+      "Vào chatgpt.com và đăng nhập.",
+      "Trong ô chat, bấm + rồi chọn Deep research.",
+      "Viết câu hỏi rõ: chủ đề, khoảng thời gian, nước nào, muốn bảng gì.",
+      "Muốn giới hạn nguồn thì chọn website hoặc tải file lên.",
+      "Gửi đi, đọc kế hoạch nó đề ra và sửa trước khi cho chạy.",
+      "Chờ báo cáo. Đang chạy vẫn có thể ngắt để đổi hướng.",
+      "Mở vài link nguồn để kiểm, rồi tải báo cáo về dạng Word, PDF hoặc Markdown."
+     ],
+     "price": "Tùy gói và quốc gia; trừ vào hạn mức dùng chung.",
+     "limit": "Không biết trước còn chạy được bao nhiêu báo cáo.",
+     "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt",
+     "sample": "Tìm các kiểu hook mà quảng cáo game mobile thể loại bắn quái đang dùng trong 6 tháng gần đây. Lập bảng: kiểu hook, mô tả, ví dụ game, link nguồn. Chỗ nào không có nguồn thì ghi là chưa rõ.",
+     "links": [
+      {
+       "n": "Deep research in ChatGPT",
+       "u": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt",
+       "vi": "Bật, chọn nguồn, sửa kế hoạch và tải báo cáo."
+      }
+     ]
+    },
+    {
+     "name": "ChatGPT Voice",
+     "kind": "audio",
+     "what": "Nói chuyện trực tiếp với ChatGPT, trên điện thoại có thể bật camera hoặc chia sẻ màn hình.",
+     "when": "Khi muốn bàn ý tưởng rảnh tay hoặc cho nó xem màn hình game trên điện thoại.",
+     "how": [
+      "Tải app ChatGPT trên điện thoại và đăng nhập. Trên web thì bấm Start Voice trong ô chat.",
+      "Chạm biểu tượng Voice ở thanh nhắn tin.",
+      "Cho phép dùng micro.",
+      "Lần đầu chọn một giọng.",
+      "Nói như nói chuyện thường, có thể bảo nó trả lời ngắn bằng tiếng Việt.",
+      "Gói Plus hoặc Pro: bấm biểu tượng camera để cho xem, hoặc + rồi Share screen.",
+      "Nói xong thì kết thúc cuộc gọi. Nhớ tắt chia sẻ màn hình."
+     ],
+     "price": "Free bị giới hạn, Go 3 giờ, Plus và Pro rộng hơn. Video và chia sẻ màn hình cần Plus hoặc Pro.",
+     "limit": "Chia sẻ màn hình chỉ có trên iOS, Android, và đây không phải công cụ xuất voice-over.",
+     "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+     "sample": "(Nói) Tôi đang làm video quảng cáo game đánh rồng. Hỏi tôi từng câu một để chốt ý tưởng hook, mỗi câu thật ngắn.",
+     "links": [
+      {
+       "n": "ChatGPT Voice",
+       "u": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+       "vi": "Bật voice, camera, chia sẻ màn hình và hạn mức từng gói."
+      }
+     ]
+    },
+    {
+     "name": "Plugins",
+     "kind": "office",
+     "what": "Gói gồm kỹ năng và kết nối app ngoài để ChatGPT làm việc với dịch vụ của bạn.",
+     "when": "Khi cần nối Drive, Slack, công cụ video, hoặc đóng gói quy trình thay cho custom GPT.",
+     "how": [
+      "Vào chatgpt.com và đăng nhập.",
+      "Mở Plugins ở thanh bên.",
+      "Tìm plugin theo tên và đọc nó đi kèm app nào. Nhãn Desktop only nghĩa là chỉ dùng trên app máy tính.",
+      "Bấm Install plugin nếu có nút.",
+      "Đăng nhập app được nối, chỉ cấp quyền khi bạn hiểu nó xem hay sửa gì.",
+      "Mở chat, gõ @ rồi chọn tên plugin, hoặc bấm + và nhập tên.",
+      "Thử một việc nhỏ và kiểm kết quả bên app đó."
+     ],
+     "price": "Kho plugin có ở mọi gói, từng plugin có điều kiện riêng.",
+     "limit": "Plugin ghi Desktop only thì phải dùng app máy tính.",
+     "url": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+     "sample": "@Google Drive Tìm file brief quảng cáo mới nhất của tôi và tóm tắt thành 5 gạch đầu dòng. Chỉ đọc, không sửa file.",
+     "links": [
+      {
+       "n": "Plugins in ChatGPT",
+       "u": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt",
+       "vi": "Cài, gọi plugin và điều kiện từng gói."
+      }
+     ]
+    },
+    {
+     "name": "Projects",
+     "kind": "office",
+     "what": "Gom chat, file và chỉ dẫn riêng cho từng dự án, mời người khác cùng làm.",
+     "when": "Khi mỗi game hay chiến dịch cần giữ style guide, brief và tài liệu một chỗ.",
+     "how": [
+      "Vào chatgpt.com và đăng nhập.",
+      "Di chuột vào Projects ở thanh bên, bấm dấu + (New project). Trên điện thoại bấm dấu +.",
+      "Đặt tên theo game, rồi bấm Create project.",
+      "Tải lên style guide, brief, ảnh nhân vật.",
+      "Bấm menu ba chấm, chọn Project settings, ghi quy tắc vào ô Instructions.",
+      "Mở chat ngay trong project để nó dùng tài liệu đó.",
+      "Câu trả lời hay thì chọn Add to project sources. Muốn làm chung thì bấm Share."
+     ],
+     "price": "Mọi gói: Free 5 file mỗi project, Go và Plus 25, Pro và Business 40.",
+     "limit": "Chat tạo bằng GPT không chuyển vào project được.",
+     "url": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+     "sample": "Trong project này, hãy luôn trả lời tiếng Việt, câu ngắn. Đây là game đánh quái phong cách hoạt hình 3D. Khi tôi xin ý tưởng quảng cáo, đưa 3 ý khác hẳn nhau, mỗi ý ghi rõ 3 giây đầu có gì.",
+     "links": [
+      {
+       "n": "Projects in ChatGPT",
+       "u": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt",
+       "vi": "Tạo project, thêm file, chỉ dẫn và chia sẻ."
+      }
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "id": "bJldMYfRvMQ",
+     "title": "Introducing ChatGPT Images 2.6",
+     "by": "OpenAI",
+     "what": "Giới thiệu chính thức bản tạo ảnh Images 2.6."
+    },
+    {
+     "id": "CS9olx0B8QE",
+     "title": "EASY! How to Use GPT Image 2.6 (GIFs, References & API Tutorial)",
+     "by": "Lifey Guy",
+     "what": "Hướng dẫn làm GIF, dùng ảnh tham chiếu và API."
+    },
+    {
+     "id": "DKAY_zYDsn8",
+     "title": "ChatGPT Images 2.6: GIFs That Match Your Real Product",
+     "by": "KiS",
+     "what": "Biến ảnh sản phẩm thật thành GIF lặp."
+    },
+    {
+     "id": "X0td6Y50uUY",
+     "title": "How to Use OpenAI Codex (Game Development Tutorial) 2026",
+     "by": "WolfByte Studios",
+     "what": "Cài Codex và dùng nó làm game."
+    },
+    {
+     "id": "o3CX_Y59_74",
+     "title": "OpenAI Codex Crash Course - Build & Deploy Apps with Autonomous AI",
+     "by": "freeCodeCamp.org",
+     "what": "Khóa nhanh về Codex, từ dựng app đến triển khai."
+    }
+   ],
+   "sources": [
+    {
+     "n": "ChatGPT release notes",
+     "u": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    {
+     "n": "Sora discontinuation",
+     "u": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+    },
+    {
+     "n": "Giá các gói (ChatGPT Learn)",
+     "u": "https://learn.chatgpt.com/docs/pricing"
+    },
+    {
+     "n": "Trang giá ChatGPT",
+     "u": "https://chatgpt.com/pricing"
+    },
+    {
+     "n": "What's new",
+     "u": "https://learn.chatgpt.com/docs/whats-new"
+    },
+    {
+     "n": "Introducing Images 2.6",
+     "u": "https://openai.com/index/introducing-images-2-6/"
+    },
+    {
+     "n": "Images in ChatGPT",
+     "u": "https://help.openai.com/en/articles/11084440-images-in-chatgpt"
+    },
+    {
+     "n": "Agentic tools in ChatGPT",
+     "u": "https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt"
+    },
+    {
+     "n": "Deep research",
+     "u": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
+    },
+    {
+     "n": "Plugins",
+     "u": "https://help.openai.com/en/articles/20001256-plugins-in-chatgpt"
+    },
+    {
+     "n": "Projects",
+     "u": "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+    },
+    {
+     "n": "ChatGPT Voice",
+     "u": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+    },
+    {
+     "n": "ChatGPT Sites",
+     "u": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites"
+    },
+    {
+     "n": "Getting started with your dot",
+     "u": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot"
+    },
+    {
+     "n": "Custom GPT retirement FAQ",
+     "u": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+    },
+    {
+     "n": "Model release notes (Canvas)",
+     "u": "https://help.openai.com/en/articles/9624314-chatgpt-canvas"
+    },
+    {
+     "n": "Runway plugin",
+     "u": "https://openai.com/business/plugins/runway/"
+    },
+    {
+     "n": "HeyGen plugin",
+     "u": "https://www.heygen.com/docs/mcp/open-ai"
+    }
+   ],
+   "platform": "OpenAI",
+   "cover": "gpt-ada",
+   "site": "https://chatgpt.com/"
+  },
+  {
+   "id": "higgsfield",
+   "name": "Higgsfield",
+   "line": "Mạnh nhất ở làm video quảng cáo và video điện ảnh từ nhiều model trong một chỗ.",
+   "verdict": "Higgsfield hợp người cần ra video nhanh: quảng cáo, UGC, trailer, anime, với preset máy quay và công cụ nhân biến thể. Claude và ChatGPT là trợ lý để nghĩ kịch bản và viết code, còn Higgsfield là xưởng tạo hình và video, có thể nối vào hai trợ lý này qua MCP. So với Magnific, bộ công cụ ở đây nghiêng về quảng cáo và phim hơn. Nên dùng khi bạn sẵn sàng theo dõi credit; nếu chỉ thỉnh thoảng làm vài clip thì dễ phí vì credit gói không cộng dồn.",
+   "best": [
+    "Một tài khoản dùng được nhiều model video và ảnh: Seedance, Kling, Veo, FLUX, Nano Banana, GPT Image.",
+    "Có công cụ làm riêng cho quảng cáo: Marketing Studio và Ad Multiplier.",
+    "Điều khiển máy quay dễ: preset chuyển động và bảng chỉnh trong Cinema Studio.",
+    "Ra công cụ và model mới rất nhanh, riêng tháng 12/2026 có Anime Studio, Seedance 2.6, Kling 4.5 Preview.",
+    "Theo trung tâm trợ giúp, bạn được dùng kết quả cho quảng cáo và việc khách hàng, không phải mua license riêng."
+   ],
+   "weak": [
+    "Credit của gói không cộng dồn; credit mua thêm hết hạn sau 90 ngày.",
+    "Unlimited chỉ áp dụng trên web, cho một số model và có thời hạn; MCP, CLI, Canvas, Supercomputer luôn trừ credit.",
+    "Video chất lượng cao rất tốn: một clip Seedance 2.5 30 giây 720p khoảng 210 credit, nhiều hơn cả một tháng Starter 200 credit (giá trả theo năm).",
+    "Gói Free không có credit hằng tháng, có watermark và không xoá được trên file cũ khi nâng gói.",
+    "Người dùng phàn nàn nhiều về điều kiện Unlimited, hoàn tiền và thanh toán; nên đọc kỹ trước khi mua gói năm."
+   ],
+   "ads": "Với quảng cáo game: dùng Ad Multiplier và Genjutsu để nhân biến thể từ mẫu đang thắng, Camera Controls cho hook, Anime Studio hoặc Cinema Studio cho trailer. Với làm game: tạo nhân vật, cutscene, ảnh quảng bá, hoặc thử ý tưởng game web bằng Supercomputer. Video AI không thay được gameplay thật, và luôn kiểm lại chữ, UI, nhân vật trước khi chạy.",
+   "plans": [
+    [
+     "Free",
+     "$0",
+     "Không có credit hằng tháng, ít model, mỗi lần một lượt, có watermark."
+    ],
+    [
+     "Starter",
+     "$15/tháng (trả theo năm, đang giảm)",
+     "200 credit mỗi tháng. Trang giá bản chữ ghi 19 USD và 270 credit, kiểm lại khi mua."
+    ],
+    [
+     "Plus",
+     "$25/tháng (trả theo năm, giá gốc $49)",
+     "1.000 credit mỗi tháng. Trang giá bản chữ ghi 30 USD/1.200 credit trả theo năm, 59 USD trả theo tháng."
+    ],
+    [
+     "Ultra",
+     "$45/tháng (trả theo năm, giá gốc $129)",
+     "3.000 credit mỗi tháng, có mức 6.000 và 9.000. Trả theo tháng (bản chữ): 129, 250, 375 USD."
+    ],
+    [
+     "Team",
+     "$45/người/tháng (trả theo năm); $55 trả theo tháng đang giảm",
+     "1.000 credit mỗi người, kho credit chung, 2 đến 9 người."
+    ],
+    [
+     "Scale",
+     "$80/người/tháng (trả theo năm); $119,99 trả theo tháng đang giảm",
+     "2.500 credit mỗi người, SSO, 5 đến 15 người."
+    ],
+    [
+     "Enterprise",
+     "Liên hệ bán hàng",
+     "Tuỳ chỉnh, có SOC 2 và cam kết bồi thường pháp lý."
+    ]
+   ],
+   "tools": [
+    {
+     "name": "Marketing Studio",
+     "kind": "video",
+     "what": "Làm quảng cáo sản phẩm, video kiểu UGC và poster từ ảnh hoặc link sản phẩm.",
+     "when": "Cần nhiều mẫu quảng cáo nhanh cho một sản phẩm.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Trên thanh menu bấm Marketing Studio.",
+      "Chọn một template theo nhóm: Product Shot, Motion, UGC, TikTok, Ads, Posters, Marketplace.",
+      "Tải ảnh sản phẩm lên (ví dụ icon hoặc nhân vật game của bạn) để thay sản phẩm mẫu.",
+      "Nếu template có người, đổi avatar, hook, bối cảnh. Gõ thay đổi khác vào ô chỉnh sửa.",
+      "Xem số credit trên nút Recreate rồi bấm, đợi đến khi kết quả hiện ra.",
+      "Kiểm lại giọng đọc, nhịp nói và chữ trên hình.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Trừ credit theo template và đầu ra, số hiện trên nút Recreate hoặc Generate.",
+     "limit": "Thư viện template đầy đủ chỉ có trên web, qua MCP chỉ có bộ preset nhỏ hơn.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-marketing-studio-to-create-video-ads",
+     "sample": "A UGC style vertical ad for a fantasy mobile game. A young player sits on a sofa, looks at her phone, smiles and says \"Just one more level!\" Warm room light, handheld camera. No subtitles, no logos.",
+     "links": [
+      {
+       "n": "Dùng Marketing Studio",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-marketing-studio-to-create-video-ads",
+       "vi": "Làm quảng cáo từ template, link sản phẩm hoặc mẫu tham chiếu."
+      }
+     ]
+    },
+    {
+     "name": "Ad Multiplier",
+     "kind": "video",
+     "what": "Biến một video quảng cáo có sẵn thành nhiều bản khác nhau, đổi nhân vật, sản phẩm, hook, CTA.",
+     "when": "Đã có mẫu quảng cáo chạy tốt và muốn nhân biến thể để test.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Cài hoặc mở Higgsfield Extension, vào Ads Studio.",
+      "Bấm Explore tools rồi chọn Ad multiplier.",
+      "Tải video gốc dài 4 đến 30 giây. Dài hơn thì cắt trước.",
+      "Thêm tối đa 20 ảnh nhân vật, sản phẩm, trang phục.",
+      "Viết prompt tả bản mới, gọi file bằng @.",
+      "Chọn 480p, 720p hoặc 1080p, xem credit trên nút Generate rồi bấm.",
+      "Vào History xem kết quả, kiểm sản phẩm, chữ trên màn hình và lời quảng cáo."
+     ],
+     "price": "Đổi CTA: tối đa 35 credit (720p), 60 (1080p). Đổi hook và CTA: tối đa 140 (720p), 240 (1080p).",
+     "limit": "Tối đa 1080p, phải kiểm lại chữ trên màn hình và sản phẩm trước khi dùng.",
+     "url": "https://higgsfield.ai/blog/ad-multiplier-ads-studio",
+     "sample": "Keep the camera and timing of the reference video. Replace the main character with @image1. Change the closing call to action to \"Play Now\". Keep everything else the same.",
+     "links": [
+      {
+       "n": "Giới thiệu Ad Multiplier",
+       "u": "https://higgsfield.ai/blog/ad-multiplier-ads-studio",
+       "vi": "Các bước, giới hạn và credit tối đa."
+      }
+     ]
+    },
+    {
+     "name": "Higgsfield Genjutsu",
+     "kind": "video",
+     "what": "Lấy chuyển động và máy quay từ video mẫu để dựng cảnh mới, hoặc thay người, đồ vật, chữ.",
+     "when": "Muốn làm lại một nhịp quay hay với nhân vật hoặc sản phẩm của mình.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Vào Video rồi Create Video.",
+      "Ở ô Model chọn Higgsfield Genjutsu.",
+      "Chọn Motion transfer (giữ chuyển động, dựng cảnh mới) hoặc Objects swap (chỉ thay một thứ).",
+      "Thêm video mẫu 4 đến 30 giây mà bạn có quyền dùng, hoặc lấy trong Motion Library.",
+      "Thêm ảnh tham chiếu. Muốn tả thêm thì bật Prompt.",
+      "Chọn Quality, bấm Generate và đợi.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Trừ credit, trừ khi gói có Unlimited cho Genjutsu trên web. Bản Lite 15 giây 720p khoảng 32 credit (10/2026).",
+     "limit": "Tối đa 30 ảnh (bản Lite 10 ảnh), đầu ra cao nhất 1080p.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-genjutsu",
+     "sample": "Swap the person in the video for the knight from the reference image. Keep the same movement, camera and background.",
+     "links": [
+      {
+       "n": "Dùng Genjutsu",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-genjutsu",
+       "vi": "Hai chế độ, số ảnh và độ dài video."
+      }
+     ]
+    },
+    {
+     "name": "Anime Studio",
+     "kind": "video",
+     "what": "Làm cảnh anime có tiếng dài 3 đến 45 giây từ kịch bản, manga hoặc ý tưởng.",
+     "when": "Làm trailer, cutscene, cốt truyện game theo phong cách anime.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Mở higgsfield.ai/anime-studio, hoặc vào Studios rồi chọn Anime Studio.",
+      "Tạo nhân vật trước: chọn Image, chọn Anime Cast, đặt Style, Base, Face, Hair rồi bấm Generate.",
+      "Chuyển sang Video. Chọn Style, Genre, Color, Tempo, Frame rate, Language, chưa biết thì để Auto.",
+      "Bấm + để thêm ảnh đầu, ảnh cuối, ảnh tham chiếu. Gõ @ để gọi nhân vật.",
+      "Tả nhân vật, sự việc và kết thúc.",
+      "Chọn tỉ lệ, chất lượng, thời lượng, số bản rồi bấm Generate. Ứng dụng tạo một project cho cảnh đó.",
+      "Làm phim nhiều tập thì vào My anime, bấm Create project."
+     ],
+     "price": "Trừ credit theo chất lượng, độ dài, số bản. Unlimited có thời hạn ở một số gói.",
+     "limit": "Video tối đa 1080p, thoại chỉ có tiếng Nhật và tiếng Anh, có thể chặn nhân vật có bản quyền.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-anime-studio",
+     "sample": "A young fox-eared archer (original character) stands on a ruined tower at sunset. A giant shadow rises behind the hills. She draws her bow, the arrow glows blue, she releases it. Ends on a close-up of her determined eyes.",
+     "links": [
+      {
+       "n": "Dùng Anime Studio",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-anime-studio",
+       "vi": "Tạo nhân vật, cảnh và series."
+      },
+      {
+       "n": "Trang giới thiệu Anime Studio",
+       "u": "https://higgsfield.ai/anime-studio-intro",
+       "vi": "Xem làm được gì từ kịch bản, manga."
+      }
+     ]
+    },
+    {
+     "name": "Cinema Studio 4.0",
+     "kind": "video",
+     "what": "Dựng cảnh điện ảnh, chỉnh máy quay, ống kính, ánh sáng, màu, clip đến 30 giây.",
+     "when": "Cần cảnh mở đầu hoặc trailer trông như phim, nhiều cảnh cùng nhân vật.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Bấm Cinema Studio. Bản 4.0 mở sẵn.",
+      "Mở Director's Panel. Ở Film Setup chọn thể loại, thời đại, nhịp.",
+      "Ở Camera chọn loại máy, ống kính, khẩu độ, chuyển động. Chọn thêm Color Palette và Lighting.",
+      "Thêm ảnh hoặc video tham chiếu nếu có.",
+      "Chọn chế độ References để tạo clip mới, Extend để nối, Edit Video để sửa một vùng.",
+      "Viết prompt, xem chi phí rồi bấm tạo.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Trừ credit, trừ khi gói có Unlimited cho model này trên web.",
+     "limit": "Video đưa vào để nối dài hoặc sửa tối đa 30 giây.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cinema-studio",
+     "sample": "Wide shot of a lone warrior walking through a burning fantasy village at night. Slow dolly in, ending on a medium shot of her face. Orange firelight from the left. Wind and crackling fire. No text.",
+     "links": [
+      {
+       "n": "Dùng Cinema Studio",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cinema-studio",
+       "vi": "Khác nhau giữa các bản 2.5, 3.0, 3.5 và 4.0."
+      }
+     ]
+    },
+    {
+     "name": "Model video ngoài (Seedance, Kling, Veo, FLUX, Happy Wan...)",
+     "kind": "video",
+     "what": "Dùng nhiều model video của các hãng khác trong cùng một tài khoản và một ví credit.",
+     "when": "Muốn so cùng một prompt trên nhiều model trước khi chọn.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Bấm Video trên thanh menu.",
+      "Chọn một model. Người mới có thể thử Seedance hoặc Kling.",
+      "Đính ảnh đầu hoặc ảnh tham chiếu nếu model hỗ trợ.",
+      "Viết prompt: ai, làm gì, ở đâu, máy quay ra sao, nghe thấy gì.",
+      "Chọn độ dài ngắn, tỉ lệ 9:16 cho quảng cáo dọc, độ phân giải thấp để thử.",
+      "Xem credit trên nút Generate rồi bấm, đợi clip hiện ra.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Mỗi 5 giây (số liệu 10/2026): Seedance 2.5 35 credit (720p), 80 (1080p); Seedance 2.0 30 (720p), 130 (4K). Veo 3 Fast 8 giây 720p: 22.",
+     "limit": "Model mới đổi liên tục (Seedance 2.6, Kling 4.5 Preview, 12/2026), giá thay đổi theo.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/which-ai-model-should-i-use",
+     "sample": "Medium shot of a cartoon dragon hatchling on a stone altar. It opens its eyes, sneezes a small flame and looks at the camera. Slow push in. Soft cave light. Sound of a tiny sneeze and crackling fire.",
+     "links": [
+      {
+       "n": "Nên dùng model nào",
+       "u": "https://higgsfield.ai/creator-hub/help-center/ai-models/which-ai-model-should-i-use",
+       "vi": "Mỗi model hợp việc gì."
+      },
+      {
+       "n": "Tạo sản phẩm đầu tiên",
+       "u": "https://higgsfield.ai/creator-hub/help-center/getting-started/how-do-i-create-my-first-generation",
+       "vi": "Các bước tạo ảnh hoặc video đầu tiên."
+      }
+     ]
+    },
+    {
+     "name": "Camera Controls (preset chuyển động máy)",
+     "kind": "video",
+     "what": "Thư viện khoảng 70 kiểu máy quay: Crash Zoom, Bullet Time, 360 Orbit, FPV Drone, Crane...",
+     "when": "Muốn hook 3 giây đầu có cú máy mạnh mà không phải tả bằng chữ.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Mở higgsfield.ai/camera-controls.",
+      "Xem clip mẫu của từng preset, ví dụ Crash Zoom In hoặc 360 Orbit.",
+      "Bấm View nếu muốn xem trang riêng của preset.",
+      "Bấm Generate ở preset đã chọn.",
+      "Đưa ảnh của bạn vào khi trang yêu cầu, rồi xác nhận tạo.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Trừ credit theo lượt tạo, trang preset không ghi số.",
+     "limit": "Hợp cảnh ngắn, tên và số preset khác nhau giữa các trang của hãng.",
+     "url": "https://higgsfield.ai/camera-controls",
+     "sample": "The boss monster roars at the camera, dust falls from the ceiling.",
+     "links": [
+      {
+       "n": "Thư viện Camera Controls",
+       "u": "https://higgsfield.ai/camera-controls",
+       "vi": "Xem mẫu từng cú máy."
+      },
+      {
+       "n": "Điều khiển máy quay bằng lời",
+       "u": "https://higgsfield.ai/blog/ai-video-camera-control",
+       "vi": "Năm cú máy cơ bản và cách tả."
+      }
+     ]
+    },
+    {
+     "name": "Lipsync Studio",
+     "kind": "video",
+     "what": "Cho ảnh hoặc video nhân vật nói theo chữ hoặc giọng đọc.",
+     "when": "Làm quảng cáo nhân vật nói chuyện, lồng tiếng nhiều bản.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Vào Audio, chọn Text to Speech, Voice Change hoặc Translate.",
+      "Chọn một Voice Preset, gõ câu thoại và tạo giọng.",
+      "Vào Video rồi Lipsync Studio.",
+      "Tải ảnh hoặc video nhân vật, mặt nhìn thẳng, đủ sáng.",
+      "Gõ lời vào Audio text hoặc dùng giọng vừa tạo.",
+      "Chọn model và mẫu cảnh (General, Selfie, Podcast...), bấm Generate.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Mỗi 5 giây: Wan 2.5 Speak 6 credit (480p), 20 (1080p); Higgsfield Speak 2.0 720p 14 credit (10/2026).",
+     "limit": "Dịch giọng hỗ trợ 18 ngôn ngữ, mặt chính diện và đủ sáng cho kết quả khớp hơn.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-lipsync-voiceover-and-aspect-ratios",
+     "sample": "Heroes, the gates are open. Claim your free dragon today!",
+     "links": [
+      {
+       "n": "Lipsync, lồng tiếng và tỉ lệ khung",
+       "u": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-lipsync-voiceover-and-aspect-ratios",
+       "vi": "Tạo giọng rồi khớp miệng."
+      }
+     ]
+    },
+    {
+     "name": "Soul 2.0 và Soul ID",
+     "kind": "image",
+     "what": "Model ảnh riêng của Higgsfield, Soul ID học một gương mặt để giữ nhân vật giống nhau.",
+     "when": "Cần một người mẫu hoặc nhân vật xuất hiện nhất quán trong nhiều ảnh và video.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập. Soul ID cần gói trả phí.",
+      "Vào Soul rồi bấm Train new character.",
+      "Tải 20 đến 80 ảnh rõ của một người, nhiều góc, có ảnh toàn thân. Chỉ dùng ảnh của bạn hoặc người đã đồng ý.",
+      "Bắt đầu train, đợi vài phút và đặt tên.",
+      "Vào Image, chọn Soul hoặc Soul 2.0.",
+      "Chọn nhân vật ở tab Character, chọn preset nếu muốn.",
+      "Chọn tỉ lệ, số ảnh (1 đến 4) rồi bấm Generate.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Cần gói trả phí. Một số gói tặng lượt Soul miễn phí, phí train chưa tìm thấy ở trang chính thức.",
+     "limit": "Giống nhưng không trùng từng chi tiết, không xuất được nhân vật đã train ra file.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-create-and-use-a-soul-id-character",
+     "sample": "Full body portrait of the character as a game shopkeeper, leather apron, friendly smile, warm tavern light, looking at the camera.",
+     "links": [
+      {
+       "n": "Tạo và dùng Soul ID",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-create-and-use-a-soul-id-character",
+       "vi": "Yêu cầu ảnh và cách train."
+      },
+      {
+       "n": "Tạo ảnh bằng Soul",
+       "u": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-soul-to-generate-images",
+       "vi": "Preset, Moodboard, bảng màu."
+      }
+     ]
+    },
+    {
+     "name": "Supercomputer",
+     "kind": "agent",
+     "what": "Agent nhận yêu cầu bằng lời, tự lập kế hoạch, chọn model, giao file; làm được cả game web.",
+     "when": "Việc nhiều bước, hoặc muốn dựng thử game mini để lấy link chơi.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập. Cần gói trả phí.",
+      "Bấm Supercomputer.",
+      "Gõ việc cần làm bằng lời thường, nói rõ đầu ra, tỉ lệ, độ dài và số credit tối đa.",
+      "Đọc kế hoạch agent đề xuất trước khi cho chạy.",
+      "Theo dõi chi phí đang chạy.",
+      "Trả lời để sửa từng phần. Agent chỉ chạy lại phần đổi.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Cần gói trả phí, mỗi bước trừ credit theo giá thường.",
+     "limit": "Unlimited không áp dụng nên việc dài rất tốn; trang game không nói tới việc xuất file game.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-supercomputer",
+     "sample": "Make 3 vertical 8 second ad concepts for my puzzle game. Show me the plan and the credit cost first. Do not generate anything until I say yes.",
+     "links": [
+      {
+       "n": "Dùng Supercomputer",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-supercomputer",
+       "vi": "Cách giao việc và chi phí."
+      },
+      {
+       "n": "Làm game bằng lời nhắc",
+       "u": "https://higgsfield.ai/games-intro",
+       "vi": "Tạo game web và lấy link chơi."
+      }
+     ]
+    },
+    {
+     "name": "Higgsfield MCP và CLI",
+     "kind": "agent",
+     "what": "Gọi công cụ Higgsfield ngay trong Claude, ChatGPT, Claude Code, Cursor, Codex.",
+     "when": "Đang làm việc trong chat hoặc code và muốn tạo ảnh, video luôn tại đó.",
+     "how": [
+      "Cần gói Higgsfield trả phí và tài khoản Claude hoặc ChatGPT.",
+      "Trong Claude mở Settings rồi Connectors.",
+      "Bấm Add custom connector.",
+      "Đặt tên Higgsfield, dán https://mcp.higgsfield.ai/mcp.",
+      "Bấm Connect, đăng nhập Higgsfield và cho phép.",
+      "Mở chat mới, hỏi số dư credit. Trả lời đúng nghĩa là đã nối.",
+      "Nhờ tạo, dặn báo chi phí trước. File lưu trong Assets."
+     ],
+     "price": "Cần gói trả phí, lượt nào cũng trừ credit.",
+     "limit": "Không dùng được Unlimited hay lượt miễn phí; bản ChatGPT không có tạo audio.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent",
+     "sample": "What is my Higgsfield credit balance? Then propose a 5 second vertical video of a dragon hatching. Tell me the model and the cost, and wait for my approval.",
+     "links": [
+      {
+       "n": "Nối Higgsfield với Claude, ChatGPT",
+       "u": "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent",
+       "vi": "Các bước nối và cách kiểm."
+      },
+      {
+       "n": "MCP là gì",
+       "u": "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp",
+       "vi": "Khác gì so với dùng trên web."
+      }
+     ]
+    },
+    {
+     "name": "Upscale",
+     "kind": "video",
+     "what": "Phóng nét ảnh và video bằng ByteDance, Topaz, FLUX.",
+     "when": "Bản cuối còn mờ hoặc cần 4K trước khi giao.",
+     "how": [
+      "Vào higgsfield.ai, bấm Get started để đăng nhập.",
+      "Mở higgsfield.ai/upscale (hoặc Video Upscale, Image Upscale trên menu).",
+      "Bấm Upload Media, chọn file.",
+      "Ở Model chọn một model, ví dụ ByteDance Upscale hoặc Topaz.",
+      "Chọn Resolution hoặc Scale factor, chỉnh Preset, FPS nếu cần.",
+      "Xem credit trên nút Upscale rồi bấm.",
+      "Kết quả nằm trong Assets (higgsfield.ai/asset/all). Mở file và bấm Download để tải về."
+     ],
+     "price": "Trừ credit theo model và độ phân giải, số hiện trên nút.",
+     "limit": "Video đến 8K (ByteDance), Topaz Video đến 4K.",
+     "url": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-upscale",
+     "sample": "Không cần lời nhắc. Thử: ByteDance Upscale, Resolution 4K, áp cho bản cuối đã duyệt.",
+     "links": [
+      {
+       "n": "Dùng Upscale",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-upscale",
+       "vi": "Model, độ phân giải và credit."
+      }
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "id": "9OCjtX42iVs",
+     "title": "Master Higgsfield AI in 30 Minutes (Full Tutorial)",
+     "by": "Higgsfield AI",
+     "what": "Hướng dẫn tổng quan cách dùng Higgsfield trong 30 phút."
+    },
+    {
+     "id": "kFKpcCHkuPI",
+     "title": "The Cheapest Way To Make an AI Commercial (Full Tutorial)",
+     "by": "Higgsfield AI",
+     "what": "Cách làm một quảng cáo AI với chi phí thấp."
+    },
+    {
+     "id": "sCukTWZEt7Q",
+     "title": "You Will Stop Burning Your AI Credits After Watching This (3 Tips)",
+     "by": "Higgsfield AI",
+     "what": "Ba mẹo đỡ đốt credit."
+    },
+    {
+     "id": "_pCSCiFnKPg",
+     "title": "How To Make Insane AI Anime Using Kling 4.5 (ITOKIRI Breakdown)",
+     "by": "Higgsfield AI",
+     "what": "Phân tích cách làm phim anime bằng Kling 4.5."
+    },
+    {
+     "id": "YnBVXy-RTaQ",
+     "title": "Give Me 20 Minutes, I'll Show You How to Build a Clothing Brand With AI",
+     "by": "Higgsfield AI",
+     "what": "Dựng thương hiệu quần áo và nội dung quảng bá bằng AI."
+    },
+    {
+     "id": "wFbgrPmVXb0",
+     "title": "How I Make Realistic AI Short Films Using Seedance 2.5 - Full Guide",
+     "by": "Higgsfield AI",
+     "what": "Làm phim ngắn chân thực bằng Seedance 2.5."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Bảng giá Higgsfield",
+     "u": "https://higgsfield.ai/pricing.md"
+    },
+    {
+     "n": "Blog giải thích giá và credit (10/2026)",
+     "u": "https://higgsfield.ai/blog/higgsfield-pricing-explained"
+    },
+    {
+     "n": "Changelog",
+     "u": "https://higgsfield.ai/creator-hub/changelog"
+    },
+    {
+     "n": "Quyền sở hữu và dùng thương mại",
+     "u": "https://higgsfield.ai/creator-hub/help-center/account/who-owns-my-generations-and-can-i-use-them-commercially"
+    },
+    {
+     "n": "Gói Free gồm gì",
+     "u": "https://higgsfield.ai/creator-hub/help-center/plans/what-does-the-free-plan-include"
+    },
+    {
+     "n": "Higgsfield MCP là gì",
+     "u": "https://higgsfield.ai/creator-hub/help-center/integrations/what-is-higgsfield-mcp"
+    },
+    {
+     "n": "Credit mua thêm có hết hạn không",
+     "u": "https://higgsfield.ai/creator-hub/help-center/credits/top-up-credits-expire"
+    },
+    {
+     "n": "Trang làm game",
+     "u": "https://higgsfield.ai/games-intro"
+    },
+    {
+     "n": "WaveSpeed: các phàn nàn (trang của đối thủ)",
+     "u": "https://wavespeed.ai/blog/ai-guides/higgsfield-problems-unlimited-refunds-credits/"
+    }
+   ],
+   "platform": "Higgsfield",
+   "cover": "anime-studio",
+   "site": "https://higgsfield.ai/"
+  },
+  {
+   "id": "magnific",
+   "name": "Magnific",
+   "line": "Xưởng gom nhiều model ảnh, video, âm thanh, 3D, mạnh về upscale và workflow",
+   "verdict": "Magnific (trước đây là Freepik) hợp khi cần làm ra file thật: ảnh, video, giọng đọc, nhạc, model 3D và lấy stock trong cùng một tài khoản. Claude và ChatGPT mạnh ở phần nghĩ ý, viết kịch bản, code, còn việc dựng hình thì có thể gọi Magnific qua MCP. Higgsfield cũng làm video AI, còn Magnific hơn ở chỗ có upscale ảnh và video, canvas Spaces và kho stock lớn đi kèm. Nên dùng khi đã biết mình muốn gì và cần sản xuất nhiều biến thể, và nhớ xem giá credit trước khi bấm tạo.",
+   "best": [
+    "Một tài khoản dùng được nhiều model: Nano Banana, Seedream cho ảnh; Kling, Seedance, Veo, Hailuo, Wan, Runway cho video.",
+    "Upscale ảnh lên tới 16x, có kiểu thêm chi tiết (Creative) và kiểu giữ đúng ảnh gốc (Precision); video lên tới 4K.",
+    "Spaces nối các bước thành sơ đồ, lưu lại thành Flow để chạy lại hoặc đưa cho người khác trong đội dùng.",
+    "Có MCP để Claude hoặc ChatGPT gọi thẳng công cụ, và xem trước giá credit bằng lệnh ước tính miễn phí.",
+    "Gói trả phí kèm kho hơn 250 triệu ảnh, video, vector, PSD và giấy phép dùng thương mại."
+   ],
+   "weak": [
+    "Video tốn credit rất nhanh: theo trang giá, Seedance 2.6 1.840 credit cho 4 giây 720p và 4.480 cho 4 giây 1080p.",
+    "Video Upscaler trên web chỉ nhận clip dài tối đa 8 giây theo trang sản phẩm và tài liệu Clip Editor.",
+    "Relax mode (tạo không tốn credit) chỉ áp cho vài model, danh sách đổi theo gói và theo đợt khuyến mãi.",
+    "Người dùng phàn nàn (qua các bài tổng hợp G2, Trustpilot) về credit khó đoán và lỗi đăng nhập, thiếu credit sau khi đổi tên từ Freepik.",
+    "Tài liệu của hãng nhiều chỗ lệch nhau về giá và giới hạn; trang giá chỉ ghi cam kết không dùng dữ liệu để huấn luyện ở gói Pro."
+   ],
+   "ads": "Làm quảng cáo game: tạo ảnh nhân vật và nền, biến thành clip bằng Kling hoặc Seedance, dùng Motion Control để nhân vật bắt chước động tác từ video mẫu, thêm giọng đọc, SFX, nhạc rồi upscale đoạn chốt. Làm game: tạo concept, icon, tách nền, phóng nét texture và dựng nháp model 3D xuất GLB đưa vào Unity. Nên đóng quy trình đổi hook hoặc đổi ngôn ngữ thành Flow để cả đội bấm chạy.",
+   "plans": [
+    [
+     "Free",
+     "€0",
+     "Không có số dư credit, chỉ có hạn mức mỗi ngày (ví dụ 20 ảnh bằng model Classic và Flux Fast, 10 lượt tải stock), chỉ dùng cá nhân và phải ghi nguồn."
+    ],
+    [
+     "Premium",
+     "€16/tháng, hoặc €12/tháng khi trả năm (chưa VAT)",
+     "240.000 credit mỗi năm, đủ công cụ ảnh, video, âm thanh, Spaces, MCP, stock và giấy phép thương mại."
+    ],
+    [
+     "Plus",
+     "€36/tháng, hoặc €27/tháng khi trả năm (chưa VAT)",
+     "600.000 credit mỗi năm, thêm upscaler Topaz, Relax mode cho Kling 2.5 và Nano Banana 2.1 cả năm."
+    ],
+    [
+     "Pro",
+     "Mức 4 triệu credit: €230/tháng, hoặc €172,50 khi trả năm (chưa VAT)",
+     "Từ 1,5 triệu credit mỗi năm, có cam kết không dùng dữ liệu của bạn để huấn luyện model."
+    ],
+    [
+     "Business",
+     "Xem trang giá mục Teams",
+     "Gói cho đội nhóm."
+    ]
+   ],
+   "tools": [
+    {
+     "name": "AI Video Generator",
+     "kind": "video",
+     "what": "Tạo clip từ chữ hoặc ảnh bằng Kling, Seedance, Veo, Hailuo, Wan, Runway và nhiều model khác.",
+     "when": "Khi cần cảnh chuyển động cho hook hoặc cutscene mà không quay, không diễn hoạt tay.",
+     "how": [
+      "Vào magnific.com, đăng nhập, mở Video Generator (công cụ tạo video).",
+      "Cạnh ô viết lời nhắc có chỗ chọn model. Gõ tên model để tìm, người mới có thể thử Kling 2.5 vì rẻ.",
+      "Muốn giữ đúng nhân vật thì tải ảnh làm khung đầu (start image). Model nào cho phép thì thêm khung cuối.",
+      "Viết vào ô lời nhắc: nhân vật làm gì, máy quay đi thế nào.",
+      "Chọn tỉ lệ khung (9:16 cho dọc) và độ dài, thường khoảng 5 hoặc 10 giây.",
+      "Nhìn số credit, thấy ổn thì bấm Generate.",
+      "Đợi vài giây đến vài phút. Xem lại mặt, tay, vũ khí có méo không.",
+      "Ưng thì tải về máy. Clip cũ tìm lại trong lịch sử tạo của công cụ."
+     ],
+     "price": "Theo trang giá: Kling 2.5 720p 140 credit/5 giây (1080p 325), Kling 3.0 720p 350/5 giây (1080p 450), Kling 4.0 1080p 840/3 giây, Kling 4.5 Preview 1080p 1.320/4 giây, Seedance 2.6 720p 1.840/4 giây (1080p 4.480, Flash 720p 720), Wan 3.0 720p 200/2 giây, MiniMax H3 Max 768p 400/5 giây.",
+     "limit": "Giá chênh rất lớn giữa các model, và bảng giá có thể đổi bất cứ lúc nào.",
+     "url": "https://www.magnific.com/ai/video-generator",
+     "sample": "The armored knight raises his glowing sword and roars, sparks fly around the blade. Slow dolly-in from a low angle. Dark fantasy 3D game style, warm rim light. Keep the face and armor unchanged.",
+     "links": [
+      {
+       "n": "AI Video Generator",
+       "u": "https://www.magnific.com/ai/video-generator",
+       "vi": "Cách tạo video từ chữ hoặc ảnh."
+      },
+      {
+       "n": "How to write prompts for Seedance 2.0",
+       "u": "https://www.magnific.com/blog/how-to-write-prompts-for-seedance-2-0/",
+       "vi": "Thứ tự viết lời nhắc video: chủ thể, hành động, máy quay, phong cách, ràng buộc."
+      }
+     ]
+    },
+    {
+     "name": "Magnific Move",
+     "kind": "video",
+     "what": "Làm motion graphics bằng cách gõ mô tả, sửa bằng lời, xuất MP4 1080p hoặc 4K.",
+     "when": "Khi cần chữ động, intro logo, end card hoặc đồ họa giới thiệu mà không dựng keyframe.",
+     "how": [
+      "Mở trang Move (magnific.com/move) và đăng nhập.",
+      "Muốn nhanh thì mở một mẫu rồi bấm Use template.",
+      "Gõ mô tả vào ô lời nhắc, đính kèm logo hoặc ảnh sản phẩm.",
+      "Chọn tỉ lệ khung và độ dài, có thể thêm Brand Kit.",
+      "Nhấn Enter để tạo (Shift + Enter là xuống dòng). Chờ nó lên kế hoạch, viết, soát, hoàn tất.",
+      "Nếu thanh bên báo Needs attention thì trả lời câu hỏi hoặc bổ sung file.",
+      "Xem thử, gõ yêu cầu sửa bằng lời. Mỗi lần sửa ra một phiên bản mới.",
+      "Chọn phiên bản ưng, bấm Download hoặc Export, chọn độ phân giải, fps (24, 30, 60) rồi tải MP4."
+     ],
+     "sample": "Create a 5 second vertical 9:16 end card for a fantasy mobile game. Use my logo in the center, a big \"PLAY NOW\" button that pulses, gold particles rising, dark blue background.",
+     "links": [
+      {
+       "n": "Move: create and edit motion graphics with AI",
+       "u": "https://www.magnific.com/ai/docs/move",
+       "vi": "Hướng dẫn tạo, sửa phiên bản và xuất file."
+      },
+      {
+       "n": "Meet Magnific Move",
+       "u": "https://www.magnific.com/blog/meet-magnific-move/",
+       "vi": "Giới thiệu mẫu, tỉ lệ khung và xuất video."
+      }
+     ],
+     "price": "Chưa tìm thấy giá công bố.",
+     "limit": "Xuất tối đa 180 giây; không phải khung hình nào cũng xuất được 4K.",
+     "url": "https://www.magnific.com/blog/meet-magnific-move/"
+    },
+    {
+     "name": "Kling 3.0 Motion Control",
+     "kind": "video",
+     "what": "Chép động tác từ video mẫu sang nhân vật trong ảnh của bạn.",
+     "when": "Khi muốn nhân vật game nhảy, đánh, làm biểu cảm đúng nhịp một đoạn đã quay.",
+     "how": [
+      "Chuẩn bị 1 ảnh nhân vật rõ nét, đủ sáng, thấy cả người.",
+      "Chuẩn bị 1 video mẫu dài từ 3 giây, người trong đó không bị che, không nhòe.",
+      "Mở Video Generator và chọn model Kling 3.0 Motion Control.",
+      "Tải ảnh nhân vật vào chỗ ảnh tham chiếu, tải video mẫu vào chỗ video tham chiếu.",
+      "Viết thêm lời nhắc tả bối cảnh và ánh sáng (không bắt buộc).",
+      "Chọn Standard 720p để thử, xem giá rồi bấm Generate.",
+      "Kiểm tra tay, chân, mặt. Đúng động tác thì làm lại bản Pro 1080p và tải về."
+     ],
+     "price": "Khoảng 110 credit/giây (Standard 720p) và 150 credit/giây (Pro 1080p).",
+     "limit": "Các trang của hãng ghi độ dài tối đa khác nhau (15 giây hoặc 30 giây), cần xem lại ngay trong app.",
+     "url": "https://www.magnific.com/kling-3-0-motion-control",
+     "sample": "Same character performs the dance in a stone arena at sunset, torches flickering, dust on the ground. Keep the costume and face exactly as in the image.",
+     "links": [
+      {
+       "n": "Kling 3.0 Motion Control",
+       "u": "https://www.magnific.com/kling-3-0-motion-control",
+       "vi": "Ảnh cho ngoại hình, video cho động tác."
+      },
+      {
+       "n": "Kling 3 Motion Control API",
+       "u": "https://docs.magnific.com/api-reference/video/kling-v3-motion-control/overview",
+       "vi": "Giới hạn độ dài và hai kiểu bám hướng theo video hoặc theo ảnh."
+      }
+     ]
+    },
+    {
+     "name": "Video Upscaler",
+     "kind": "video",
+     "what": "Làm nét và phóng video lên tới 4K bằng model Topaz, Sharper Pro hoặc Magnific.",
+     "when": "Khi clip AI hoặc footage cũ bị mờ trước khi đưa vào dựng.",
+     "how": [
+      "Cắt clip còn tối đa 8 giây, định dạng MP4 hoặc MOV là ổn.",
+      "Mở công cụ Video Upscaler trên Magnific.",
+      "Tải clip lên.",
+      "Chọn model: Topaz (cần gói Plus trở lên), Sharper Pro hoặc Magnific.",
+      "Chọn độ phân giải đích, tối đa 2160p tức 4K.",
+      "Chọn số khung hình: giữ nguyên, hoặc tăng tối đa 60 fps.",
+      "Xem giá credit rồi bấm Upscale và chờ.",
+      "So với bản gốc, nhất là mặt và chữ, rồi tải về."
+     ],
+     "price": "Gói trả phí, Topaz ở Plus trở lên; giá theo độ phân giải, fps, độ dài và model (khoảng 100 đến hơn 500 credit mỗi lần).",
+     "limit": "Clip đầu vào tối đa 8 giây theo tài liệu web.",
+     "url": "https://www.magnific.com/ai/docs/video-upscaler",
+     "sample": "Video Upscaler không cần lời nhắc. Thiết lập thử đầu tiên: clip 5 giây, độ phân giải 1080p, giữ nguyên fps.",
+     "links": [
+      {
+       "n": "Video Upscaler tools and settings",
+       "u": "https://www.magnific.com/ai/docs/video-upscaler",
+       "vi": "Các model và thiết lập của upscale video."
+      },
+      {
+       "n": "Clip Editor",
+       "u": "https://www.magnific.com/ai/docs/clip-editor",
+       "vi": "Định dạng và độ dài clip được nhận."
+      }
+     ]
+    },
+    {
+     "name": "AI Image Generator (Nano Banana, Seedream)",
+     "kind": "image",
+     "what": "Tạo và sửa ảnh bằng Nano Banana 3 (tới 8K), Seedream, Mystic và nhiều model khác.",
+     "when": "Khi cần concept, nhân vật, nền, key art hoặc khung đầu cho video.",
+     "how": [
+      "Đăng nhập magnific.com rồi mở AI Image Generator.",
+      "Gõ lời nhắc vào ô: vẽ gì, phong cách, ánh sáng, góc nhìn.",
+      "Nếu cần giữ nhân vật thì tải ảnh tham chiếu lên.",
+      "Chọn style (nếu muốn), model và tỉ lệ khung.",
+      "Chọn độ phân giải thấp để thử.",
+      "Xem số credit rồi bấm Generate.",
+      "Chọn tấm tốt nhất, sửa lời nhắc từng ý một nếu chưa đạt.",
+      "Tải ảnh về. Ảnh cũ nằm ở Recent creations hoặc tab History."
+     ],
+     "price": "Nano Banana 3 2K khoảng 65 credit; Seedream 35 đến 100 credit tùy phiên bản. Một số model có Relax mode tùy gói.",
+     "limit": "Model được tạo không tốn credit thay đổi theo gói và thời điểm.",
+     "url": "https://www.magnific.com/ai/nano-banana",
+     "sample": "3D mobile game key art, a young fire mage riding a small red dragon, dynamic low angle, orange rim light against a deep blue sky, floating islands in the background, clean empty space at the top for a title, no text.",
+     "links": [
+      {
+       "n": "How to use the Magnific AI Image Generator",
+       "u": "https://www.magnific.com/ai/docs/your-first-ai-image",
+       "vi": "Làm ảnh đầu tiên và mẹo viết lời nhắc."
+      },
+      {
+       "n": "Magnific One prompting guide",
+       "u": "https://www.magnific.com/prompts/magnific-one",
+       "vi": "Nêu loại hình ảnh trước, tả vật liệu và ánh sáng cụ thể."
+      }
+     ]
+    },
+    {
+     "name": "Image Upscaler",
+     "kind": "image",
+     "what": "Phóng to và làm nét ảnh, kiểu Creative vẽ thêm chi tiết, kiểu Precision giữ sát gốc.",
+     "when": "Khi ảnh nhỏ, mờ cần làm key art, end card hoặc texture.",
+     "how": [
+      "Mở magnific.com/ai/image-upscaler, hoặc mở Image Editor rồi chọn Upscale.",
+      "Kéo thả ảnh vào, hoặc chọn từ ảnh vừa tạo.",
+      "Chọn Creative cho tranh vẽ, hoặc Precision cho ảnh cần giữ đúng (logo, UI, ảnh sản phẩm).",
+      "Chọn hệ số phóng, bắt đầu với 2x.",
+      "Chọn preset nhẹ (Subtle) và giữ Creativity thấp.",
+      "Với Creative, có thể viết một câu tả trong ảnh có gì.",
+      "Xem giá, bấm chạy rồi phóng to so với ảnh gốc.",
+      "Ưng thì tải về."
+     ],
+     "price": "Tốn credit theo kích thước đầu ra, từ khoảng 50 tới hơn 1.000 credit.",
+     "limit": "Creative kéo cao dễ đổi mặt và thêm chi tiết không có trong ảnh gốc.",
+     "url": "https://www.magnific.com/ai/docs/image-upscaler",
+     "sample": "Fantasy game character, polished metal armor, leather straps, sharp eyes, clean stylized 3D render, keep the face and design unchanged.",
+     "links": [
+      {
+       "n": "Image Upscaler (bản mới)",
+       "u": "https://www.magnific.com/ai/docs/image-upscaler",
+       "vi": "Hai kiểu Creative, Precision và các thanh chỉnh."
+      },
+      {
+       "n": "Image Upscaler",
+       "u": "https://www.magnific.com/ai/docs/upscaler",
+       "vi": "Các bước tải ảnh, chọn chế độ, hệ số phóng."
+      }
+     ]
+    },
+    {
+     "name": "Spaces",
+     "kind": "agent",
+     "what": "Canvas vô hạn để nối các ô tạo chữ, ảnh, video, âm thanh thành một quy trình.",
+     "when": "Khi một video cần nhiều bước hoặc nhiều biến thể từ cùng một bộ tham chiếu.",
+     "how": [
+      "Vào magnific.com/pikaso/spaces hoặc bấm Spaces trên thanh điều hướng.",
+      "Bấm New Space rồi Blank Space để mở bảng trống (hoặc chọn một mẫu).",
+      "Nhấn phím cách hoặc phím / để mở ô tìm, gõ Image Generator rồi Enter.",
+      "Gõ lời nhắc trong ô đó, chọn model và tỉ lệ.",
+      "Thêm node Upscaler hoặc Video Generator.",
+      "Kéo dây từ đầu ra ảnh sang đầu vào ảnh của node mới.",
+      "Bấm Run ở từng node, chờ ảnh hoặc video hiện ngay trên ô.",
+      "Giữ kết quả ưng ý và tải về."
+     ],
+     "price": "Có trong các gói trả phí; mỗi lần node tạo nội dung thì tốn credit theo model. Gói Free được tối đa 3 Space.",
+     "limit": "Cần thời gian làm quen, và chạy cả sơ đồ dài có thể ngốn nhiều credit.",
+     "url": "https://www.magnific.com/ai/docs/getting-started-with-spaces",
+     "sample": "Node Image Generator: mobile game hero, a knight and a wolf companion, front view, full body, plain grey background, clean stylized 3D render.",
+     "links": [
+      {
+       "n": "Getting Started with Spaces",
+       "u": "https://www.magnific.com/ai/docs/getting-started-with-spaces",
+       "vi": "Tạo bảng đầu tiên từ số không."
+      },
+      {
+       "n": "Nodes & connections in Spaces",
+       "u": "https://www.magnific.com/ai/docs/nodes-and-connections",
+       "vi": "Cách nối các node."
+      }
+     ]
+    },
+    {
+     "name": "Flows",
+     "kind": "agent",
+     "what": "Đóng gói một Space thành công cụ chỉ còn vài ô nhập để chạy lại.",
+     "when": "Khi một công thức quảng cáo đã chạy ổn và cần làm hàng loạt.",
+     "how": [
+      "Dựng một Space chạy đúng từ đầu đến cuối.",
+      "Xác định ô nào người dùng được đổi (ví dụ ảnh nhân vật, câu hook) và kết quả nào lấy ra.",
+      "Đặt tên mỗi ô đầu vào như một câu chỉ dẫn dễ hiểu.",
+      "Chạy thử Flow với dữ liệu khác để chắc không lỗi.",
+      "Bấm publish để đăng thành Flow.",
+      "Người khác mở thư viện Flows, điền các ô rồi bấm chạy.",
+      "Tải kết quả về và xem tổng credit đã tốn."
+     ],
+     "price": "Mỗi Flow có tổng giá credit theo các bước bên trong.",
+     "limit": "Người chạy chỉ thấy ô đã mở, muốn đổi logic phải sửa Space gốc.",
+     "url": "https://www.magnific.com/ai/docs/flows",
+     "sample": "Tên ô đầu vào mẫu: \"Tải ảnh nhân vật, nhìn thẳng, thấy cả người\" và \"Gõ câu hook ngắn bằng tiếng Anh\".",
+     "links": [
+      {
+       "n": "Create and run Flows",
+       "u": "https://www.magnific.com/ai/docs/flows",
+       "vi": "Tạo, đăng và chạy Flow."
+      },
+      {
+       "n": "Agents vs. Flows",
+       "u": "https://www.magnific.com/ai/docs/agents-and-flows-when-to-use-each",
+       "vi": "Khi nào dùng Flow, khi nào dùng Agent."
+      }
+     ]
+    },
+    {
+     "name": "Magnific MCP",
+     "kind": "agent",
+     "what": "Cho Claude, ChatGPT gọi công cụ Magnific để tạo ảnh, video, âm thanh, 3D và chạy Spaces.",
+     "when": "Khi muốn ra lệnh bằng lời trong chat hoặc Claude Code thay vì bấm trong web.",
+     "how": [
+      "Mở Claude (web hoặc desktop), bấm tên hồ sơ rồi vào Customize, Connectors.",
+      "Bấm Add connector rồi Add custom connector.",
+      "Ô tên gõ Magnific, ô địa chỉ dán https://mcp.magnific.com.",
+      "Bấm Add rồi Connect, đăng nhập tài khoản Magnific để cấp quyền.",
+      "Trong chat, gõ việc cần làm và dặn: ước tính credit trước, chờ tôi đồng ý.",
+      "Đọc số credit, trả lời đồng ý thì nó mới chạy.",
+      "Mở kết quả trong Magnific và tải về."
+     ],
+     "price": "Dùng chung credit với web; một số công cụ (chỉnh màu, xóa nền video) cần Premium trở lên.",
+     "limit": "Trợ lý có thể chạy nhiều lần liên tiếp và tốn credit nếu không dặn xác nhận trước.",
+     "url": "https://docs.magnific.com/modelcontextprotocol",
+     "sample": "Use Magnific to create 3 vertical 9:16 key art options for my fantasy mobile game. Estimate the credit cost first and wait for my OK before generating.",
+     "links": [
+      {
+       "n": "Magnific MCP (docs)",
+       "u": "https://docs.magnific.com/modelcontextprotocol",
+       "vi": "Cách kết nối Claude, ChatGPT và danh sách công cụ."
+      },
+      {
+       "n": "Use Magnific in ChatGPT",
+       "u": "https://www.magnific.com/ai/docs/use-magnific-in-chatgpt",
+       "vi": "Dùng Magnific ngay trong ChatGPT."
+      }
+     ]
+    },
+    {
+     "name": "Audio tools (Voice, Sound Effects, Music)",
+     "kind": "audio",
+     "what": "Tạo giọng đọc (ElevenLabs, Gemini), hiệu ứng âm thanh và nhạc (Google Lyria) từ chữ.",
+     "when": "Khi cần VO nhiều ngôn ngữ, SFX đòn đánh hoặc nhạc nền nhanh.",
+     "how": [
+      "Đọc lời: mở magnific.com/ai/voice-generator, dán câu thoại.",
+      "Chọn model (ElevenLabs v2, ElevenLabs v3 hoặc Gemini 2.5 Pro) và một giọng trong thư viện.",
+      "Chỉnh Speed, Stability nếu cần rồi bấm Generate.",
+      "SFX: mở Sound Effects, tả ngắn âm thanh, chọn độ dài, chỉnh Prompt Influence (cao là bám lời nhắc hơn).",
+      "Nhạc: mở Music Generator, tả thể loại, không khí, nhạc cụ, tốc độ, có lời hay không.",
+      "Chọn ElevenLabs Music hoặc Google Lyria rồi bấm Generate.",
+      "Nghe thử, tải về. Bản cũ nằm ở Recent creations hoặc tab History."
+     ],
+     "price": "Theo tài liệu: ElevenLabs v2 khoảng 1 credit cho 10 ký tự, SFX 5 credit/giây, Lyria 3 đoạn 30 giây 80 credit (các trang khác ghi số khác).",
+     "limit": "Con số credit giữa các trang của hãng không khớp nhau, xem giá trong app.",
+     "url": "https://www.magnific.com/ai/docs/magnific-audio-credits",
+     "sample": "Heavy sword slash hitting a stone golem, sharp metal impact with a short low boom.",
+     "links": [
+      {
+       "n": "Audio Tools",
+       "u": "https://www.magnific.com/ai/docs/audio-tools",
+       "vi": "Các bước của công cụ giọng đọc, SFX, nhạc."
+      },
+      {
+       "n": "Audio credits",
+       "u": "https://www.magnific.com/ai/docs/magnific-audio-credits",
+       "vi": "Giá credit của công cụ âm thanh."
+      }
+     ]
+    },
+    {
+     "name": "3D Generator",
+     "kind": "3d",
+     "what": "Biến ảnh (tới 4 góc) hoặc mô tả thành model 3D xuất GLB bằng Tripo hoặc Trellis.",
+     "when": "Khi cần đạo cụ, nhân vật nháp cho game hoặc làm vật xoay trong quảng cáo.",
+     "how": [
+      "Chuẩn bị ảnh vật thể trên nền trơn, tốt nhất có trước, sau, trái, phải.",
+      "Mở 3D Generator.",
+      "Tải ảnh lên, tối đa 4 góc.",
+      "Chọn model (Tripo v3.1, Tripo P1 hoặc Trellis 2).",
+      "Chọn chất lượng texture và giới hạn số mặt, người mới để mức vừa.",
+      "Xem giá credit rồi tạo, chờ model hiện lên.",
+      "Xoay xem trong khung, ưng thì bấm Download để lưu file GLB."
+     ],
+     "price": "Khoảng 580 đến 1.160 credit mỗi model tùy engine và thiết lập.",
+     "limit": "Là bản nháp, muốn dùng trong game thường vẫn phải tối ưu lưới và làm rig.",
+     "url": "https://www.magnific.com/ai/docs/3d-generator",
+     "sample": "A wooden treasure chest with iron bands and a gold lock, stylized mobile game prop, plain white background (dùng làm lời nhắc tạo ảnh đầu vào).",
+     "links": [
+      {
+       "n": "3D Generator",
+       "u": "https://www.magnific.com/ai/docs/3d-generator",
+       "vi": "Tải ảnh, chọn model và xuất GLB."
+      }
+     ]
+    },
+    {
+     "name": "Stock (kho Freepik cũ)",
+     "kind": "image",
+     "what": "Tìm và tải ảnh, video, vector, icon, PSD, mẫu thiết kế có giấy phép.",
+     "when": "Khi cần icon, nền UI, mẫu banner sẵn mà không cần tạo bằng AI.",
+     "how": [
+      "Vào magnific.com và đăng nhập.",
+      "Gõ từ khóa tiếng Anh vào ô tìm kiếm.",
+      "Lọc theo loại: ảnh, vector, PSD, video, icon.",
+      "Mở món ưng ý, xem nó miễn phí hay Premium.",
+      "Bấm nút tải về, file nằm trong thư mục Downloads của máy.",
+      "Lấy giấy phép PDF: menu hồ sơ, Settings, Stock downloads, tìm món đó rồi tải license.",
+      "Cất file PDF cùng dự án để đối chiếu sau này."
+     ],
+     "price": "Gói trả phí dùng thương mại được, tối đa 100 lượt tải mỗi ngày; Free 10 lượt, chỉ món miễn phí và phải ghi nguồn.",
+     "limit": "Bán sản phẩm vật lý dùng nội dung này cần Merchandise License, chỉ có ở gói Pro.",
+     "url": "https://www.magnific.com/",
+     "sample": "fantasy game UI button set",
+     "links": [
+      {
+       "n": "Download Magnific content: Limits and troubleshooting",
+       "u": "https://www.magnific.com/ai/docs/downloading-content",
+       "vi": "Giới hạn tải, giấy phép và lỗi hay gặp."
+      }
+     ]
+    }
+   ],
+   "videos": [
+    {
+     "id": "WmdkABEq3cs",
+     "title": "Getting started with Spaces | Magnific Academy",
+     "by": "Magnific",
+     "what": "Làm quen Spaces từ đầu."
+    },
+    {
+     "id": "hAXK6GMIlAU",
+     "title": "Learn to create animated ads in Spaces | Magnific Academy",
+     "by": "Magnific",
+     "what": "Làm quảng cáo động bằng quy trình trong Spaces."
+    },
+    {
+     "id": "DbfbpXmrDUs",
+     "title": "Building Flows with your own workflows in Spaces | Magnific Academy",
+     "by": "Magnific",
+     "what": "Biến workflow của mình thành Flow dùng lại."
+    },
+    {
+     "id": "hPGYOU7nFbM",
+     "title": "Take your videos to 4K with full control using Magnific AI Video Upscaler",
+     "by": "Magnific",
+     "what": "Upscale video lên 4K và chỉnh thiết lập."
+    },
+    {
+     "id": "VarZI8EAzW8",
+     "title": "Producing UGC style videos in Spaces | Magnific Academy Tutorial",
+     "by": "Magnific",
+     "what": "Làm video kiểu UGC cho quảng cáo."
+    },
+    {
+     "id": "Khh7OVQKu5c",
+     "title": "Introducing Magnific Move, speak motion graphics - Magnific Academy",
+     "by": "Magnific",
+     "what": "Làm motion graphics bằng cách gõ mô tả."
+    }
+   ],
+   "sources": [
+    {
+     "n": "Magnific Pricing",
+     "u": "https://www.magnific.com/pricing"
+    },
+    {
+     "n": "Magnific MCP (docs)",
+     "u": "https://docs.magnific.com/modelcontextprotocol"
+    },
+    {
+     "n": "Magnific API Changelog 2026",
+     "u": "https://docs.magnific.com/changelog/2026"
+    },
+    {
+     "n": "Flows API overview",
+     "u": "https://docs.magnific.com/api-reference/flows/overview"
+    },
+    {
+     "n": "AI credits and limits",
+     "u": "https://www.magnific.com/ai/docs/ai-credits-and-limits"
+    },
+    {
+     "n": "Video Upscaler docs",
+     "u": "https://www.magnific.com/ai/docs/video-upscaler"
+    },
+    {
+     "n": "3D Generator docs",
+     "u": "https://www.magnific.com/ai/docs/3d-generator"
+    },
+    {
+     "n": "Video generator credit costs",
+     "u": "https://www.magnific.com/ai/docs/ai-video-generator-credits"
+    },
+    {
+     "n": "Free plan",
+     "u": "https://www.magnific.com/ai/docs/how-can-i-use-the-ai-tools-as-a-free-user"
+    },
+    {
+     "n": "Zemith: Magnific review (điểm yếu)",
+     "u": "https://www.zemith.com/en/learn/magnific-review"
+    },
+    {
+     "n": "Meet Magnific Move",
+     "u": "https://www.magnific.com/blog/meet-magnific-move/"
+    }
+   ],
+   "platform": "Magnific",
+   "cover": "magnific-move",
+   "site": "https://www.magnific.com/"
+  }
+ ]
+}

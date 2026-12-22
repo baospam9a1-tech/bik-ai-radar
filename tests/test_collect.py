@@ -60,6 +60,23 @@ class Curated(unittest.TestCase):
         ids = [x['id'] for x in j['curated']['items'] + j['curated']['cases']]; self.assertEqual(len(ids), len(set(ids)))
         G = c_load(D, 'guides.json')['items']; self.assertEqual(set(G), {x['id'] for x in j['curated']['items']})
         for i, g in G.items(): self.assertTrue(len(g['steps']) >= 4 and g['need'] and g['prompt'] and g['errors'] and g['src'].startswith('https://'), i)
+        H = c_load(D, 'hubs.json'); self.assertEqual([h['id'] for h in H['items']], ['claude', 'chatgpt', 'higgsfield', 'magnific'])
+        for h in H['items']:
+            self.assertTrue(len(h['tools']) >= 6 and h['best'] and h['weak'] and h['plans'] and h['sources'] and h['cover'] in G, h['id'])
+            for t in h['tools']:
+                self.assertTrue(all(t.get(k) for k in 'name what when how price limit'.split()) and t['url'].startswith('https://'), (h['id'], t['name']))
+                self.assertIn(t['kind'], 'video image audio 3d code agent office research'.split())
+            for v in h['videos']: self.assertRegex(v['id'], r'^[\w-]{11}$')
+            for t in h['tools']: self.assertTrue(len(t['how']) >= 4 and t['links'] and all(l['u'].startswith('https://') for l in t['links']), (h['id'], t['name']))
+        A = c_load(D, 'academy.json')['items']; self.assertEqual([a['id'] for a in A], [h['id'] for h in H['items']])
+        for a in A:
+            self.assertTrue(len(a['lessons']) >= 6 and a['intro'], a['id']); self.assertEqual(len({l['id'] for l in a['lessons']}), len(a['lessons']))
+            for l in a['lessons']:
+                self.assertRegex(l['id'], r'^[a-z0-9-]+$')
+                self.assertTrue(all(l.get(k) for k in 'title level time goal why practice errors links'.split()) and len(l['steps']) >= 4, (a['id'], l['id']))
+                self.assertTrue(all(len(x) == 2 for x in l['steps'] + l['errors']) and all(len(x) == 3 for x in l['formula']) and all(x['u'].startswith('https://') for x in l['links']), l['id'])
+                self.assertRegex(l['video'], r'^([\w-]{11})?$')
+        for w, i, t, y in H['picks']: self.assertIn(i, [h['id'] for h in H['items']])
         for g in j['compare']['groups']: self.assertTrue(g['source'].startswith('https://') and g['note'])
         for w in j['workflows']['items']: self.assertTrue(w['sources'] and w['steps'] and w['limit'], w['id'])
 

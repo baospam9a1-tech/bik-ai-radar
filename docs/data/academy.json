@@ -1,0 +1,3581 @@
+{
+ "checked": "2026-12-22",
+ "items": [
+  {
+   "id": "claude",
+   "intro": "Học xong bạn tự đăng nhập Claude, viết được lời nhắc đủ ý, soi video quảng cáo qua khung hình và làm game mini. Bạn cũng biết nối công cụ sinh video và giữ hạn mức không cạn sớm.",
+   "lessons": [
+    {
+     "id": "tao-tai-khoan-va-chat-dau-tien",
+     "title": "Tạo tài khoản và cuộc chat đầu tiên",
+     "level": "Bắt đầu",
+     "time": "10 phút",
+     "goal": "Đăng nhập được Claude và nhận kết quả đầu tiên là 5 câu hook cho một video game.",
+     "why": "Claude là trợ lý bạn nói chuyện bằng chữ. Cứ coi như nhắn tin cho một đồng nghiệp mới, giỏi nhưng chưa biết gì về game của bạn.",
+     "steps": [
+      [
+       "Mở trang",
+       "Vào claude.ai bằng trình duyệt. Cũng có app cho máy tính và điện thoại. Bạn phải đủ 18 tuổi và ở nước được hỗ trợ."
+      ],
+      [
+       "Đăng nhập",
+       "Bấm Continue with Google, hoặc gõ email rồi bấm Continue with email. Tài khoản mới được tạo bằng chính các nút này."
+      ],
+      [
+       "Mở email",
+       "Nếu dùng email, mở thư có tiêu đề Secure link to log in to Claude.ai và bấm link. Không thấy thì xem mục spam."
+      ],
+      [
+       "Xác minh",
+       "Nếu được yêu cầu số điện thoại, dùng số thuộc nước được hỗ trợ."
+      ],
+      [
+       "Gõ yêu cầu đầu tiên",
+       "Gõ vào ô chat: Viết 5 câu hook 3 giây đầu cho video quảng cáo game bắn rồng trên điện thoại, mỗi câu dưới 10 từ."
+      ],
+      [
+       "Gửi và chờ",
+       "Bấm nút gửi. Chờ đến khi chữ chạy xong."
+      ],
+      [
+       "Sửa tiếp",
+       "Nhắn thêm ngay bên dưới, ví dụ: Câu 2 hay, cho 3 biến thể gấp gáp hơn."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Không nhận được email đăng nhập",
+       "Xem spam, cho phép thư từ @mail.anthropic.com, thử lại sau vài phút."
+      ],
+      [
+       "Vào nhầm tài khoản trống",
+       "Đăng nhập đúng cách đã dùng lúc đầu, nhất là Apple."
+      ],
+      [
+       "Hỏi quá chung chung",
+       "Thêm thể loại game, người xem và độ dài mong muốn."
+      ],
+      [
+       "Tin ngay con số Claude đưa ra",
+       "Kiểm lại số liệu quan trọng từ nguồn gốc."
+      ]
+     ],
+     "practice": "Nhờ Claude viết 5 hook cho một game bạn tự nghĩ ra, rồi nhờ chọn câu mạnh nhất và giải thích.",
+     "links": [
+      {
+       "n": "Get started with Claude",
+       "u": "https://support.claude.com/en/articles/8114491-get-started-with-claude"
+      },
+      {
+       "n": "Log in to your Claude account",
+       "u": "https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "viet-loi-nhac-cho-claude",
+     "title": "Cách viết lời nhắc (prompt) cho Claude",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Viết được một lời nhắc đủ ý để Claude trả kết quả dùng được ngay.",
+     "why": "Claude không đọc được suy nghĩ của bạn. Thử đưa lời nhắc cho một người chưa biết dự án: họ lúng túng thì Claude cũng vậy. Giải thích lý do giúp nó làm đúng ý hơn.",
+     "steps": [
+      [
+       "Nói vai",
+       "Một câu cho biết Claude đang đóng vai ai."
+      ],
+      [
+       "Kể bối cảnh",
+       "Game gì, người xem là ai, video chạy ở đâu."
+      ],
+      [
+       "Nói rõ việc",
+       "Dùng động từ cụ thể và số lượng. Việc nhiều bước thì đánh số."
+      ],
+      [
+       "Đặt ràng buộc",
+       "Giới hạn độ dài, điều phải có, và vì sao."
+      ],
+      [
+       "Đưa ví dụ",
+       "Dán 3 đến 5 ví dụ khác nhau. Bọc trong thẻ <example> để Claude không nhầm ví dụ với lệnh."
+      ],
+      [
+       "Chốt định dạng",
+       "Nói muốn bảng, danh sách hay đoạn văn, gồm những cột nào."
+      ],
+      [
+       "Tách khối khi dài",
+       "Dùng thẻ như <boicanh>, <viec>, <dulieu> để chia phần."
+      ],
+      [
+       "Sửa vòng hai",
+       "Chỉ ra chỗ chưa đạt thay vì viết lại từ đầu."
+      ]
+     ],
+     "formula": [
+      [
+       "Vai",
+       "Claude làm nghề gì",
+       "Bạn là biên kịch quảng cáo game mobile."
+      ],
+      [
+       "Bối cảnh",
+       "Sản phẩm, người xem, nơi phát",
+       "Game nuôi rồng, người chơi 18 đến 35 tuổi, video dọc trên mạng xã hội."
+      ],
+      [
+       "Việc",
+       "Làm gì, bao nhiêu",
+       "Viết 3 kịch bản video 15 giây."
+      ],
+      [
+       "Ràng buộc và lý do",
+       "Giới hạn kèm vì sao",
+       "Chữ trên màn hình dưới 6 từ, vì người xem lướt trên điện thoại."
+      ],
+      [
+       "Ví dụ",
+       "Mẫu để làm theo giọng",
+       "<example>Chọn sai trứng là mất rồng!</example>"
+      ],
+      [
+       "Định dạng",
+       "Hình dạng câu trả lời",
+       "Bảng gồm: giây, hình, chữ trên màn hình, âm thanh."
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "Viết kịch bản quảng cáo game.",
+       "good": "Bạn là biên kịch quảng cáo game mobile. Game của tôi: nuôi rồng, ghép trứng để rồng tiến hóa. Người xem lướt video dọc và thường bỏ qua sau 2 giây. Viết 3 kịch bản 15 giây, mỗi cái một kiểu hook khác nhau: chọn sai, so sánh yếu mạnh, gần thắng rồi thua. Chữ trên màn hình dưới 6 từ để đọc kịp trên điện thoại. Trả về bảng: giây, hình, chữ, âm thanh.",
+       "why": "Bản tốt cho biết sản phẩm, người xem, số lượng, giới hạn kèm lý do và dạng bảng."
+      },
+      {
+       "bad": "Sửa cái này cho hay hơn.",
+       "good": "Đây là kịch bản 15 giây dán bên dưới. Người xem thử bỏ đi ở giây thứ 3. Hãy viết lại chỉ 3 giây đầu, cho 4 phương án, giữ nguyên phần sau. Mỗi phương án ghi một câu vì sao giữ chân được.\n<kichban>...</kichban>",
+       "why": "Bản tốt chỉ rõ chỗ hỏng, phạm vi được sửa và cách chọn."
+      },
+      {
+       "bad": "Không được dài quá.",
+       "good": "Lời đọc sẽ được thu cho video 10 giây, nên giữ dưới 25 từ. Viết thành hai câu ngắn, giọng hào hứng.",
+       "why": "Nói lý do và con số cụ thể thay cho lệnh cấm mơ hồ."
+      }
+     ],
+     "errors": [
+      [
+       "Chỉ viết một câu cụt",
+       "Thêm bối cảnh và định dạng muốn nhận."
+      ],
+      [
+       "Chỉ nói điều cấm mà không nói lý do",
+       "Giải thích lý do để Claude suy ra cả trường hợp tương tự."
+      ],
+      [
+       "Chỉ đưa một ví dụ, kết quả giống hệt nó",
+       "Đưa vài ví dụ khác nhau."
+      ],
+      [
+       "Muốn làm thêm nhưng không nói",
+       "Yêu cầu thẳng, ví dụ: kèm luôn 3 biến thể."
+      ]
+     ],
+     "practice": "Lấy một lời nhắc bạn từng viết, thêm đủ vai, bối cảnh, ràng buộc, định dạng rồi so hai kết quả.",
+     "links": [
+      {
+       "n": "Anthropic: Prompting best practices",
+       "u": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+      },
+      {
+       "n": "Add examples to a prompt",
+       "u": "https://academy.claude.com/tutorials/add-examples-to-a-prompt"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "gui-anh-file-phan-tich-quang-cao",
+     "title": "Gửi ảnh, file và nhờ soi video quảng cáo qua khung hình",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Gửi được ảnh khung hình của một video và nhận bảng lỗi, điểm mạnh, cách sửa.",
+     "why": "Trang hỗ trợ liệt kê ảnh JPEG, PNG, GIF, WebP và nhiều loại tài liệu, không nêu file video. Cách chắc ăn là chụp vài khung hình rồi gửi theo thứ tự.",
+     "steps": [
+      [
+       "Chụp khung",
+       "Dừng video ở giây 0, 1, 3, giữa và cuối rồi chụp màn hình."
+      ],
+      [
+       "Đặt tên",
+       "Đặt tên theo giây, ví dụ 00s.png, 03s.png, để không lẫn thứ tự."
+      ],
+      [
+       "Mở menu",
+       "Bấm dấu + ở góc dưới bên trái khung chat, chọn Add files or photos. Trên điện thoại bấm + rồi chọn Camera, Photos hoặc Files."
+      ],
+      [
+       "Chọn file",
+       "Chọn ảnh rồi bấm Open. Cũng có thể kéo thả hoặc dán ảnh."
+      ],
+      [
+       "Nói rõ thứ tự",
+       "Ghi ảnh nào ở giây nào và video dài bao nhiêu."
+      ],
+      [
+       "Hỏi đúng việc",
+       "Nhờ soi hook, độ dễ đọc, nút kêu gọi, và xếp lỗi theo mức nặng."
+      ],
+      [
+       "Kiểm lại",
+       "Claude chỉ thấy ảnh tĩnh. Chuyển động, nhịp cắt và âm thanh bạn tự xem."
+      ]
+     ],
+     "formula": [],
+     "examples": [
+      {
+       "bad": "Video này ổn không?",
+       "good": "Đây là 5 khung theo thứ tự ở giây 0, 1, 3, 8, 15 của video quảng cáo game dọc dài 15 giây. Người xem dùng điện thoại, tắt tiếng. Hãy kiểm: 3 giây đầu có giữ chân không, chữ có đọc được không, chữ có lấn mép không, nút kêu gọi có rõ không. Trả bảng: giây, lỗi, mức nặng, cách sửa. Điều gì ảnh tĩnh không cho biết thì nói là không biết.",
+       "why": "Có thứ tự, điều kiện xem, tiêu chí chấm và không cho Claude đoán phần nó không thấy."
+      }
+     ],
+     "errors": [
+      [
+       "Gửi file video và chờ nó xem như người",
+       "Chụp khung hình và tả thêm chuyển động bằng chữ."
+      ],
+      [
+       "Gửi quá nhiều ảnh một lần",
+       "Trong chat tối đa 20 file, mỗi file tới 500MB. Chọn khung quan trọng."
+      ],
+      [
+       "Ảnh chụp nhỏ, chữ mờ",
+       "Chụp ở độ phân giải gốc."
+      ],
+      [
+       "PDF dài mà hỏi về hình",
+       "Hình trong PDF chỉ được đọc khi file từ 100 trang trở xuống."
+      ]
+     ],
+     "practice": "Chụp 5 khung từ một video quảng cáo của bạn và nhờ Claude chỉ ra 3 lỗi nặng nhất.",
+     "links": [
+      {
+       "n": "Upload files to Claude",
+       "u": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "artifacts-lam-game-mini",
+     "title": "Dùng Artifacts làm game mini không cần code",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Có một trò chơi nhỏ bấm chơi được ngay trong Claude để thử ý tưởng.",
+     "why": "Artifact là sản phẩm Claude làm ra và mở cạnh khung chat. Giống như nhờ thợ dựng bản mẫu bằng bìa trước khi làm thật.",
+     "steps": [
+      [
+       "Nghĩ luật chơi",
+       "Viết ra: người chơi làm gì, thắng khi nào, thua khi nào."
+      ],
+      [
+       "Gửi yêu cầu",
+       "Ví dụ: Làm game mini trong một artifact. Chạm vào quái để bắn, 20 giây, hạ 15 con thì thắng. Màn dọc, chữ tiếng Việt, hình vẽ đơn giản bằng khối màu."
+      ],
+      [
+       "Chờ",
+       "Đợi khung bên cạnh hiện game và bấm chơi được."
+      ],
+      [
+       "Chơi thử",
+       "Chơi vài lần và ghi lại chỗ khó chịu."
+      ],
+      [
+       "Sửa từng thứ",
+       "Mỗi lần nhắn một thay đổi, ví dụ: quái chậm hơn, nút to hơn."
+      ],
+      [
+       "Quay lại",
+       "Nếu bản mới tệ hơn thì bấm Undo nếu có, hoặc bảo Claude trở về bản trước."
+      ],
+      [
+       "Tìm lại và chia sẻ",
+       "Vào claude.ai/artifacts. Sản phẩm mặc định riêng tư, chia sẻ bằng web hoặc Claude Desktop."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Nhờ game quá to ngay lần đầu",
+       "Làm một cơ chế chơi trước, thêm dần sau."
+      ],
+      [
+       "Chỉ nói game bị lỗi",
+       "Tả bạn bấm gì, thấy gì, mong thấy gì."
+      ],
+      [
+       "Dùng nhân vật có bản quyền",
+       "Tự đặt nhân vật của bạn."
+      ],
+      [
+       "Nghĩ đây là file nộp mạng quảng cáo",
+       "Đây là bản thử. Playable thật cần làm theo yêu cầu của mạng quảng cáo."
+      ]
+     ],
+     "practice": "Làm game chọn một trong hai cổng, mỗi cổng cộng hoặc trừ lính, rồi đánh boss.",
+     "links": [
+      {
+       "n": "What are artifacts",
+       "u": "https://support.claude.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them"
+      },
+      {
+       "n": "Custom artifacts",
+       "u": "https://academy.claude.com/tutorials/build-custom-artifacts-with-claude"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "projects-va-skills",
+     "title": "Projects và Skills: dạy Claude một lần, dùng nhiều lần",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Tạo một Project chứa thông tin game và một Skill kiểm video theo quy tắc của bạn.",
+     "why": "Project giống cái cặp hồ sơ của một dự án: tài liệu và chỉ dẫn nằm sẵn trong đó. Skill giống tờ quy trình: cách làm một loại việc.",
+     "steps": [
+      [
+       "Mở Projects",
+       "Rê chuột phía trái, bấm Projects, hoặc vào claude.ai/projects."
+      ],
+      [
+       "Tạo mới",
+       "Bấm + New Project, đặt tên và mô tả. Nếu thấy Project coordinator thì tắt để tạo project kiểu thường."
+      ],
+      [
+       "Viết chỉ dẫn",
+       "Bấm Set project instructions, ghi quy tắc ngắn gọn, bấm Save instructions."
+      ],
+      [
+       "Thêm tài liệu",
+       "Ở khu project knowledge bấm +, tải brief, bảng màu, danh sách nhân vật."
+      ],
+      [
+       "Chat trong project",
+       "Mở chat mới trong project và giao việc."
+      ],
+      [
+       "Bật Skills",
+       "Vào Settings, Capabilities, bật code execution và file creation."
+      ],
+      [
+       "Thêm skill riêng",
+       "Nén thư mục skill thành ZIP, vào Plugins, bấm Add, chọn Upload plugin."
+      ],
+      [
+       "Thử",
+       "Nhờ một việc đúng loại đó và xem Claude có làm theo không."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Tưởng Claude nhớ chat khác trong project",
+       "Thông tin cần dùng chung phải đưa vào project knowledge."
+      ],
+      [
+       "Chỉ dẫn dài lê thê",
+       "Chỉ giữ điều thiết yếu để đỡ tốn hạn mức."
+      ],
+      [
+       "Gói Free đầy project",
+       "Gói Free tạo được tối đa 5 project."
+      ],
+      [
+       "Cài skill lạ trên mạng",
+       "Chỉ dùng nguồn tin cậy, đọc code kèm theo trước."
+      ]
+     ],
+     "practice": "Tạo project cho game của bạn, thêm một trang mô tả game, rồi nhờ viết hook mà không cần giải thích lại.",
+     "links": [
+      {
+       "n": "Create and manage projects",
+       "u": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects"
+      },
+      {
+       "n": "Use skills in Claude",
+       "u": "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+      },
+      {
+       "n": "Intro to Projects",
+       "u": "https://academy.claude.com/tutorials/intro-to-projects"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "noi-higgsfield-magnific",
+     "title": "Nối Higgsfield, Magnific để ra lệnh làm video từ Claude",
+     "level": "Nâng cao",
+     "time": "30 phút",
+     "goal": "Nối được một công cụ sinh video vào Claude và tạo một clip có kiểm soát chi phí.",
+     "why": "Claude không tự sinh video. Connector giống sợi dây để Claude gọi máy khác làm hộ. Tiền credit trừ ở tài khoản bên kia.",
+     "steps": [
+      [
+       "Chuẩn bị",
+       "Higgsfield yêu cầu thuê bao trả phí. Magnific cần tài khoản Magnific. Claude Free chỉ thêm được 1 custom connector."
+      ],
+      [
+       "Mở Connectors",
+       "Trong Claude vào menu hồ sơ, chọn Customize, rồi Connectors (có giao diện ghi Settings, Connectors)."
+      ],
+      [
+       "Thêm",
+       "Bấm Add connector hoặc Add custom connector."
+      ],
+      [
+       "Điền",
+       "Higgsfield: tên Higgsfield, URL https://mcp.higgsfield.ai/mcp. Magnific: tên Magnific, URL https://mcp.magnific.com. Kiểm đúng từng chữ."
+      ],
+      [
+       "Đăng nhập",
+       "Bấm Connect và cho phép trong cửa sổ của hãng."
+      ],
+      [
+       "Bật trong chat",
+       "Bấm + ở khung chat, mở Connectors và bật công tắc công cụ đó."
+      ],
+      [
+       "Hỏi giá trước",
+       "Nhắn: Cho tôi số credit còn lại và ước tính chi phí. Chờ tôi đồng ý mới được tạo."
+      ],
+      [
+       "Tạo và kiểm",
+       "Đồng ý, chờ job xong. Với Higgsfield, kết quả thường vào mục Assets trong khoảng 60 giây sau khi job xong."
+      ]
+     ],
+     "formula": [],
+     "examples": [
+      {
+       "bad": "Làm cho tôi video rồng.",
+       "good": "Dùng Higgsfield. Tôi cần một clip dọc 9:16 ngắn làm hook quảng cáo game: một con rồng con do tôi tự thiết kế nở từ trứng, máy quay đẩy chậm vào mắt nó, ánh sáng cam. Trước tiên viết lời nhắc tiếng Anh kèm nghĩa tiếng Việt, cho biết model định dùng, số credit ước tính và số dư. Chưa tạo cho đến khi tôi trả lời đồng ý.",
+       "why": "Tả rõ khung, chủ thể, chuyển động, ánh sáng và chặn việc tiêu credit ngoài ý muốn."
+      }
+     ],
+     "errors": [
+      [
+       "Tưởng gói Unlimited dùng được qua Claude",
+       "Với Higgsfield, dùng qua MCP luôn trừ credit."
+      ],
+      [
+       "Để Claude tạo hàng loạt",
+       "Yêu cầu hỏi trước mỗi lần. Đây không phải chốt chặn cứng nên vẫn phải canh."
+      ],
+      [
+       "Dán URL lạ",
+       "Chỉ dùng URL trong trang chính thức của hãng."
+      ],
+      [
+       "Không thấy công cụ trong chat",
+       "Kiểm lại đã Connect và đã bật công tắc trong menu +."
+      ]
+     ],
+     "practice": "Nối một công cụ, hỏi số dư, nhờ ước tính giá một clip ngắn rồi mới quyết định tạo.",
+     "links": [
+      {
+       "n": "Higgsfield: kết nối với agent",
+       "u": "https://higgsfield.ai/creator-hub/help-center/integrations/how-do-i-connect-higgsfield-to-ai-agent"
+      },
+      {
+       "n": "Magnific MCP",
+       "u": "https://docs.magnific.com/modelcontextprotocol"
+      },
+      {
+       "n": "Add a custom connector",
+       "u": "https://claude.com/docs/connectors/custom/remote-mcp"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "claude-code-cho-nguoi-khong-biet-code",
+     "title": "Claude Code cho người không biết code",
+     "level": "Nâng cao",
+     "time": "30 phút",
+     "goal": "Tạo được một playable ad một file trên máy mình và sửa nó bằng lời.",
+     "why": "Claude Code làm việc thẳng trong một thư mục trên máy. Bạn nói điều muốn có, nó viết file, bạn duyệt. Không cần gõ terminal.",
+     "steps": [
+      [
+       "Cài app",
+       "Cần gói trả phí. Tải Claude Desktop, cài, đăng nhập."
+      ],
+      [
+       "Mở tab Code",
+       "Bấm tab Code ở đầu thanh bên."
+      ],
+      [
+       "Tạo thư mục",
+       "Tạo thư mục trống, ví dụ game-thu."
+      ],
+      [
+       "Chọn thư mục",
+       "Dưới ô nhắn chọn môi trường nhóm Local, bấm ô thư mục, chọn Open folder…."
+      ],
+      [
+       "Chọn Manual",
+       "Đặt chế độ quyền Manual để duyệt từng thay đổi. Muốn xem kế hoạch trước thì chọn Plan."
+      ],
+      [
+       "Giao việc",
+       "Tả game, màn dọc, chạm để chơi, một file index.html, không tải gì từ mạng."
+      ],
+      [
+       "Duyệt",
+       "Xem thay đổi rồi đồng ý hoặc từ chối."
+      ],
+      [
+       "Chơi và sửa",
+       "Mở file index.html bằng trình duyệt, chơi thử, rồi tả lỗi cho Claude. Bấm nút dừng nếu nó đi sai."
+      ]
+     ],
+     "formula": [],
+     "examples": [
+      {
+       "bad": "Làm game.",
+       "good": "Tôi không biết code. Trong thư mục này tạo file index.html là playable ad màn dọc: ba quả trứng, chạm một quả thì nở ra rồng mạnh yếu khác nhau, đánh quái 10 giây, cuối hiện nút 'Chơi ngay'. Hình vẽ bằng code, không tải gì từ mạng. Trước khi viết, nói kế hoạch trong 5 dòng và chờ tôi đồng ý.",
+       "why": "Có luật chơi, đầu ra, giới hạn và bước duyệt kế hoạch."
+      }
+     ],
+     "errors": [
+      [
+       "Chọn nhầm thư mục quan trọng",
+       "Luôn làm trong thư mục riêng, có bản sao."
+      ],
+      [
+       "Bấm đồng ý mà không đọc",
+       "Hỏi: Giải thích thay đổi này bằng tiếng Việt đơn giản."
+      ],
+      [
+       "Bấm Code lại hiện yêu cầu nâng cấp",
+       "Gói Free không dùng được tab Code."
+      ],
+      [
+       "Một phiên làm quá nhiều việc",
+       "Chia nhỏ, mỗi phiên một mục tiêu."
+      ]
+     ],
+     "practice": "Tạo game chạm bóng 30 giây có điểm và nút Chơi ngay ở cuối.",
+     "links": [
+      {
+       "n": "Desktop quickstart",
+       "u": "https://code.claude.com/docs/en/desktop-quickstart"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "tiet-kiem-han-muc",
+     "title": "Tiết kiệm hạn mức và xử lý lỗi hay gặp",
+     "level": "Cơ bản",
+     "time": "10 phút",
+     "goal": "Biết xem hạn mức còn bao nhiêu và giảm lãng phí.",
+     "why": "Claude tính theo phiên 5 giờ và theo tuần, giống dung lượng 4G. Chat dài, file nặng, công cụ và model mạnh làm hết nhanh.",
+     "steps": [
+      [
+       "Xem hạn mức",
+       "Vào Settings, Usage. Xem Current session và Weekly limits."
+      ],
+      [
+       "Gộp việc",
+       "Gửi các việc liên quan trong một tin, kèm đủ bối cảnh."
+      ],
+      [
+       "Mở chat mới",
+       "Chat đã rất dài thì sang chat mới."
+      ],
+      [
+       "Dùng Project",
+       "Tài liệu dùng nhiều lần thì để trong project, lần sau tốn ít hơn."
+      ],
+      [
+       "Chỉnh mức suy nghĩ",
+       "Việc đơn giản thì hạ effort hoặc tắt extended thinking nếu có nút."
+      ],
+      [
+       "Chọn model",
+       "Bấm tên model dưới ô nhắn để đổi sang model nhẹ cho việc dễ."
+      ],
+      [
+       "Tắt công cụ thừa",
+       "Trong menu +, tắt connector và Research khi không cần."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Hết hạn mức giữa chừng",
+       "Chờ đến giờ reset ghi ở Settings, Usage, hoặc bật usage credits nếu chấp nhận trả thêm."
+      ],
+      [
+       "Gửi lại file lớn nhiều lần",
+       "Đưa file vào project một lần."
+      ],
+      [
+       "Bật Research cho câu hỏi nhỏ",
+       "Dùng chat thường."
+      ],
+      [
+       "Trả lời sai tự tin",
+       "Yêu cầu nêu nguồn và nói rõ chỗ không chắc."
+      ]
+     ],
+     "practice": "Mở Settings, Usage trước và sau một việc lớn để biết việc đó tốn bao nhiêu.",
+     "links": [
+      {
+       "n": "Usage limit best practices",
+       "u": "https://support.claude.com/en/articles/9797557-usage-limit-best-practices"
+      },
+      {
+       "n": "Plans and pricing",
+       "u": "https://claude.com/pricing"
+      }
+     ],
+     "video": ""
+    }
+   ]
+  },
+  {
+   "id": "chatgpt",
+   "intro": "Học xong khóa này bạn tự viết được lời nhắc, tạo và sửa ảnh, làm GIF, lên storyboard cho video quảng cáo game. Bạn cũng làm được game mini bằng Codex, tra đối thủ và biết giữ hạn mức.",
+   "lessons": [
+    {
+     "id": "bat-dau-va-viet-loi-nhac",
+     "title": "Tạo tài khoản, chat đầu tiên và viết lời nhắc",
+     "level": "Bắt đầu",
+     "time": "20 phút",
+     "goal": "Đăng ký được ChatGPT và viết được lời nhắc rõ để có câu trả lời đúng ý.",
+     "why": "ChatGPT giống một trợ lý bạn nhắn tin. Lời nhắc giống tờ brief giao cho người mới: ghi rõ việc, bối cảnh và khuôn kết quả.",
+     "steps": [
+      [
+       "Mở trang",
+       "Vào chatgpt.com hoặc dùng app ChatGPT chính thức trên điện thoại."
+      ],
+      [
+       "Đăng ký",
+       "Chọn đăng ký và làm theo màn hình. Nhớ cách đã chọn, lần sau đăng nhập đúng cách đó."
+      ],
+      [
+       "Chỉnh riêng tư",
+       "Không muốn chat được dùng để huấn luyện thì vào Settings, Data controls, tắt Improve the model for everyone."
+      ],
+      [
+       "Gửi câu đầu",
+       "Gõ vào ô nhắn tin: Tôi làm quảng cáo game mobile. Gợi ý 5 ý cho 3 giây đầu của video, mỗi ý một câu."
+      ],
+      [
+       "Thêm bối cảnh",
+       "Nói game thể loại gì, ai xem, video chạy ở đâu."
+      ],
+      [
+       "Nói khuôn kết quả",
+       "Bảng hay gạch đầu dòng, mấy ý, dài bao nhiêu, giọng gì."
+      ],
+      [
+       "Đính kèm",
+       "Bấm + để gửi ảnh chụp màn hình game và hỏi: Màn này thiếu gì để hút mắt hơn?"
+      ],
+      [
+       "Sửa từng bước",
+       "Nhắn đúng chỗ chưa ổn, ví dụ rút ngắn cảnh 2, giữ cảnh 1. Chat cũ nằm ở thanh bên trái."
+      ]
+     ],
+     "formula": [
+      [
+       "Việc",
+       "Bạn cần nó làm gì",
+       "Viết kịch bản quảng cáo 15 giây"
+      ],
+      [
+       "Bối cảnh",
+       "Sản phẩm và người xem",
+       "Game bắn quái, người chơi casual"
+      ],
+      [
+       "Kết quả",
+       "Hình dạng câu trả lời",
+       "Bảng 3 cột: giây, hình, chữ"
+      ],
+      [
+       "Giọng",
+       "Cảm giác khi đọc",
+       "Gấp gáp, vui"
+      ],
+      [
+       "Giới hạn",
+       "Điều phải tránh",
+       "Không quá 6 chữ mỗi khung"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "Viết quảng cáo game.",
+       "good": "Viết kịch bản video quảng cáo dọc 15 giây cho game mobile: người chơi dùng rồng con bảo vệ làng. Người xem thích game đơn giản. Trình bày bảng 3 cột: giây, hình ảnh, chữ trên màn hình. 3 giây đầu phải có nguy hiểm rõ. Mỗi dòng chữ tối đa 6 từ.",
+       "why": "Câu tốt có đủ bối cảnh, khuôn kết quả và giới hạn nên ít phải đoán."
+      },
+      {
+       "bad": "Ý tưởng nữa đi.",
+       "good": "Đưa thêm 3 ý hook khác hẳn 3 ý trên: một ý dùng lựa chọn sai, một ý dùng đếm ngược, một ý dùng so sánh cấp 1 và cấp 99.",
+       "why": "Nói rõ khác ở đâu thì ý mới không lặp lại."
+      }
+     ],
+     "errors": [
+      [
+       "Lời nhắc quá chung",
+       "Thêm thể loại game, người xem và độ dài."
+      ],
+      [
+       "Nhồi nhiều việc một lần",
+       "Tách ra: chốt ý trước, viết kịch bản sau."
+      ],
+      [
+       "Kết quả sai rồi mở chat mới liên tục",
+       "Nhắn sửa đúng chỗ sai trong cùng chat."
+      ],
+      [
+       "Đăng nhập lại mà mất lịch sử",
+       "Bạn có thể đã dùng cách đăng nhập khác. Các tài khoản không tự gộp, hãy dùng đúng cách cũ."
+      ],
+      [
+       "Không đăng nhập mà chat biến mất",
+       "Chat khi chưa đăng nhập chỉ giữ trong phiên đó. Hãy tạo tài khoản."
+      ]
+     ],
+     "practice": "Viết lời nhắc đủ 5 phần cho game của bạn, gửi, rồi sửa đúng 1 điểm.",
+     "links": [
+      {
+       "n": "Trang chủ ChatGPT",
+       "u": "https://help.openai.com/en/articles/9125172-the-chatgpt-home-page"
+      },
+      {
+       "n": "Prompt engineering best practices",
+       "u": "https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt"
+      }
+     ],
+     "video": "spD_S5m_sRs"
+    },
+    {
+     "id": "prompt-anh",
+     "title": "Viết lời nhắc tạo ảnh với Images 2.6",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Tạo được ảnh quảng cáo game đúng bố cục, đúng chữ, đúng tỉ lệ.",
+     "why": "Hãy tả như giao việc cho họa sĩ: vẽ ai, đang làm gì, ở đâu, đứng góc nào. Câu cụ thể như ánh sáng từ bên phải tốt hơn câu ánh sáng đẹp.",
+     "steps": [
+      [
+       "Mở Images",
+       "Vào mục Images, hoặc tả ảnh ngay trong chat."
+      ],
+      [
+       "Chọn tỉ lệ",
+       "Dọc cho điện thoại, ngang cho YouTube. Chọn ở menu hoặc ghi trong lời nhắc."
+      ],
+      [
+       "Ghi mục đích và chủ thể",
+       "Ví dụ key art quảng cáo, rồng con xanh đang phun lửa."
+      ],
+      [
+       "Ghi bối cảnh, bố cục, ánh sáng, phong cách",
+       "Mỗi thứ một cụm ngắn."
+      ],
+      [
+       "Ghi chữ trong ảnh",
+       "Đặt chữ trong ngoặc kép, nói vị trí và kiểu chữ, thêm no other text."
+      ],
+      [
+       "Gửi và soát",
+       "Kiểm chính tả từng chữ, bàn tay, khuôn mặt, vị trí nút."
+      ],
+      [
+       "Cần tách nền",
+       "Ghi transparent background rồi kiểm lại nền có trong suốt thật."
+      ],
+      [
+       "Tải về",
+       "Mở ảnh, bấm Download (điện thoại bấm Save)."
+      ]
+     ],
+     "formula": [
+      [
+       "Mục đích",
+       "Ảnh dùng làm gì",
+       "mobile game ad key art (ảnh chính quảng cáo game)"
+      ],
+      [
+       "Chủ thể",
+       "Ai, đang làm gì",
+       "a small blue dragon breathing fire (rồng con xanh phun lửa)"
+      ],
+      [
+       "Bối cảnh",
+       "Ở đâu",
+       "on a broken castle wall (trên tường thành vỡ)"
+      ],
+      [
+       "Bố cục",
+       "Góc nhìn, vị trí",
+       "low angle, dragon centered, space at top (góc thấp, rồng giữa, chừa chỗ trên)"
+      ],
+      [
+       "Ánh sáng",
+       "Sáng từ đâu, màu gì",
+       "warm orange light from the right (sáng cam từ phải)"
+      ],
+      [
+       "Phong cách",
+       "Kiểu vẽ",
+       "stylized 3D cartoon (hoạt hình 3D)"
+      ],
+      [
+       "Chữ",
+       "Đúng chữ, đúng chỗ",
+       "title \"SAVE THE VILLAGE\" at the top, no other text (chữ ở trên)"
+      ],
+      [
+       "Tỉ lệ",
+       "Khung hình",
+       "vertical 9:16 (dọc)"
+      ],
+      [
+       "Nền",
+       "Chỉ khi cần tách",
+       "transparent background (nền trong suốt)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "a cool dragon",
+       "good": "Vertical 9:16 mobile game ad key art. A small blue dragon breathes fire on a broken castle wall, a lava monster rises behind. Low angle, dragon centered, empty space at top. Warm orange light from the right. Stylized 3D cartoon. Title \"SAVE THE VILLAGE\" at the top, bold white, no other text.",
+       "why": "Nghĩa: rồng con phun lửa trước quái dung nham, góc thấp, chữ trắng đậm ở trên. Câu tốt chỉ rõ từng phần nên ít ra ảnh lạc ý."
+      },
+      {
+       "bad": "game button, nice",
+       "good": "A single round green play button icon for a fantasy mobile game, thick golden rim, glossy stylized look, white triangle in the middle, no text, transparent background.",
+       "why": "Nghĩa: một nút Play tròn xanh viền vàng, không chữ, nền trong suốt. Câu tốt nói rõ chỉ một vật và cách tách nền."
+      }
+     ],
+     "errors": [
+      [
+       "Chữ trong ảnh sai",
+       "Giữ chữ ngắn, đặt trong ngoặc kép, tên lạ thì đánh vần từng chữ cái."
+      ],
+      [
+       "Nền nhìn như trong suốt nhưng không phải",
+       "Tải về và mở trong phần mềm dựng để kiểm kênh alpha."
+      ],
+      [
+       "Ảnh rối, không biết nhìn đâu",
+       "Chỉ giữ một chủ thể chính và chừa khoảng trống."
+      ],
+      [
+       "Dính bản quyền",
+       "Đừng gọi tên nhân vật hay thương hiệu có sẵn, hãy tả nhân vật của riêng bạn."
+      ]
+     ],
+     "practice": "Viết lời nhắc đủ 8 phần cho nhân vật trong game của bạn và tạo 1 ảnh dọc.",
+     "links": [
+      {
+       "n": "Image prompting",
+       "u": "https://developers.openai.com/api/docs/guides/image-prompting"
+      },
+      {
+       "n": "Image generation (ChatGPT Learn)",
+       "u": "https://learn.chatgpt.com/docs/image-generation"
+      },
+      {
+       "n": "Images in ChatGPT",
+       "u": "https://help.openai.com/en/articles/11084440-images-in-chatgpt"
+      }
+     ],
+     "video": "CS9olx0B8QE"
+    },
+    {
+     "id": "sua-anh-giu-nhan-vat",
+     "title": "Sửa ảnh và giữ nhân vật giống nhau",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Sửa đúng một chỗ trong ảnh và vẽ cùng một nhân vật ở nhiều cảnh.",
+     "why": "Máy không tự nhớ chắc bạn muốn giữ gì. Mỗi lần sửa hãy nói cả hai: đổi gì và giữ nguyên gì, như dặn thợ chỉ sơn một bức tường.",
+     "steps": [
+      [
+       "Tạo ảnh gốc nhân vật",
+       "Tả rõ dáng, tỉ lệ, trang phục, màu. Nền đơn giản."
+      ],
+      [
+       "Tải về giữ làm mẫu",
+       "Cảnh nào sau này cũng đính kèm lại ảnh này."
+      ],
+      [
+       "Sửa một chỗ",
+       "Trên web: mở ảnh, bấm Comment, bấm đúng chỗ, gõ yêu cầu, bấm Send."
+      ],
+      [
+       "Trên điện thoại",
+       "Mở ảnh, bấm Edit, ghi chú hoặc dùng Remove quét vùng cần xoá."
+      ],
+      [
+       "Đổi khung",
+       "Bấm Resize để đổi tỉ lệ ảnh có sẵn."
+      ],
+      [
+       "Cảnh mới",
+       "Đính kèm ảnh mẫu, ghi lại đặc điểm chính và tả cảnh mới."
+      ],
+      [
+       "Soát lệch",
+       "So với ảnh mẫu: màu, số sừng, phụ kiện. Lệch thì quay lại ảnh mẫu."
+      ],
+      [
+       "Lưu tham chiếu",
+       "Nếu bật memory, có thể lưu ảnh tham chiếu rồi gọi lại bằng @ và vài chữ đầu của tên."
+      ]
+     ],
+     "formula": [
+      [
+       "Đổi gì",
+       "Phần cần sửa",
+       "Change only the sky to night (chỉ đổi trời thành đêm)"
+      ],
+      [
+       "Giữ gì",
+       "Phần phải nguyên",
+       "Keep the dragon, pose, colors and crop unchanged (giữ rồng, dáng, màu, khung)"
+      ],
+      [
+       "Vai từng ảnh",
+       "Ảnh nào làm gì",
+       "Image 1 is the character, image 2 is the style (ảnh 1 nhân vật, ảnh 2 phong cách)"
+      ],
+      [
+       "Đặc điểm cố định",
+       "Nhắc lại mỗi cảnh",
+       "blue scales, two short horns, red scarf (vảy xanh, hai sừng ngắn, khăn đỏ)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "make it better",
+       "good": "Change only the background to a snowy mountain at night. Keep the dragon, its pose, colors, size and position exactly the same. Do not add text.",
+       "why": "Nghĩa: chỉ đổi nền sang núi tuyết đêm, giữ nguyên rồng. Câu tốt khoá phần không được đụng."
+      },
+      {
+       "bad": "draw the same dragon again, flying",
+       "good": "Use the attached image as the character reference. Show the same dragon flying over a forest: blue scales, two short horns, red scarf, same body proportions, same 3D cartoon style.",
+       "why": "Nghĩa: dùng ảnh đính kèm làm mẫu, vẽ đúng con rồng đó đang bay. Nhắc lại đặc điểm giúp đỡ lệch."
+      }
+     ],
+     "errors": [
+      [
+       "Sửa một chỗ mà chỗ khác cũng đổi",
+       "Vùng sửa có thể lan ra. Ghi rõ keep everything else the same."
+      ],
+      [
+       "Sửa nhiều thứ một lượt",
+       "Mỗi lượt đổi đúng một thứ."
+      ],
+      [
+       "Nhân vật lệch dần",
+       "Đính kèm lại ảnh mẫu gốc, đừng sửa nối tiếp từ ảnh đã lệch."
+      ]
+     ],
+     "practice": "Tạo 1 nhân vật, rồi vẽ nó ở 2 cảnh khác nhau mà vẫn nhận ra.",
+     "links": [
+      {
+       "n": "Images in ChatGPT",
+       "u": "https://help.openai.com/en/articles/11084440-images-in-chatgpt"
+      },
+      {
+       "n": "Image prompting",
+       "u": "https://developers.openai.com/api/docs/guides/image-prompting"
+      }
+     ],
+     "video": "bJldMYfRvMQ"
+    },
+    {
+     "id": "gif-lap",
+     "title": "Làm GIF lặp",
+     "level": "Cơ bản",
+     "time": "15 phút",
+     "goal": "Làm được GIF ngắn lặp mượt từ chữ hoặc từ ảnh nhân vật.",
+     "why": "GIF lặp đẹp khi khung cuối quay về đúng dáng đầu và máy quay đứng yên. Giống vòng thở của nhân vật đứng chờ trong game.",
+     "steps": [
+      [
+       "Chọn chuyển động nhỏ",
+       "Vẫy cánh, thở, nhấp nháy, xoay đồng xu. Đừng chọn cả một trận đánh."
+      ],
+      [
+       "Chuẩn bị ảnh",
+       "Muốn đúng nhân vật thì đính kèm ảnh tĩnh của nó."
+      ],
+      [
+       "Gửi lời nhắc",
+       "Yêu cầu rõ looping GIF và tả chuyển động."
+      ],
+      [
+       "Khoá máy quay",
+       "Ghi camera stays still và trở về dáng đầu."
+      ],
+      [
+       "Xem vòng lặp",
+       "Để chạy vài vòng, nhìn chỗ nối có giật không."
+      ],
+      [
+       "Sửa",
+       "Nhắn sửa ngay trong chat đó. GIF do nơi khác làm thì không sửa được."
+      ],
+      [
+       "Tải về",
+       "Mở ảnh và bấm Download, rồi thử kéo vào phần mềm dựng."
+      ]
+     ],
+     "formula": [
+      [
+       "Loại file",
+       "Nói rõ cần GIF lặp",
+       "a looping GIF"
+      ],
+      [
+       "Chủ thể",
+       "Ai chuyển động",
+       "the attached dragon (rồng trong ảnh đính kèm)"
+      ],
+      [
+       "Chuyển động",
+       "Làm gì",
+       "flaps its wings once and breathes (vỗ cánh một nhịp và thở)"
+      ],
+      [
+       "Vòng lặp",
+       "Về dáng đầu",
+       "ends in the same pose as it starts (kết thúc giống lúc đầu)"
+      ],
+      [
+       "Máy quay",
+       "Đứng yên",
+       "camera stays still (máy không di chuyển)"
+      ],
+      [
+       "Nền và chữ",
+       "Cho sạch",
+       "plain background, no text (nền trơn, không chữ)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "make this move",
+       "good": "Make a looping GIF from the attached image. The dragon flaps its wings once and blinks, then returns to the starting pose. Camera stays still. Plain background, no text.",
+       "why": "Nghĩa: làm GIF lặp, rồng vỗ cánh, chớp mắt rồi về dáng đầu. Câu tốt chỉ một chuyển động và đóng được vòng."
+      },
+      {
+       "bad": "gif of a chest opening",
+       "good": "A looping GIF of a wooden treasure chest: the lid opens, gold light glows, the lid closes back to the exact starting position. Front view, camera still, no text.",
+       "why": "Nghĩa: rương mở, sáng vàng, đóng lại đúng chỗ cũ."
+      }
+     ],
+     "errors": [
+      [
+       "Chỗ nối bị giật",
+       "Yêu cầu khung cuối giống khung đầu."
+      ],
+      [
+       "Cả khung rung lắc",
+       "Ghi camera stays still."
+      ],
+      [
+       "Nhân vật biến dạng",
+       "Giảm chuyển động, chỉ để một bộ phận cử động."
+      ]
+     ],
+     "practice": "Làm 1 GIF rương báu hoặc nút bấm nhấp nháy cho game của bạn.",
+     "links": [
+      {
+       "n": "Images in ChatGPT",
+       "u": "https://help.openai.com/en/articles/11084440-images-in-chatgpt"
+      },
+      {
+       "n": "Image prompting",
+       "u": "https://developers.openai.com/api/docs/guides/image-prompting"
+      },
+      {
+       "n": "Introducing Images 2.6",
+       "u": "https://openai.com/index/introducing-images-2-6/"
+      }
+     ],
+     "video": "DKAY_zYDsn8"
+    },
+    {
+     "id": "storyboard-sang-video",
+     "title": "Làm storyboard rồi chuyển sang video",
+     "level": "Nâng cao",
+     "time": "30 phút",
+     "goal": "Lên được 4 đến 6 khung truyện và dùng plugin Runway hoặc HeyGen để ra video.",
+     "why": "ChatGPT không còn tự làm video vì Sora đã đóng. Cách làm là vẽ từng khung trước như truyện tranh, ưng rồi mới đưa sang công cụ video để đỡ tốn credit.",
+     "steps": [
+      [
+       "Viết kịch bản bảng",
+       "Nhờ ChatGPT lập bảng 4 đến 6 cảnh: giây, hình, chữ, âm thanh."
+      ],
+      [
+       "Vẽ khung",
+       "Tạo từng ảnh cho mỗi cảnh, đính kèm cùng ảnh mẫu nhân vật."
+      ],
+      [
+       "Duyệt",
+       "Xếp các ảnh, xem đọc có hiểu không khi tắt tiếng."
+      ],
+      [
+       "Cài công cụ video",
+       "Mở Plugins, cài Runway hoặc HeyGen và nối tài khoản. Runway nên đặt quyền Always ask."
+      ],
+      [
+       "Làm từng cảnh",
+       "Gõ @Runway, đính kèm một khung và tả chuyển động của đúng cảnh đó."
+      ],
+      [
+       "Xem và chọn",
+       "Sai thì sửa một điểm rồi mới tạo lại."
+      ],
+      [
+       "Ghép",
+       "Tải các đoạn về, ghép trong phần mềm dựng quen dùng. Thêm chữ và logo ở bước này."
+      ]
+     ],
+     "formula": [
+      [
+       "Đầu vào",
+       "Ảnh làm khung đầu",
+       "Use the attached frame as the first frame (dùng ảnh làm khung đầu)"
+      ],
+      [
+       "Chuyển động chủ thể",
+       "Ai làm gì",
+       "the dragon opens its wings and roars (rồng dang cánh và gầm)"
+      ],
+      [
+       "Chuyển động máy",
+       "Máy quay đi đâu",
+       "slow push in (máy tiến chậm)"
+      ],
+      [
+       "Độ dài và khung",
+       "Mấy giây, dọc hay ngang",
+       "5 seconds, vertical 9:16"
+      ],
+      [
+       "Phong cách",
+       "Giữ đúng kiểu vẽ",
+       "keep the same 3D cartoon style"
+      ],
+      [
+       "Điều tránh",
+       "Để dựng sau",
+       "no text, no logo (chữ thêm khi dựng)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "make a video from this",
+       "good": "@Runway Use the attached frame as the first frame. The dragon opens its wings and roars, small embers float up. Camera slowly pushes in. 5 seconds, vertical 9:16, same 3D cartoon style, no text.",
+       "why": "Nghĩa: rồng dang cánh gầm, tàn lửa bay, máy tiến chậm. Câu tốt tả đúng một cảnh, có chuyển động chủ thể và máy quay."
+      },
+      {
+       "bad": "make the whole ad",
+       "good": "@Runway Scene 2 only: the village gate cracks and breaks open, dust rolls toward the camera. Camera shakes a little. 5 seconds, vertical 9:16, no text.",
+       "why": "Nghĩa: chỉ làm cảnh 2, cổng làng vỡ. Làm từng cảnh dễ kiểm và đỡ phí credit."
+      }
+     ],
+     "errors": [
+      [
+       "ChatGPT bảo không tạo được video",
+       "Đúng nếu chưa nối plugin. Cài Runway hoặc HeyGen rồi gọi bằng @."
+      ],
+      [
+       "Tốn credit ngoài ý muốn",
+       "Đặt Runway ở Always ask và duyệt từng lần tạo."
+      ],
+      [
+       "Nhân vật đổi giữa các cảnh",
+       "Dùng khung đã vẽ từ cùng ảnh mẫu làm khung đầu cho mỗi cảnh."
+      ]
+     ],
+     "practice": "Làm storyboard 4 khung cho một quảng cáo 15 giây, chưa cần tạo video.",
+     "links": [
+      {
+       "n": "Runway plugin",
+       "u": "https://openai.com/business/plugins/runway/"
+      },
+      {
+       "n": "Connecting to Runway MCP",
+       "u": "https://help.runwayml.com/hc/en-us/articles/51931843164691-Connecting-to-Runway-MCP"
+      },
+      {
+       "n": "HeyGen trong ChatGPT",
+       "u": "https://www.heygen.com/docs/mcp/open-ai"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "codex-game-mini",
+     "title": "Dùng Codex làm game mini khi không biết code",
+     "level": "Nâng cao",
+     "time": "30 phút",
+     "goal": "Tự tạo một game nhỏ chơi được trên trình duyệt chỉ bằng lời.",
+     "why": "Codex giống một thợ lập trình ngồi trong thư mục của bạn. Bạn tả trò chơi và chơi thử, nó viết và sửa code.",
+     "steps": [
+      [
+       "Cài app",
+       "Bấm Download ChatGPT ở trang Quickstart, cài và đăng nhập."
+      ],
+      [
+       "Tạo thư mục trống",
+       "Đặt tên game-thu, không để chung với file quan trọng."
+      ],
+      [
+       "Chọn Codex",
+       "Ở ô chọn sản phẩm chọn Codex, mở thư mục vừa tạo, chat mới."
+      ],
+      [
+       "Tả game",
+       "Ghi người chơi làm gì, thắng thua ra sao, điều khiển bằng gì."
+      ],
+      [
+       "Duyệt yêu cầu",
+       "Nó xin phép chạy lệnh thì đọc. Không hiểu thì hỏi: lệnh này làm gì?"
+      ],
+      [
+       "Chơi thử",
+       "Mở file index.html bằng trình duyệt."
+      ],
+      [
+       "Báo lỗi",
+       "Tả bạn bấm gì, thấy gì, muốn gì. Sửa từng lỗi một."
+      ],
+      [
+       "Giữ bản tốt",
+       "Chép cả thư mục ra chỗ khác trước khi đổi lớn."
+      ]
+     ],
+     "formula": [
+      [
+       "Loại game",
+       "Chạy ở đâu",
+       "game trình duyệt trong một file index.html"
+      ],
+      [
+       "Luật chơi",
+       "Làm gì, thắng thua",
+       "né đá rơi, trúng là thua"
+      ],
+      [
+       "Điều khiển",
+       "Chuột hay chạm",
+       "kéo ngón tay sang trái phải"
+      ],
+      [
+       "Giao diện",
+       "Cần thấy gì",
+       "điểm số và nút Chơi lại"
+      ],
+      [
+       "Kiểm tra",
+       "Thế nào là xong",
+       "mở bằng trình duyệt chơi được, không báo lỗi"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "Làm game hay.",
+       "good": "Làm game trình duyệt trong một file index.html. Tôi kéo rồng sang trái phải để né đá rơi, sống càng lâu điểm càng cao, trúng đá thì hiện nút Chơi lại. Chơi được bằng chuột và cảm ứng, màn dọc. Làm xong hãy tự chạy thử.",
+       "why": "Câu tốt có luật chơi, điều khiển và cách biết là xong."
+      },
+      {
+       "bad": "Bị lỗi rồi.",
+       "good": "Khi tôi bấm Chơi lại, điểm không về 0. Sửa đúng lỗi này, giữ nguyên phần còn lại.",
+       "why": "Tả đúng thao tác và kết quả thì nó tìm lỗi nhanh."
+      }
+     ],
+     "errors": [
+      [
+       "Đòi quá lớn ngay đầu",
+       "Làm bản chơi được trước, thêm tính năng sau."
+      ],
+      [
+       "Đồng ý mọi quyền",
+       "Giữ chế độ hỏi trước khi mới dùng, đừng cấp toàn quyền."
+      ],
+      [
+       "Hết hạn mức giữa chừng",
+       "Xem Settings, Usage để biết giờ được mở lại. Mở chat mới không làm hạn mức hồi lại."
+      ]
+     ],
+     "practice": "Làm game né đá, rồi nhờ thêm một thứ: âm thanh khi thua.",
+     "links": [
+      {
+       "n": "Quickstart",
+       "u": "https://learn.chatgpt.com/docs/quickstart"
+      },
+      {
+       "n": "Using Codex with your ChatGPT plan",
+       "u": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+      },
+      {
+       "n": "Create browser-based games",
+       "u": "https://learn.chatgpt.com/use-cases/browser-games"
+      }
+     ],
+     "video": "X0td6Y50uUY"
+    },
+    {
+     "id": "deep-research-doi-thu",
+     "title": "Dùng Deep research xem đối thủ",
+     "level": "Nâng cao",
+     "time": "20 phút",
+     "goal": "Ra được báo cáo về quảng cáo đối thủ có link nguồn để kiểm.",
+     "why": "Deep research tự đọc nhiều trang rồi gom thành báo cáo. Nó như một thực tập sinh đi tra cứu, bạn vẫn phải mở nguồn kiểm lại.",
+     "steps": [
+      [
+       "Bật công cụ",
+       "Bấm + trong ô chat rồi chọn Deep research."
+      ],
+      [
+       "Đặt câu hỏi",
+       "Ghi thể loại game, thị trường, khoảng thời gian."
+      ],
+      [
+       "Chọn nguồn",
+       "Thêm website tin cậy hoặc tải file của bạn nếu có."
+      ],
+      [
+       "Sửa kế hoạch",
+       "Đọc kế hoạch, bỏ phần thừa rồi cho chạy."
+      ],
+      [
+       "Theo dõi",
+       "Lệch hướng thì ngắt và nói lại."
+      ],
+      [
+       "Kiểm nguồn",
+       "Mở link của những ý quan trọng."
+      ],
+      [
+       "Lưu",
+       "Tải báo cáo Word, PDF hoặc Markdown."
+      ],
+      [
+       "Biến thành việc",
+       "Hỏi tiếp: từ báo cáo này, đề xuất 3 video để thử."
+      ]
+     ],
+     "formula": [
+      [
+       "Chủ đề",
+       "Tra về gì",
+       "hook quảng cáo game bắn quái"
+      ],
+      [
+       "Phạm vi",
+       "Nước, thời gian",
+       "Mỹ, 6 tháng gần đây"
+      ],
+      [
+       "Khuôn kết quả",
+       "Bảng gì",
+       "game, kiểu hook, mô tả, link"
+      ],
+      [
+       "Trung thực",
+       "Khi thiếu nguồn",
+       "ghi là chưa rõ, không đoán"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "Đối thủ đang chạy quảng cáo gì?",
+       "good": "Tìm quảng cáo của game mobile bắn quái phát hành tại Mỹ trong 6 tháng gần đây. Lập bảng: tên game, kiểu hook 3 giây đầu, mô tả, link nguồn. Ý nào không có nguồn thì ghi chưa rõ.",
+       "why": "Câu tốt khoanh thể loại, nơi, thời gian và đòi nguồn."
+      },
+      {
+       "bad": "Cái nào thắng?",
+       "good": "Trong các mẫu trên, dấu hiệu công khai nào cho thấy mẫu được chạy lâu? Tách rõ điều có số liệu và điều chỉ là suy đoán.",
+       "why": "Hiệu quả quảng cáo của người khác thường không công khai, nên phải tách số liệu và suy đoán."
+      }
+     ],
+     "errors": [
+      [
+       "Không thấy nút Deep research",
+       "Chuyển sang Instant rồi mở lại +. Tùy gói và quốc gia."
+      ],
+      [
+       "Tin số liệu không nguồn",
+       "Chỉ dùng ý mở được link và đọc thấy đúng."
+      ],
+      [
+       "Câu hỏi quá rộng",
+       "Thu hẹp một thể loại, một thị trường."
+      ]
+     ],
+     "practice": "Chạy 1 báo cáo về 3 kiểu hook trong thể loại game của bạn và kiểm 3 link.",
+     "links": [
+      {
+       "n": "Deep research in ChatGPT",
+       "u": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
+      }
+     ],
+     "video": "A3od9KqEW8g"
+    },
+    {
+     "id": "tiet-kiem-han-muc",
+     "title": "Tiết kiệm hạn mức",
+     "level": "Cơ bản",
+     "time": "10 phút",
+     "goal": "Biết việc nào trừ hạn mức và giữ lại cho việc quan trọng.",
+     "why": "Hạn mức giống gói data điện thoại. Plus và Business Standard có cả mốc 5 giờ và mốc tuần, dùng chung giữa ChatGPT và Codex.",
+     "steps": [
+      [
+       "Xem còn bao nhiêu",
+       "Mở Settings, Usage để xem phần còn lại và giờ mở lại."
+      ],
+      [
+       "Hỏi đáp dùng Instant",
+       "Trả lời chữ bằng Instant không trừ hạn mức, kể cả khi tìm web hay đọc file."
+      ],
+      [
+       "Để dành việc nặng",
+       "Model suy nghĩ lâu, Codex, Deep research, tạo ảnh và Voice đều có trừ."
+      ],
+      [
+       "Chốt ý bằng chữ trước",
+       "Bàn kỹ bằng chữ rồi mới bấm tạo ảnh."
+      ],
+      [
+       "Sửa một điểm mỗi lượt",
+       "Đỡ phải làm lại cả ảnh hay cả việc."
+      ],
+      [
+       "Kiểm trước khi chạy lại",
+       "Việc đứng yên có thể đang chờ bạn duyệt. Đừng bấm chạy lại ngay."
+      ],
+      [
+       "Nhớ credit ngoài",
+       "Credit Runway, HeyGen tính riêng bên đó."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Mở chat mới mong được hồi hạn mức",
+       "Không được. Chờ đến giờ ghi trong Usage."
+      ],
+      [
+       "Tạo ảnh hàng loạt để dò ý",
+       "Viết lời nhắc đủ phần rồi mới tạo."
+      ],
+      [
+       "Tưởng phần trăm còn lại là số ảnh",
+       "Con số đó không đổi ra được số ảnh hay số báo cáo cố định."
+      ]
+     ],
+     "practice": "Mở Settings, Usage, ghi lại mốc mở lại của bạn.",
+     "links": [
+      {
+       "n": "Shared usage limits",
+       "u": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-shared-usage-limits"
+      },
+      {
+       "n": "Using Codex with your ChatGPT plan",
+       "u": "https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan"
+      }
+     ],
+     "video": ""
+    }
+   ]
+  },
+  {
+   "id": "higgsfield",
+   "intro": "Học xong bạn tự làm được ảnh và video trên Higgsfield, từ clip đầu tiên đến quảng cáo game nhiều cảnh. Bạn cũng biết viết prompt đủ ý, sửa lỗi và giữ credit không bị phí.",
+   "lessons": [
+    {
+     "id": "lam-quen",
+     "title": "Tạo tài khoản, đọc màn hình và hiểu credit",
+     "level": "Bắt đầu",
+     "time": "10 phút",
+     "goal": "Đăng nhập được, biết nút nằm đâu và biết mỗi lần bấm tốn bao nhiêu.",
+     "why": "Credit giống tiền xu trong máy chơi game. Mỗi lần tạo ảnh hay video mất một số xu, kể cả khi bạn không thích kết quả.",
+     "steps": [
+      [
+       "Tạo tài khoản",
+       "Vào higgsfield.ai, bấm Get started, đánh dấu đồng ý điều khoản."
+      ],
+      [
+       "Chọn cách đăng nhập",
+       "Chọn Google, Apple, ChatGPT, hoặc gõ email rồi bấm Continue with Email và nhập mã gửi về hộp thư."
+      ],
+      [
+       "Nhìn thanh trên",
+       "Có Image (ảnh), Video, Audio (âm thanh), Explore, Cinema Studio, Canvas, Marketing Studio."
+      ],
+      [
+       "Nhìn ô nhập",
+       "Ở đó chọn Image hay Video, model (bộ máy tạo), tỉ lệ khung, số bản, nút + để thêm Elements."
+      ],
+      [
+       "Xem số dư",
+       "Rê chuột lên ảnh đại diện góc trên bên phải."
+      ],
+      [
+       "Xem lịch sử tốn",
+       "Vào Manage Account, Usage."
+      ],
+      [
+       "Tìm file",
+       "Mọi thứ đã tạo nằm ở Assets."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Tưởng gói Free có credit hằng tháng",
+       "Gói Free không có credit hằng tháng và có watermark. Đọc trang giá trước."
+      ],
+      [
+       "Đăng nhập lại ra tài khoản trống",
+       "Dùng đúng cách đã đăng ký (Google, Apple hay email)."
+      ],
+      [
+       "Credit mất cuối tháng",
+       "Credit của gói không cộng dồn. Lên kế hoạch dùng trong chu kỳ."
+      ]
+     ],
+     "practice": "Đăng nhập, tìm số dư credit và mở trang Assets.",
+     "links": [
+      {
+       "n": "Tạo tài khoản và đăng nhập",
+       "u": "https://higgsfield.ai/creator-hub/help-center/getting-started/create-an-account-and-sign-in"
+      },
+      {
+       "n": "Bắt đầu với Higgsfield",
+       "u": "https://higgsfield.ai/enterprise-help-center/platform/tools-creative-workflow"
+      },
+      {
+       "n": "Credit hoạt động thế nào",
+       "u": "https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work"
+      }
+     ],
+     "video": "9OCjtX42iVs"
+    },
+    {
+     "id": "video-dau-tien",
+     "title": "Video đầu tiên từ một tấm ảnh",
+     "level": "Bắt đầu",
+     "time": "15 phút",
+     "goal": "Biến một ảnh thành clip ngắn và tải về máy.",
+     "why": "Làm ảnh trước rồi mới cho ảnh cử động thì dễ kiểm soát hơn. Ảnh đã quyết định nhân vật và bối cảnh, lời nhắc chỉ cần tả chuyển động.",
+     "steps": [
+      [
+       "Làm ảnh",
+       "Bấm Image, chọn model, gõ một câu tả chủ thể, bối cảnh, ánh sáng."
+      ],
+      [
+       "Chọn khung",
+       "Chọn 9:16 cho quảng cáo dọc, hoặc 16:9 cho video ngang. Xem credit rồi bấm Generate."
+      ],
+      [
+       "Chọn ảnh đẹp nhất",
+       "Ảnh rõ mặt, tay không lỗi, đủ sáng."
+      ],
+      [
+       "Sang video",
+       "Bấm Video, chọn model nhận start frame (ảnh đầu)."
+      ],
+      [
+       "Đính ảnh",
+       "Gắn ảnh vừa chọn làm ảnh đầu."
+      ],
+      [
+       "Chọn thiết lập rẻ",
+       "Thời lượng ngắn nhất có thể, độ phân giải thấp. Kiểm tỉ lệ, âm thanh và giá."
+      ],
+      [
+       "Tả chuyển động",
+       "Viết một hành động và một chuyển động máy, phần còn lại giữ yên."
+      ],
+      [
+       "Xem và tải",
+       "Bấm Generate, đợi xong, xem khung đầu, chuyển động, chi tiết, tiếng. Vào Assets, mở file, bấm Download."
+      ]
+     ],
+     "formula": [],
+     "examples": [
+      {
+       "bad": "make it move",
+       "good": "The baby dragon slowly blinks, lifts its head and opens its mouth. Camera slowly pushes in. The background stays still.",
+       "why": "Bản tốt nói rõ ai, làm gì theo thứ tự, máy quay đi đâu và cái gì đứng yên. (Rồng con chớp mắt, ngẩng đầu, há miệng. Máy tiến chậm. Nền đứng yên.)"
+      }
+     ],
+     "errors": [
+      [
+       "Video đứng yên",
+       "Nói rõ ai làm gì: \"The knight raises his sword\", không chỉ \"raise sword\"."
+      ],
+      [
+       "Cảnh bị nhảy sang cảnh khác",
+       "Lời nhắc tả lệch quá xa ảnh. Chỉ tả thứ có thể xảy ra từ ảnh đó."
+      ],
+      [
+       "Chuyển động kỳ quặc",
+       "Tránh động tác phức tạp như bóng nảy, ném lên cao."
+      ]
+     ],
+     "practice": "Tạo ảnh một chú rồng con rồi cho nó chớp mắt và ngẩng đầu trong clip ngắn.",
+     "links": [
+      {
+       "n": "Bắt đầu với Higgsfield",
+       "u": "https://higgsfield.ai/enterprise-help-center/platform/tools-creative-workflow"
+      },
+      {
+       "n": "Tạo sản phẩm đầu tiên",
+       "u": "https://higgsfield.ai/creator-hub/help-center/getting-started/how-do-i-create-my-first-generation"
+      },
+      {
+       "n": "Kling: hướng dẫn image to video",
+       "u": "https://kling.ai/quickstart/image-to-video-guide"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "cong-thuc-prompt",
+     "title": "Công thức viết prompt video",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Tự viết được lời nhắc đủ ý cho bất kỳ clip ngắn nào.",
+     "why": "Lời nhắc giống tờ giao việc cho người quay phim. Thiếu chỗ nào thì máy tự bịa chỗ đó. Ví dụ trong các hướng dẫn đều viết bằng tiếng Anh, bạn nên viết tiếng Anh câu ngắn.",
+     "steps": [
+      [
+       "Nghĩ một ý",
+       "Một clip ngắn chỉ kể một việc."
+      ],
+      [
+       "Viết chủ thể và hành động",
+       "Đây là hai phần quan trọng nhất."
+      ],
+      [
+       "Thêm bối cảnh và cỡ cảnh",
+       "Ở đâu, nhìn gần hay xa."
+      ],
+      [
+       "Thêm một chuyển động máy",
+       "Mỗi cảnh một cú máy chính."
+      ],
+      [
+       "Thêm ánh sáng, phong cách, âm thanh",
+       "Muốn có nhạc thì phải ghi rõ."
+      ],
+      [
+       "Ghi thời lượng",
+       "Chỉnh thời lượng ở thanh cài đặt, trong lời nhắc ghi mốc giây nếu nhiều nhịp."
+      ],
+      [
+       "Ghi điều cần tránh",
+       "Viết ngay trong lời nhắc: No subtitles, no logos, no music."
+      ],
+      [
+       "Thử rẻ rồi sửa một chỗ",
+       "Mỗi lần đổi một thứ để biết cái gì có tác dụng."
+      ]
+     ],
+     "formula": [
+      [
+       "Chủ thể",
+       "Ai hoặc cái gì là chính, trông ra sao",
+       "A small red dragon with golden horns"
+      ],
+      [
+       "Hành động",
+       "Làm gì, theo thứ tự",
+       "opens its eyes, then breathes a small flame"
+      ],
+      [
+       "Bối cảnh",
+       "Ở đâu, có gì xung quanh",
+       "in a dark crystal cave"
+      ],
+      [
+       "Cỡ cảnh",
+       "Nhìn gần hay xa",
+       "medium close-up"
+      ],
+      [
+       "Chuyển động máy",
+       "Máy đứng hay đi, tốc độ, điểm dừng",
+       "slow dolly in, ending on its eyes"
+      ],
+      [
+       "Ánh sáng",
+       "Nguồn sáng và màu",
+       "soft blue light from the crystals, warm light from the flame"
+      ],
+      [
+       "Phong cách",
+       "Kiểu hình",
+       "stylized 3D game cinematic"
+      ],
+      [
+       "Âm thanh",
+       "Tiếng động, thoại, nhạc",
+       "quiet cave drips, one small roar, no music"
+      ],
+      [
+       "Thời lượng và điều cần tránh",
+       "Dài bao lâu, không muốn gì",
+       "5 seconds. No text, no logos, no camera shake"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "cool dragon video",
+       "good": "A small red dragon with golden horns opens its eyes and breathes a tiny flame in a dark crystal cave. Medium close-up, slow dolly in ending on its eyes. Blue crystal light, warm flame light. Stylized 3D game cinematic. Cave drips, one small roar. No text, no music.",
+       "why": "Bản yếu để máy tự đoán hết. Bản tốt đủ chủ thể, hành động, bối cảnh, máy, sáng, tiếng."
+      },
+      {
+       "bad": "puzzle game ad, exciting, many effects",
+       "good": "Vertical ad. Close-up of a player's finger swiping three glowing gems into a row on a phone. The gems burst into gold coins that fly toward the camera. Locked camera. Bright, colorful casual game style. Sharp pop sounds, a short win chime. No on-screen text.",
+       "why": "Một hành động rõ cho 3 giây đầu. Chữ quảng cáo để thêm bằng phần mềm dựng."
+      },
+      {
+       "bad": "warrior fights monster, epic camera",
+       "good": "A knight in silver armor blocks one heavy claw strike from a stone golem on a narrow bridge, slides back and raises her shield again. Full shot, low angle, camera tracks sideways at a steady speed. Overcast light, dust. Metal impact, stone grinding.",
+       "why": "Thay chữ epic bằng góc thấp, đòn cụ thể, tốc độ máy và âm thanh va chạm."
+      },
+      {
+       "bad": "a treasure chest opens",
+       "good": "A wooden treasure chest with iron bands sits on wet sand. The lid creaks open slowly and warm golden light spills onto the sand. Low close-up, camera tilts up slightly. Sunset sky behind. Creaking wood, gentle waves. No characters, no text.",
+       "why": "Nói rõ tốc độ, hướng sáng và thứ không được xuất hiện."
+      }
+     ],
+     "errors": [
+      [
+       "Một clip nhồi quá nhiều việc",
+       "Giữ một hành động chính và một cú máy."
+      ],
+      [
+       "Dùng từ mơ hồ như epic, cool",
+       "Thay bằng màu, tốc độ, hành động cụ thể."
+      ],
+      [
+       "Đòi đúng số lượng (10 lính)",
+       "Model hay đếm sai. Nói nhóm nhỏ hoặc dựng sẵn trong ảnh đầu."
+      ]
+     ],
+     "practice": "Viết lời nhắc 9 phần cho cảnh một rương kho báu mở ra.",
+     "links": [
+      {
+       "n": "Kling: công thức text to video",
+       "u": "https://kling.ai/quickstart/text-to-video-prompt-guide"
+      },
+      {
+       "n": "Higgsfield: prompt Seedance 2.5",
+       "u": "https://higgsfield.ai/blog/seedance-2-5-prompting-guide"
+      },
+      {
+       "n": "BytePlus: tài liệu prompt Seedance 2.5 (chính thức)",
+       "u": "https://docs.byteplus.com/en/docs/modelark/seedance-2-5-prompt-guide"
+      },
+      {
+       "n": "Higgsfield: prompt Kling 4.0 và 3.0",
+       "u": "https://higgsfield.ai/blog/Kling-3.0-is-on-Higgsfield-User-Guide-AI-Video-Generation"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "co-canh-may-quay",
+     "title": "Từ vựng cỡ cảnh và chuyển động máy",
+     "level": "Cơ bản",
+     "time": "15 phút",
+     "goal": "Gọi đúng tên góc nhìn và cú máy bạn muốn.",
+     "why": "Cỡ cảnh là đứng gần hay xa. Chuyển động máy là người cầm máy đi thế nào. Nói đúng từ thì máy bớt đoán.",
+     "steps": [
+      [
+       "Ba cỡ cảnh chính",
+       "Wide shot (toàn cảnh): thấy cả nơi chốn. Medium shot (trung): từ hông lên. Close-up (cận): mặt hoặc vật."
+      ],
+      [
+       "Góc nhìn",
+       "Low angle (ngước lên, trông mạnh), high angle (nhìn xuống), aerial view (từ trên không)."
+      ],
+      [
+       "Pan",
+       "Máy đứng một chỗ, xoay ngang: Slow pan right across the battlefield, horizon level."
+      ],
+      [
+       "Dolly",
+       "Máy đi lại gần hoặc ra xa: Steady dolly in toward the hero, then stop. No zoom."
+      ],
+      [
+       "Zoom",
+       "Ống kính phóng, máy đứng yên: Slow zoom out from the castle, camera locked on a tripod."
+      ],
+      [
+       "Orbit",
+       "Máy quay vòng quanh: Smooth full circle around the legendary sword, same height."
+      ],
+      [
+       "Tracking",
+       "Máy chạy theo: Side tracking shot following the runner, constant distance."
+      ],
+      [
+       "Preset có sẵn",
+       "Ở Camera Controls có Crash Zoom In, Bullet Time, FPV Drone, Crane Up, Dutch Angle. Xem clip mẫu rồi chọn."
+      ],
+      [
+       "Ghi tốc độ và điểm dừng",
+       "Thêm constant speed hoặc ease in and out, và khung cuối muốn thấy."
+      ]
+     ],
+     "formula": [
+      [
+       "Cỡ cảnh",
+       "Gần hay xa",
+       "Wide shot"
+      ],
+      [
+       "Góc",
+       "Cao hay thấp",
+       "low angle"
+      ],
+      [
+       "Cú máy",
+       "Kiểu di chuyển",
+       "slow dolly in"
+      ],
+      [
+       "Tốc độ",
+       "Nhanh, chậm, đều",
+       "constant speed"
+      ],
+      [
+       "Khung cuối",
+       "Dừng ở đâu",
+       "ending on a close-up of the eyes"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "camera moves around",
+       "good": "Low angle medium shot of the hero holding a glowing hammer. Camera makes a smooth half circle from left to front at constant speed and stops on her face.",
+       "why": "Có cỡ cảnh, hướng đi, quãng đường và điểm dừng."
+      },
+      {
+       "bad": "zoom on boss",
+       "good": "Wide shot of the lava boss in its cavern. Fast crash zoom in to its glowing eye, then hold still. Deep rumble.",
+       "why": "Nói rõ bắt đầu, kết thúc và giữ yên sau cú zoom."
+      }
+     ],
+     "errors": [
+      [
+       "Máy quay loạn",
+       "Chỉ để một cú máy mỗi cảnh, ghi Locked camera nếu muốn đứng yên."
+      ],
+      [
+       "Dolly ra thành zoom",
+       "Ghi thêm \"no zoom\"."
+      ],
+      [
+       "Cú máy quá nhanh",
+       "Ghi slow, constant speed."
+      ]
+     ],
+     "practice": "Làm cùng một ảnh nhân vật với dolly in và orbit, so hai kết quả.",
+     "links": [
+      {
+       "n": "Higgsfield: điều khiển máy quay",
+       "u": "https://higgsfield.ai/blog/ai-video-camera-control"
+      },
+      {
+       "n": "Thư viện Camera Controls",
+       "u": "https://higgsfield.ai/camera-controls"
+      },
+      {
+       "n": "Kling: công thức text to video",
+       "u": "https://kling.ai/quickstart/text-to-video-prompt-guide"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "anh-tham-chieu",
+     "title": "Ảnh đầu, ảnh cuối, ảnh tham chiếu và gọi @",
+     "level": "Cơ bản",
+     "time": "15 phút",
+     "goal": "Dùng ảnh của mình để khoá nhân vật, sản phẩm và điểm đến của clip.",
+     "why": "Start frame là khung mở đầu, end frame là khung kết thúc. Ảnh tham chiếu chỉ để máy biết nhân vật hay đồ vật trông ra sao. Element là tham chiếu đã lưu, gọi lại bằng tên.",
+     "steps": [
+      [
+       "Chọn chế độ",
+       "Ở model video chọn Frames (ảnh đầu, cuối) hoặc References (ảnh tham chiếu). Không phải model nào cũng có."
+      ],
+      [
+       "Gắn ảnh đầu",
+       "Ảnh đầu cũng quyết định tỉ lệ khung ở Kling 4.5."
+      ],
+      [
+       "Gắn ảnh cuối",
+       "Hai ảnh nên giống nhau về bối cảnh, ánh sáng, nhân vật."
+      ],
+      [
+       "Tả đoạn ở giữa",
+       "Viết hành động đi từ ảnh đầu đến ảnh cuối, phải làm được trong số giây đã chọn."
+      ],
+      [
+       "Thêm ảnh tham chiếu",
+       "Mỗi ảnh một việc: mặt, trang phục, sản phẩm, nơi chốn."
+      ],
+      [
+       "Gọi bằng @",
+       "Gõ @ trong ô lời nhắc và chọn file hoặc Element, ví dụ @image1."
+      ],
+      [
+       "Nói ảnh đó dùng làm gì",
+       "Ví dụ: @image1 is the hero, @image2 is the background."
+      ],
+      [
+       "Lưu thành Element",
+       "Ở Cinema Studio mở My elements, bấm Add new để dùng lại."
+      ]
+     ],
+     "formula": [
+      [
+       "Vai từng ảnh",
+       "Ảnh nào là gì",
+       "@image1 is the knight, @image2 is the throne room"
+      ],
+      [
+       "Hành động",
+       "Đi từ đầu đến cuối",
+       "she walks to the throne and sits down"
+      ],
+      [
+       "Phải giữ",
+       "Cái không được đổi",
+       "keep her armor and hair exactly as in @image1"
+      ],
+      [
+       "Máy",
+       "Một cú máy",
+       "slow dolly in"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "use these pictures",
+       "good": "@image1 is the knight. @image2 is the throne room. The knight walks from the door to the throne and sits down. Keep her armor exactly as in @image1. Slow dolly in.",
+       "why": "Gán vai cho từng ảnh và nói cái phải giữ."
+      },
+      {
+       "bad": "open the chest",
+       "good": "Start from the closed chest. The lock clicks, the lid lifts slowly, golden light grows until it matches the last frame. Camera stays locked.",
+       "why": "Tả đường đi giữa hai khung nên chuyển mượt hơn."
+      }
+     ],
+     "errors": [
+      [
+       "Model lờ ảnh tham chiếu",
+       "Nói rõ vai của ảnh ngay đầu lời nhắc."
+      ],
+      [
+       "Chuyển cảnh giật giữa ảnh đầu và cuối",
+       "Dùng hai ảnh gần nhau hơn hoặc tăng thời lượng."
+      ],
+      [
+       "Kling coi ảnh nối thẳng là ảnh đầu",
+       "Trong Canvas, tạo Element rồi gọi bằng @ nếu chỉ muốn làm tham chiếu."
+      ]
+     ],
+     "practice": "Làm một clip rương đóng (ảnh đầu) sang rương mở (ảnh cuối).",
+     "links": [
+      {
+       "n": "Higgsfield: Kling 4.5 nhiều cảnh",
+       "u": "https://higgsfield.ai/blog/kling-4-5-multi-shot-video"
+      },
+      {
+       "n": "Higgsfield: prompt Kling 4.0 và 3.0",
+       "u": "https://higgsfield.ai/blog/Kling-3.0-is-on-Higgsfield-User-Guide-AI-Video-Generation"
+      },
+      {
+       "n": "Dùng Canvas",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-canvas"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "nhip-theo-giay",
+     "title": "Chia nhịp theo giây và nhiều cảnh trong một clip",
+     "level": "Nâng cao",
+     "time": "20 phút",
+     "goal": "Viết kịch bản 10 đến 15 giây có hook, diễn biến, kết.",
+     "why": "Giống chia truyện thành mấy khung tranh. Mỗi khung ghi giờ, nhìn gì, làm gì, nghe gì.",
+     "steps": [
+      [
+       "Chọn tổng thời lượng",
+       "Ví dụ 10 giây cho quảng cáo ngắn."
+      ],
+      [
+       "Chia cảnh",
+       "2 đến 3 cảnh. Cảnh đầu là hook (thứ giữ mắt người xem)."
+      ],
+      [
+       "Ghi mốc giờ",
+       "Shot 1 (0-3s), Shot 2 (3-7s). Không chồng nhau, mốc cuối bằng tổng thời lượng."
+      ],
+      [
+       "Mỗi cảnh bốn thứ",
+       "Cỡ cảnh, hành động, một cú máy, âm thanh."
+      ],
+      [
+       "Lặp mô tả nhân vật",
+       "Tả nhân vật và đạo cụ giống nhau ở mọi cảnh."
+      ],
+      [
+       "Đặt chỗ cắt",
+       "Ghi Hard cut ở cuối cảnh muốn cắt thẳng."
+      ],
+      [
+       "Thử bản nháp",
+       "Tạo 480p trước, xem đồ vật có biến mất, cắt có đúng chỗ, miệng có khớp."
+      ],
+      [
+       "Ra bản cuối",
+       "Với Kling 4.5, mở bản nháp trong Assets và chọn Generate in 1080p."
+      ]
+     ],
+     "formula": [
+      [
+       "Phong cách chung",
+       "Đặt một lần ở đầu",
+       "Stylized 3D mobile game ad, vertical"
+      ],
+      [
+       "Nhân vật",
+       "Câu tả dùng lại",
+       "a young mage with a blue hood"
+      ],
+      [
+       "Cảnh và giờ",
+       "Số cảnh, mốc giây",
+       "Shot 1 (0-3s)"
+      ],
+      [
+       "Nội dung cảnh",
+       "Cỡ cảnh, hành động, máy",
+       "close-up, the gate cracks, slow push in"
+      ],
+      [
+       "Âm thanh",
+       "Theo từng cảnh",
+       "wood cracking"
+      ],
+      [
+       "Điều cần tránh",
+       "Cuối lời nhắc",
+       "No text, no logos"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "a mage defends a gate, then wins, 10 seconds",
+       "good": "Vertical stylized 3D game ad. Character: a young mage with a blue hood. Shot 1 (0-3s): close-up, a wooden gate cracks, a red eye looks through, camera pushes in, wood cracking. Hard cut. Shot 2 (3-7s): medium shot, the mage with a blue hood raises her staff, ice spreads across the gate, locked camera, ice crackling. Hard cut. Shot 3 (7-10s): wide shot, the frozen monster shatters, the mage with a blue hood smiles, camera pulls back, victory chime. No text, no logos.",
+       "why": "Có mốc giờ, chỗ cắt, âm thanh từng cảnh và nhân vật được tả giống nhau."
+      },
+      {
+       "bad": "show the chest, then the reward, then the logo",
+       "good": "Vertical casual game ad. Shot 1 (0-2s): close-up, a shaking treasure chest, locked camera, rattling sound. Hard cut. Shot 2 (2-5s): medium shot, the chest opens and golden coins burst upward, slow push in, bright chime. Hard cut. Shot 3 (5-7s): wide shot, a small fox mascot jumps into the coin pile and laughs, camera pulls back. No text, no logos.",
+       "why": "Logo để phần mềm dựng thêm sau. Mỗi cảnh có giờ, khung hình, một cú máy và tiếng."
+      }
+     ],
+     "errors": [
+      [
+       "Cảnh trôi qua quá nhanh",
+       "Bớt số cảnh hoặc tăng thời lượng."
+      ],
+      [
+       "Mốc giờ chồng nhau",
+       "Đọc lại từng mốc trước khi bấm."
+      ],
+      [
+       "Nhân vật đổi đồ giữa hai cảnh",
+       "Chép lại đúng một câu mô tả cho mọi cảnh."
+      ]
+     ],
+     "practice": "Viết 3 cảnh cho quảng cáo 10 giây: nguy hiểm, người chơi hành động, chiến thắng.",
+     "links": [
+      {
+       "n": "Higgsfield: Kling 4.5 nhiều cảnh",
+       "u": "https://higgsfield.ai/blog/kling-4-5-multi-shot-video"
+      },
+      {
+       "n": "Higgsfield: prompt Seedance 2.5",
+       "u": "https://higgsfield.ai/blog/seedance-2-5-prompting-guide"
+      },
+      {
+       "n": "BytePlus: tài liệu prompt Seedance 2.5 (chính thức)",
+       "u": "https://docs.byteplus.com/en/docs/modelark/seedance-2-5-prompt-guide"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "prompt-seedance",
+     "title": "Prompt riêng cho Seedance",
+     "level": "Nâng cao",
+     "time": "20 phút",
+     "goal": "Viết lời nhắc chia khối để Seedance giữ cảnh ổn định.",
+     "why": "Seedance đọc tốt lời nhắc như hồ sơ cảnh quay, chia mục rõ. Hướng dẫn của Higgsfield nói bỏ mục nào dễ hỏng mục đó. Clip đơn giản thì chỉ cần thứ tự: chủ thể, hành động, bối cảnh, phong cách, máy quay, âm thanh.",
+     "steps": [
+      [
+       "Chọn model",
+       "Video, chọn Seedance 2.5."
+      ],
+      [
+       "Viết GLOBAL STYLE",
+       "Thể loại, màu, kiểu hình, tỉ lệ, thứ cần loại."
+      ],
+      [
+       "Viết SCENE, CHARACTERS, LOCATION",
+       "Tả nơi chốn và đạo cụ tách riêng khỏi người."
+      ],
+      [
+       "Viết FIRST FRAME",
+       "Ai đứng đâu trước khi bắt đầu."
+      ],
+      [
+       "Viết từng cảnh",
+       "Shot 1, Shot 2 kèm mốc như 0.0s to 3.0s."
+      ],
+      [
+       "Viết CAMERA, LIGHTING",
+       "Tiêu cự, độ cao máy, cách đi, nguồn sáng."
+      ],
+      [
+       "Đặt AUDIO cuối cùng",
+       "Ghi tiếng cần có và tiếng không muốn."
+      ],
+      [
+       "Thử bản Draft",
+       "Trong Seedance 2.5 chọn chất lượng 480p (Draft) trước khi ra bản nét."
+      ]
+     ],
+     "formula": [
+      [
+       "GLOBAL STYLE",
+       "Luật hình chung",
+       "stylized fantasy game cinematic, 9:16, no logos"
+      ],
+      [
+       "CHARACTERS",
+       "Ai",
+       "a dwarf blacksmith with a braided red beard"
+      ],
+      [
+       "LOCATION",
+       "Ở đâu",
+       "stone forge, anvil, glowing furnace"
+      ],
+      [
+       "FIRST FRAME",
+       "Vị trí ban đầu",
+       "he stands behind the anvil, hammer raised"
+      ],
+      [
+       "SHOTS",
+       "Cảnh có mốc",
+       "Shot 1, 0.0s to 3.0s: the hammer strikes"
+      ],
+      [
+       "CAMERA",
+       "Ống kính, di chuyển",
+       "35mm, waist height, slow dolly in"
+      ],
+      [
+       "LIGHTING",
+       "Nguồn sáng",
+       "orange furnace light from the right"
+      ],
+      [
+       "AUDIO",
+       "Tiếng cần và không cần",
+       "metal strikes, fire. No music"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "blacksmith forging a magic sword",
+       "good": "GLOBAL STYLE: stylized fantasy game cinematic, 9:16, no text, no logos. CHARACTERS: a dwarf blacksmith with a braided red beard. LOCATION: stone forge with an anvil and a glowing furnace. Shot 1, 0.0s to 3.0s: close-up, his hammer strikes a blade, sparks fly. Hard cut. Shot 2, 3.0s to 6.0s: medium shot, he lifts the sword and blue runes light up, slow dolly in. LIGHTING: orange furnace light, blue glow from the runes. AUDIO: metal strikes, fire roar, no music, no dialogue.",
+       "why": "Chia mục, có mốc giây và loại trừ rõ."
+      },
+      {
+       "bad": "hero talks to camera",
+       "good": "Medium close-up of a ranger in a green cloak by a campfire. At 1.0s she says \"The forest is waking.\" Nothing else is spoken. Locked camera. Crickets and fire, no music.",
+       "why": "Câu thoại đặt trong ngoặc kép, có mốc giờ."
+      }
+     ],
+     "errors": [
+      [
+       "Bối cảnh đổi giữa các cảnh",
+       "Tả LOCATION kỹ hơn."
+      ],
+      [
+       "Tự thêm nhạc hoặc lời nói",
+       "Ghi No music, no discernible dialogue."
+      ],
+      [
+       "Nhồi quá nhiều ảnh tham chiếu",
+       "Chỉ dùng ảnh cho thứ cần giữ giống."
+      ]
+     ],
+     "practice": "Viết lại một lời nhắc cũ thành dạng chia khối.",
+     "links": [
+      {
+       "n": "Higgsfield: prompt Seedance 2.5",
+       "u": "https://higgsfield.ai/blog/seedance-2-5-prompting-guide"
+      },
+      {
+       "n": "BytePlus: tài liệu prompt Seedance 2.5 (chính thức)",
+       "u": "https://docs.byteplus.com/en/docs/modelark/seedance-2-5-prompt-guide"
+      },
+      {
+       "n": "BytePlus: hướng dẫn dùng Seedance 2.5 và 2.6",
+       "u": "https://docs.byteplus.com/en/docs/modelark/seedance-2-6"
+      }
+     ],
+     "video": "wFbgrPmVXb0"
+    },
+    {
+     "id": "prompt-kling",
+     "title": "Prompt riêng cho Kling, gồm 4.5",
+     "level": "Nâng cao",
+     "time": "20 phút",
+     "goal": "Chọn đúng bản Kling và viết lời nhắc hợp với bản đó.",
+     "why": "Kling 3.0 ngắn (đến 15 giây), Kling 4.0 đến 30 giây, Kling 4.5 Preview đến 45 giây. Công thức gốc của Kling: chủ thể, chuyển động, bối cảnh, rồi mới đến máy quay, ánh sáng, không khí.",
+     "steps": [
+      [
+       "Mở model",
+       "Video, Models, chọn Kling 4.5 Preview (cần gói trả phí)."
+      ],
+      [
+       "Chọn kiểu nhập",
+       "Frames (ảnh đầu, cuối) hoặc Reference (đến 10 ảnh, gọi @image1)."
+      ],
+      [
+       "Chọn chế độ",
+       "Với Reference: Director tự thêm chi tiết từ ý ngắn, Precision làm đúng lời bạn."
+      ],
+      [
+       "Viết danh sách cảnh",
+       "Mỗi cảnh có mốc giây, khung hình, hành động, một cú máy, âm thanh."
+      ],
+      [
+       "Nhạc",
+       "Kling 4.5 chỉ thêm nhạc khi bạn yêu cầu."
+      ],
+      [
+       "Kéo Total duration",
+       "3 đến 45 giây, chọn Aspect Ratio."
+      ],
+      [
+       "Nháp 480p",
+       "2 credit mỗi giây. 15 giây tốn 30 credit."
+      ],
+      [
+       "Bản cuối 1080p",
+       "7,75 credit mỗi giây. 15 giây khoảng 116 credit."
+      ]
+     ],
+     "formula": [
+      [
+       "Chủ thể",
+       "Ai, ngoại hình",
+       "a ninja cat with a purple scarf"
+      ],
+      [
+       "Chuyển động",
+       "Làm gì",
+       "leaps between rooftops"
+      ],
+      [
+       "Bối cảnh",
+       "Ở đâu",
+       "moonlit old town"
+      ],
+      [
+       "Máy quay",
+       "Một cú máy",
+       "side tracking shot"
+      ],
+      [
+       "Ánh sáng và không khí",
+       "Cảm giác",
+       "cool moonlight, tense"
+      ],
+      [
+       "Âm thanh",
+       "Tiếng, nhạc nếu muốn",
+       "soft footsteps, light taiko drums"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "ninja cat jumping, anime",
+       "good": "Shot 1 (0-4s): wide shot, a ninja cat with a purple scarf leaps across moonlit rooftops, side tracking shot, soft footsteps. Shot 2 (4-8s): close-up, the ninja cat with a purple scarf lands and looks up, slow push in, wind. 2D anime style. Light taiko drums. No subtitles.",
+       "why": "Đủ mốc giây, nhân vật lặp lại, nhạc được gọi rõ."
+      },
+      {
+       "bad": "the girl wears glasses (dùng ảnh)",
+       "good": "The girl puts on her glasses with her right hand, then smiles. The curtain behind her moves gently.",
+       "why": "Theo hướng dẫn Kling: viết chủ thể kèm chuyển động, không chỉ ra lệnh."
+      }
+     ],
+     "errors": [
+      [
+       "Một đoạn dài không cắt bị biến hình",
+       "Chia thành nhiều cảnh ngắn."
+      ],
+      [
+       "Chất liệu trông phẳng",
+       "Đây là điểm yếu hãng nêu của 4.5 với kiểu tả thực. Thử model khác."
+      ],
+      [
+       "Hành động không tới được ảnh cuối",
+       "Giảm quãng đường hoặc tăng giây."
+      ]
+     ],
+     "practice": "Làm bản nháp 480p 9 giây gồm 3 cảnh.",
+     "links": [
+      {
+       "n": "Higgsfield: Kling 4.5 nhiều cảnh",
+       "u": "https://higgsfield.ai/blog/kling-4-5-multi-shot-video"
+      },
+      {
+       "n": "Higgsfield: prompt Kling 4.0 và 3.0",
+       "u": "https://higgsfield.ai/blog/Kling-3.0-is-on-Higgsfield-User-Guide-AI-Video-Generation"
+      },
+      {
+       "n": "Kling: hướng dẫn image to video",
+       "u": "https://kling.ai/quickstart/image-to-video-guide"
+      },
+      {
+       "n": "Kling: công thức text to video",
+       "u": "https://kling.ai/quickstart/text-to-video-prompt-guide"
+      }
+     ],
+     "video": "_pCSCiFnKPg"
+    },
+    {
+     "id": "soul-id",
+     "title": "Giữ nhân vật giống nhau với Soul ID",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Tạo một người mẫu dùng lại được trong nhiều ảnh và video.",
+     "why": "Soul ID giống hồ sơ khuôn mặt. Train một lần, lần sau gọi ra. Kết quả giống nhưng không trùng từng chi tiết.",
+     "steps": [
+      [
+       "Cần gói trả phí",
+       "Cả train và tạo đều cần."
+      ],
+      [
+       "Chuẩn bị ảnh",
+       "20 đến 80 ảnh rõ của một người, nhiều góc và biểu cảm, có ảnh toàn thân, không kính râm, mũ, khăn, ảnh nhóm."
+      ],
+      [
+       "Kiểm quyền",
+       "Chỉ ảnh của bạn hoặc người đã đồng ý."
+      ],
+      [
+       "Nhân vật hư cấu",
+       "Tạo bộ chân dung trước, ví dụ bằng AI Influencer, rồi train."
+      ],
+      [
+       "Train",
+       "Vào Soul, bấm Train new character, tải ảnh, đợi vài phút, đặt tên."
+      ],
+      [
+       "Dùng",
+       "Chọn ở tab Character, viết lời nhắc, bấm Generate."
+      ],
+      [
+       "Đưa vào video",
+       "Nhân vật Soul hiện như Element khi tạo video Seedance."
+      ],
+      [
+       "Nhiều nhân vật",
+       "Một Soul ID là một người. Cảnh đông người thì dùng Elements."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Mặt hơi lệch ở góc lạ",
+       "Thêm ảnh nhiều góc và train lại, tránh đổi phong cách quá mạnh."
+      ],
+      [
+       "Ảnh toàn thân sai dáng",
+       "Thêm ảnh toàn thân, bỏ ảnh chỉ có đầu."
+      ],
+      [
+       "Không thấy chỗ xuất file nhân vật",
+       "Không xuất được. Chỉ tải được ảnh, video tạo ra."
+      ]
+     ],
+     "practice": "Gom 20 ảnh của nhân vật hư cấu rồi train và tạo 3 cảnh khác nhau.",
+     "links": [
+      {
+       "n": "Tạo và dùng Soul ID",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-create-and-use-a-soul-id-character"
+      },
+      {
+       "n": "AI Influencer",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-ai-influencer"
+      },
+      {
+       "n": "Tạo ảnh bằng Soul",
+       "u": "https://higgsfield.ai/creator-hub/help-center/ai-models/how-do-i-use-soul-to-generate-images"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "quang-cao",
+     "title": "Làm quảng cáo với Marketing Studio, Ad Multiplier, Genjutsu",
+     "level": "Cơ bản",
+     "time": "25 phút",
+     "goal": "Chọn đúng công cụ và ra vài biến thể quảng cáo để test.",
+     "why": "Chưa có mẫu thì dùng Marketing Studio. Đã có video chạy tốt thì dùng Ad Multiplier để nhân bản. Muốn mượn chuyển động của một video bạn có quyền dùng thì dùng Genjutsu.",
+     "steps": [
+      [
+       "Chuẩn bị",
+       "Ảnh nhân vật hoặc icon game, một câu hook, một câu kêu gọi (CTA)."
+      ],
+      [
+       "Mẫu đầu tiên",
+       "Marketing Studio, chọn template, tải ảnh, bấm Recreate."
+      ],
+      [
+       "Theo mẫu tham chiếu",
+       "Ở thanh bên chọn Ad Reference, chỉ tải quảng cáo bạn có quyền dùng."
+      ],
+      [
+       "Nhân biến thể",
+       "Ad multiplier trong Ads Studio: video 4 đến 30 giây, mỗi lần đổi một thứ (CTA hoặc hook)."
+      ],
+      [
+       "Thay nhân vật",
+       "Genjutsu, chọn Objects swap, thêm video và ảnh."
+      ],
+      [
+       "Tiết kiệm",
+       "Chỉ đổi CTA tối đa 35 credit (720p), đổi hook và CTA tối đa 140."
+      ],
+      [
+       "Kiểm trước khi chạy",
+       "Xem sản phẩm, chữ, lời hứa trong quảng cáo. Gameplay phải đúng với game thật."
+      ],
+      [
+       "Dán chữ sau",
+       "Thêm chữ và logo bằng phần mềm dựng để không sai chính tả."
+      ]
+     ],
+     "formula": [],
+     "examples": [
+      {
+       "bad": "make my game ad better",
+       "good": "Keep the camera and timing of the reference. Replace the hero with @image1. New hook in the first 3 seconds: the hero is about to fall off a cliff. Keep the ending.",
+       "why": "Nói rõ giữ gì, đổi gì, đổi ở giây nào."
+      }
+     ],
+     "errors": [
+      [
+       "Chữ trong video sai",
+       "Ghi No on-screen text rồi tự thêm chữ."
+      ],
+      [
+       "Sản phẩm bị biến dạng",
+       "Dùng ảnh rõ, ghi phải giữ nguyên, kiểm từng bản."
+      ],
+      [
+       "Đổi quá nhiều nên không biết vì sao thắng",
+       "Mỗi biến thể đổi một thứ."
+      ]
+     ],
+     "practice": "Từ một mẫu, làm 2 biến thể chỉ khác CTA.",
+     "links": [
+      {
+       "n": "Marketing Studio",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-marketing-studio-to-create-video-ads"
+      },
+      {
+       "n": "Ad Multiplier",
+       "u": "https://higgsfield.ai/blog/ad-multiplier-ads-studio"
+      },
+      {
+       "n": "Genjutsu",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-genjutsu"
+      }
+     ],
+     "video": "kFKpcCHkuPI"
+    },
+    {
+     "id": "anime-studio",
+     "title": "Làm cảnh anime với Anime Studio",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Làm một cảnh anime có nhân vật riêng và có tiếng.",
+     "why": "Làm như đạo diễn hoạt hình: chọn diễn viên và bối cảnh trước, rồi mới quay.",
+     "steps": [
+      [
+       "Mở công cụ",
+       "higgsfield.ai/anime-studio, hoặc Studios rồi Anime Studio."
+      ],
+      [
+       "Tạo nhân vật",
+       "Image, Anime Cast, đặt Style, Base, Face, Hair, bấm Generate."
+      ],
+      [
+       "Tạo bối cảnh, đạo cụ",
+       "Anime Locations và Anime Props."
+      ],
+      [
+       "Sang Video",
+       "Chọn Genre (Fight, Romance, Family, Thriller), Tempo, Language. Thoại có tiếng Nhật và Anh."
+      ],
+      [
+       "Gọi nhân vật",
+       "Gõ @ để lấy từ Elements."
+      ],
+      [
+       "Tả cảnh",
+       "Ai, việc gì, kết thúc ra sao."
+      ],
+      [
+       "Chọn thông số",
+       "3 đến 45 giây, 480p hoặc 1080p, tối đa 4 bản. Xem giá trên Generate."
+      ],
+      [
+       "Làm series",
+       "My anime, Create project, tải kịch bản PDF, TXT hoặc Fountain."
+      ]
+     ],
+     "formula": [
+      [
+       "Nhân vật",
+       "Gọi từ Elements",
+       "@Mira"
+      ],
+      [
+       "Nơi",
+       "Gọi hoặc tả",
+       "on a floating shrine"
+      ],
+      [
+       "Việc",
+       "Chuỗi hành động",
+       "draws her sword as petals swirl"
+      ],
+      [
+       "Kết",
+       "Khung cuối",
+       "close-up on her eyes"
+      ],
+      [
+       "Tiếng",
+       "Thoại, hiệu ứng",
+       "she says \"I will not run\""
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "anime girl fights",
+       "good": "@Mira stands on a floating shrine. A shadow wolf circles her. She draws her sword, petals swirl, she steps forward. Ends on a close-up of her eyes. She says \"I will not run.\"",
+       "why": "Có nhân vật riêng, diễn biến và kết."
+      },
+      {
+       "bad": "boss appears, anime",
+       "good": "The ground splits in a ruined arena. A giant stone guardian rises slowly, its eyes light up red. Low angle. Deep rumble. Ends with the guardian looking down.",
+       "why": "Nói rõ tốc độ, góc nhìn và khung cuối."
+      }
+     ],
+     "errors": [
+      [
+       "Bị chặn tạo",
+       "Bỏ nhân vật và nội dung có bản quyền."
+      ],
+      [
+       "Nhân vật đổi giữa cảnh",
+       "Luôn gọi bằng @ từ Elements."
+      ],
+      [
+       "Tốn credit",
+       "Thử 480p, một bản."
+      ]
+     ],
+     "practice": "Tạo một nhân vật và một cảnh 8 giây cô ấy rút kiếm.",
+     "links": [
+      {
+       "n": "Dùng Anime Studio",
+       "u": "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-anime-studio"
+      },
+      {
+       "n": "Giới thiệu Anime Studio",
+       "u": "https://higgsfield.ai/anime-studio-intro"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "sua-loi-tiet-kiem",
+     "title": "Sửa khi video hỏng và tiết kiệm credit",
+     "level": "Cơ bản",
+     "time": "15 phút",
+     "goal": "Biết sửa đúng chỗ thay vì bấm lại cầu may.",
+     "why": "Có hai loại hỏng. Lỗi không ra file thường được trả credit. Ra file nhưng xấu thì vẫn bị trừ.",
+     "steps": [
+      [
+       "Xem lỗi loại nào",
+       "Không ra clip hay ra clip xấu."
+      ],
+      [
+       "Job kẹt",
+       "Tải lại trang (hard refresh). Còn đang xếp hàng thì huỷ trên ô đó. Vẫn kẹt thì gửi hỗ trợ mã generation, model, thông báo lỗi."
+      ],
+      [
+       "Méo tay, vật lý sai",
+       "Tả động tác đơn giản và cụ thể hơn, rút ngắn cảnh, dùng ảnh đầu có tay rõ."
+      ],
+      [
+       "Đổi mặt",
+       "Dùng Soul ID hoặc ảnh tham chiếu, gọi bằng @."
+      ],
+      [
+       "Chữ sai",
+       "Bỏ chữ khỏi video, thêm bằng phần mềm dựng."
+      ],
+      [
+       "Máy quay loạn",
+       "Một cú máy, hoặc Locked camera."
+      ],
+      [
+       "Sửa một phần",
+       "Thử Seedance 2.5 Edit (một vùng), Editing Room (một thời điểm), hoặc Edit video của Kling 4.0."
+      ],
+      [
+       "Thử rẻ",
+       "480p, khoảng 5 giây, một bản. Bản nháp Seedance 2.5 10 giây tốn 30 credit, bản 1080p tốn 160."
+      ],
+      [
+       "Theo dõi",
+       "Manage Account, Usage. Nhớ Unlimited chỉ dùng trên web, MCP và Supercomputer luôn trừ."
+      ]
+     ],
+     "formula": [],
+     "examples": [
+      {
+       "bad": "fix the hands",
+       "good": "The knight keeps both hands on the sword hilt and only turns her head toward the camera. Locked camera.",
+       "why": "Không xin sửa chung chung. Viết lại cảnh để tay ít phải cử động."
+      }
+     ],
+     "errors": [
+      [
+       "Bấm lại y nguyên nhiều lần",
+       "Đổi đúng một chỗ trong lời nhắc rồi mới chạy."
+      ],
+      [
+       "Ra bản 1080p ngay",
+       "Luôn duyệt nháp trước."
+      ],
+      [
+       "Lỗi chỉ ở giây 5 đến 8",
+       "Trung tâm trợ giúp nói Seedance hay lỗi quãng này. Xem kỹ và rút ngắn cảnh."
+      ]
+     ],
+     "practice": "Lấy một clip lỗi, sửa một chỗ, ghi lại kết quả và số credit.",
+     "links": [
+      {
+       "n": "Vì sao video AI hỏng",
+       "u": "https://higgsfield.ai/blog/why-ai-video-generations-fail"
+      },
+      {
+       "n": "Job kẹt hoặc lỗi",
+       "u": "https://higgsfield.ai/creator-hub/help-center/troubleshooting/generation-is-stuck-or-failed"
+      },
+      {
+       "n": "Credit hoạt động thế nào",
+       "u": "https://higgsfield.ai/creator-hub/help-center/credits/how-credits-work"
+      }
+     ],
+     "video": "sCukTWZEt7Q"
+    }
+   ]
+  },
+  {
+   "id": "magnific",
+   "intro": "Học xong bạn tự làm được ảnh, clip ngắn, chữ động, giọng đọc và SFX cho quảng cáo game trên Magnific. Bạn cũng biết xem giá trước khi bấm để không cháy credit.",
+   "lessons": [
+    {
+     "id": "lam-quen-va-credit",
+     "title": "Tạo tài khoản và hiểu credit",
+     "level": "Bắt đầu",
+     "time": "10 phút",
+     "goal": "Có tài khoản, biết gói mình đang dùng và đọc được giá trước khi bấm.",
+     "why": "Credit giống tiền nạp trong game: mỗi lần tạo ảnh hay video là trừ một ít. Video đắt hơn ảnh rất nhiều.",
+     "steps": [
+      [
+       "Mở trang đăng ký",
+       "Vào magnific.com/sign-up và tạo tài khoản. Trang ghi có gói miễn phí không cần thẻ."
+      ],
+      [
+       "Biết giới hạn gói Free",
+       "Free không có số dư credit, chỉ có hạn mức mỗi ngày. Video và âm thanh hầu như không dùng được, sản phẩm chỉ dùng cá nhân."
+      ],
+      [
+       "Chọn gói nếu làm quảng cáo",
+       "Làm quảng cáo cần gói trả phí. Premium €16/tháng (€12 nếu trả năm), Plus €36 (€27 nếu trả năm), chưa gồm VAT."
+      ],
+      [
+       "Xem bảng giá",
+       "Mở magnific.com/pricing. Gói năm cấp credit dùng trong 1 năm, không reset mỗi tháng."
+      ],
+      [
+       "Đọc giá trước khi tạo",
+       "Mỗi công cụ có số credit theo model và thiết lập. Trong Spaces, bật hiển thị giá credit ở phần cài đặt."
+      ],
+      [
+       "Đổi ra số lần",
+       "Ví dụ 240.000 credit đủ khoảng 130 clip Seedance 2.6 720p 4 giây, hoặc hơn 1.700 clip Kling 2.5 720p 5 giây."
+      ],
+      [
+       "Đặt ngân sách",
+       "Chia credit cho từng video. Ví dụ mỗi video tối đa 5.000 credit."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Tưởng Free làm được video",
+       "Free hầu như không làm được video. Xem hạn mức trước khi lên kế hoạch."
+      ],
+      [
+       "Chọn model mới nhất mà không nhìn giá",
+       "So số credit giữa các model trước, thử bằng model rẻ."
+      ],
+      [
+       "Dùng ảnh gói Free cho quảng cáo",
+       "Quảng cáo là dùng thương mại, cần gói trả phí."
+      ]
+     ],
+     "practice": "Mở trang giá và tính: với 240.000 credit, làm được bao nhiêu clip Kling 3.0 720p 5 giây (350 credit)?",
+     "links": [
+      {
+       "n": "Magnific Pricing",
+       "u": "https://www.magnific.com/pricing"
+      },
+      {
+       "n": "Using Magnific AI tools on the Free plan",
+       "u": "https://www.magnific.com/ai/docs/how-can-i-use-the-ai-tools-as-a-free-user"
+      },
+      {
+       "n": "AI credits and limits",
+       "u": "https://www.magnific.com/ai/docs/ai-credits-and-limits"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "anh-dau-tien",
+     "title": "Làm ảnh đầu tiên và viết lời nhắc ảnh",
+     "level": "Bắt đầu",
+     "time": "15 phút",
+     "goal": "Tạo được một key art dọc đúng ý cho quảng cáo game.",
+     "why": "Máy không đoán được ý trong đầu bạn. Tả càng rõ thì càng ít phải làm lại. Nên viết tiếng Anh, có nghĩa tiếng Việt để bạn kiểm.",
+     "steps": [
+      [
+       "Mở công cụ",
+       "Đăng nhập rồi mở AI Image Generator."
+      ],
+      [
+       "Viết lời nhắc",
+       "Dán mẫu trong phần ví dụ vào ô lời nhắc."
+      ],
+      [
+       "Chọn model",
+       "Thử Nano Banana hoặc Seedream. Nhìn số credit của từng model."
+      ],
+      [
+       "Chọn tỉ lệ",
+       "Chọn 9:16 cho quảng cáo dọc, 1:1 cho vuông."
+      ],
+      [
+       "Bấm Generate",
+       "Chờ ảnh hiện ra."
+      ],
+      [
+       "Sửa từng ý một",
+       "Sai ánh sáng thì chỉ sửa câu về ánh sáng rồi tạo lại."
+      ],
+      [
+       "Lưu ảnh",
+       "Tải ảnh ưng ý về. Ảnh cũ nằm ở Recent creations hoặc tab History."
+      ]
+     ],
+     "formula": [
+      [
+       "Loại hình",
+       "Ảnh kiểu gì",
+       "3D mobile game key art (ảnh chủ đạo game di động 3D)"
+      ],
+      [
+       "Chủ thể",
+       "Một nhân vật chính",
+       "a young fire mage with a red hood (pháp sư lửa trẻ, mũ trùm đỏ)"
+      ],
+      [
+       "Hành động",
+       "Đang làm gì",
+       "casting a fireball toward the camera (ném cầu lửa về phía máy)"
+      ],
+      [
+       "Bối cảnh",
+       "Ở đâu",
+       "ruined castle bridge (cầu lâu đài đổ nát)"
+      ],
+      [
+       "Ánh sáng và màu",
+       "Không khí",
+       "orange rim light, deep blue sky (viền sáng cam, trời xanh đậm)"
+      ],
+      [
+       "Góc nhìn",
+       "Máy đặt đâu",
+       "low angle, full body (góc thấp, thấy cả người)"
+      ],
+      [
+       "Ràng buộc",
+       "Chừa chỗ, cấm gì",
+       "empty space at the top, no text (chừa trống phía trên, không chữ)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "a cool wizard",
+       "good": "3D mobile game key art, a young fire mage with a red hood casting a fireball toward the camera, ruined castle bridge, orange rim light against a deep blue sky, low angle full body, empty space at the top, no text.",
+       "why": "Bản yếu không nói phong cách, bối cảnh, góc nhìn. Bản tốt có đủ và chừa chỗ đặt tiêu đề."
+      },
+      {
+       "bad": "game icon, beautiful, high quality",
+       "good": "Mobile game app icon, close up of a golden dragon egg cracking open, glowing orange light from inside, dark purple background, centered, thick clear shapes readable at small size, no text.",
+       "why": "Từ khen chung chung không giúp gì. Tả vật, vật liệu, ánh sáng và yêu cầu dễ nhìn khi thu nhỏ."
+      }
+     ],
+     "errors": [
+      [
+       "Ảnh quá nhiều thứ, rối",
+       "Giữ một chủ thể chính."
+      ],
+      [
+       "Chữ trong ảnh bị sai",
+       "Ghi no text, thêm chữ ở khâu dựng hoặc bằng Move."
+      ],
+      [
+       "Nhân vật mỗi lần một khác",
+       "Tải ảnh tham chiếu và ghi giữ nguyên mặt, trang phục."
+      ],
+      [
+       "Sai tỉ lệ",
+       "Chọn tỉ lệ trước khi bấm."
+      ]
+     ],
+     "practice": "Tạo 2 ảnh cùng một nhân vật: một ảnh đang thắng, một ảnh đang thua.",
+     "links": [
+      {
+       "n": "How to use the Magnific AI Image Generator",
+       "u": "https://www.magnific.com/ai/docs/your-first-ai-image"
+      },
+      {
+       "n": "Magnific One prompting guide",
+       "u": "https://www.magnific.com/prompts/magnific-one"
+      }
+     ],
+     "video": "hxCyn-x0J-k"
+    },
+    {
+     "id": "anh-thanh-video",
+     "title": "Biến ảnh thành video",
+     "level": "Cơ bản",
+     "time": "20 phút",
+     "goal": "Làm được clip 4 đến 5 giây giữ đúng nhân vật.",
+     "why": "Ảnh đầu vào giống tấm ảnh chụp trước khi diễn: máy đã biết nhân vật trông ra sao. Lời nhắc chỉ cần nói cái gì chuyển động.",
+     "steps": [
+      [
+       "Chuẩn bị ảnh",
+       "Dùng ảnh rõ, đúng tỉ lệ cần xuất."
+      ],
+      [
+       "Mở công cụ",
+       "Vào magnific.com/ai/video-generator, hoặc chọn AI Video Generator trong AI Suite."
+      ],
+      [
+       "Đưa ảnh vào",
+       "Bấm tab Image cạnh ô lời nhắc, rồi tải ảnh lên hoặc chọn trong recent creations. Ảnh này là khung đầu của clip."
+      ],
+      [
+       "Thêm khung cuối nếu cần",
+       "Bật End image và chọn ảnh thứ hai. Máy sẽ làm đoạn chuyển giữa hai ảnh, hợp cảnh biến hình hoặc trước và sau."
+      ],
+      [
+       "Viết chuyển động",
+       "Một hành động chính, một kiểu máy quay. Chưa biết viết thì bấm Enhance prompt with AI để máy viết rõ hơn, rồi đọc lại."
+      ],
+      [
+       "Chọn model rẻ để thử",
+       "Kling 2.5 720p tốn 140 credit/5 giây, có Relax mode ở Plus và Pro. Kling 3.0 720p tốn 350/5 giây. Chọn luôn tỉ lệ và độ dài ngắn nhất."
+      ],
+      [
+       "Tạo",
+       "Xem giá, bấm Generate video rồi chờ."
+      ],
+      [
+       "Kiểm và làm bản đẹp",
+       "Xem mặt, tay, vũ khí, nền. Lỗi thì sửa một câu rồi chạy lại. Đúng ý mới đổi sang 1080p và tải về."
+      ]
+     ],
+     "formula": [
+      [
+       "Chủ thể",
+       "Ai chuyển động",
+       "the dragon (con rồng)"
+      ],
+      [
+       "Hành động",
+       "Một việc chính",
+       "spreads its wings and breathes fire (dang cánh và phun lửa)"
+      ],
+      [
+       "Máy quay",
+       "Một kiểu di chuyển",
+       "slow dolly-in (máy tiến chậm vào)"
+      ],
+      [
+       "Phong cách",
+       "Giữ chất hình",
+       "stylized 3D game cinematic (cảnh phim game 3D)"
+      ],
+      [
+       "Ràng buộc",
+       "Điều phải giữ",
+       "keep the design unchanged (giữ nguyên thiết kế)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "make it move, epic",
+       "good": "The dragon spreads its wings and breathes fire toward the sky. Slow dolly-in from a low angle. Embers float in the air. Keep the dragon design and colors unchanged.",
+       "why": "Bản tốt nói rõ ai làm gì, máy đi đâu và giữ gì."
+      },
+      {
+       "bad": "the knight runs, jumps, fights, camera spins, zooms, explosion",
+       "good": "The knight charges forward two steps and swings the sword once. Camera tracks sideways. Dust kicks up under the boots.",
+       "why": "Nhồi nhiều động tác vào vài giây thì hình dễ méo. Mỗi clip một hành động."
+      }
+     ],
+     "errors": [
+      [
+       "Mặt bị biến dạng",
+       "Giảm chuyển động, ghi keep the face unchanged."
+      ],
+      [
+       "Máy quay không theo ý",
+       "Sửa riêng câu máy quay, gọi tên rõ như dolly-in, orbit."
+      ],
+      [
+       "Tả lại hết thứ có trong ảnh",
+       "Với ảnh thành video chỉ cần tả chuyển động, máy quay, âm thanh."
+      ],
+      [
+       "Cháy credit vì thử bằng model đắt",
+       "Thử bằng model rẻ hoặc Relax mode trước."
+      ]
+     ],
+     "practice": "Lấy key art ở bài trước, làm một clip máy tiến chậm vào mặt nhân vật.",
+     "links": [
+      {
+       "n": "AI Video Generator",
+       "u": "https://www.magnific.com/ai/video-generator"
+      },
+      {
+       "n": "How to write prompts for Seedance 2.0",
+       "u": "https://www.magnific.com/blog/how-to-write-prompts-for-seedance-2-0/"
+      },
+      {
+       "n": "Video models and credit usage",
+       "u": "https://www.magnific.com/ai/docs/video-ai-models"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "motion-control",
+     "title": "Motion Control: chép động tác",
+     "level": "Nâng cao",
+     "time": "20 phút",
+     "goal": "Cho nhân vật game nhảy hoặc đánh giống đoạn video mẫu.",
+     "why": "Giống như cho nhân vật xem một người làm mẫu rồi bắt chước. Ảnh quyết định ngoại hình, video quyết định động tác.",
+     "steps": [
+      [
+       "Quay video mẫu",
+       "Tự quay người làm động tác, thấy rõ cả người, đủ sáng, dài từ 3 giây."
+      ],
+      [
+       "Chuẩn bị ảnh",
+       "Ảnh nhân vật rõ, tư thế gần giống khung đầu của video."
+      ],
+      [
+       "Chọn model",
+       "Mở Video Generator, chọn Kling 3.0 Motion Control."
+      ],
+      [
+       "Tải hai file",
+       "Ảnh vào chỗ tham chiếu nhân vật, video vào chỗ tham chiếu chuyển động."
+      ],
+      [
+       "Tả bối cảnh",
+       "Viết một câu về nền và ánh sáng."
+      ],
+      [
+       "Tính giá",
+       "Khoảng 110 credit/giây ở 720p, 150 credit/giây ở 1080p. Clip 5 giây khoảng 550 hoặc 750."
+      ],
+      [
+       "Chạy và kiểm",
+       "Bấm Generate, xem tay chân và trang phục, rồi tải về."
+      ]
+     ],
+     "formula": [
+      [
+       "Bối cảnh",
+       "Nơi diễn",
+       "in a stone arena (trong đấu trường đá)"
+      ],
+      [
+       "Ánh sáng",
+       "Giờ và nguồn sáng",
+       "warm sunset light (nắng chiều ấm)"
+      ],
+      [
+       "Hiệu ứng nền",
+       "Thứ động thêm",
+       "dust and embers (bụi và tàn lửa)"
+      ],
+      [
+       "Ràng buộc",
+       "Giữ ngoại hình",
+       "keep costume and face unchanged (giữ trang phục và mặt)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "dance",
+       "good": "The character dances in a stone arena, warm sunset light, dust on the ground. Keep the costume and face exactly as in the image.",
+       "why": "Động tác đã có trong video. Lời nhắc dùng để tả nền và giữ ngoại hình."
+      },
+      {
+       "bad": "new armor, new pose, fly in the sky",
+       "good": "Character on a floating stone platform, clouds moving slowly behind, soft daylight. Keep the armor unchanged.",
+       "why": "Đừng yêu cầu trái với ảnh và video đã đưa vào."
+      }
+     ],
+     "errors": [
+      [
+       "Video mẫu bị che hoặc nhòe",
+       "Quay lại, một người, nền gọn."
+      ],
+      [
+       "Ảnh chỉ có nửa người mà video nhảy toàn thân",
+       "Dùng ảnh thấy cả người."
+      ],
+      [
+       "Dùng video lấy trên mạng",
+       "Tự quay để tránh vướng bản quyền."
+      ]
+     ],
+     "practice": "Quay 5 giây bạn giơ tay ăn mừng rồi chép sang nhân vật game.",
+     "links": [
+      {
+       "n": "Kling 3.0 Motion Control",
+       "u": "https://www.magnific.com/kling-3-0-motion-control"
+      },
+      {
+       "n": "Kling 3 Motion Control API",
+       "u": "https://docs.magnific.com/api-reference/video/kling-v3-motion-control/overview"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "upscale-anh-va-video",
+     "title": "Phóng nét ảnh và video",
+     "level": "Cơ bản",
+     "time": "15 phút",
+     "goal": "Biết chọn Creative hay Precision và đưa clip lên độ phân giải cao.",
+     "why": "Creative giống họa sĩ vẽ thêm chi tiết. Precision giống kính lúp, giữ đúng những gì đang có.",
+     "steps": [
+      [
+       "Chọn kiểu",
+       "Tranh, concept dùng Creative. Logo, UI, chữ, ảnh sản phẩm dùng Precision."
+      ],
+      [
+       "Mở Image Upscaler",
+       "Vào magnific.com/ai/image-upscaler và kéo ảnh vào."
+      ],
+      [
+       "Phóng 2x trước",
+       "Giữ Creativity thấp, chọn preset nhẹ."
+      ],
+      [
+       "So với gốc",
+       "Phóng to mắt, tay, chữ. Đổi mặt thì giảm Creativity hoặc dùng Precision."
+      ],
+      [
+       "Mở Video Upscaler",
+       "Mở Video Upscaler từ menu công cụ, kéo thả clip vào. Trang công cụ ghi nhận clip tối đa 8 giây."
+      ],
+      [
+       "Chọn model",
+       "Hoạt hình, 3D, cần nhanh thì Sharper Pro. Video AI muốn thêm chi tiết thì Magnific. Cảnh quay thật bị nhiễu hoặc rung thì Topaz (từ gói Plus)."
+      ],
+      [
+       "Chọn cỡ rồi chạy",
+       "Chọn độ phân giải tới 4K, giữ Original hoặc tăng tới 60 fps, đọc dòng tóm tắt trên nút Upscale rồi bấm. Xong thì tải về."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Mặt nhân vật bị đổi",
+       "Dùng Precision hoặc giảm Creativity, tăng Resemblance."
+      ],
+      [
+       "Clip dài hơn 8 giây",
+       "Cắt thành nhiều đoạn, upscale từng đoạn rồi ghép."
+      ],
+      [
+       "Upscale cả bản nháp",
+       "Chỉ upscale bản cuối để đỡ tốn credit."
+      ]
+     ],
+     "practice": "Upscale một ảnh bằng cả hai kiểu và ghi lại khác nhau ở đâu.",
+     "links": [
+      {
+       "n": "Image Upscaler",
+       "u": "https://www.magnific.com/ai/docs/image-upscaler"
+      },
+      {
+       "n": "Video Upscaler tools and settings",
+       "u": "https://www.magnific.com/ai/docs/video-upscaler"
+      }
+     ],
+     "video": "hPGYOU7nFbM"
+    },
+    {
+     "id": "move-end-card",
+     "title": "Magnific Move: chữ động và end card",
+     "level": "Cơ bản",
+     "time": "15 phút",
+     "goal": "Làm một end card động 5 giây có logo và nút kêu gọi.",
+     "why": "Thay vì tự đặt keyframe như trong After Effects, bạn nói điều muốn thấy rồi sửa bằng lời.",
+     "steps": [
+      [
+       "Mở Move",
+       "Vào magnific.com/move và đăng nhập."
+      ],
+      [
+       "Chọn mẫu hoặc làm mới",
+       "Mở mẫu rồi bấm Use template, hoặc gõ thẳng vào ô lời nhắc."
+      ],
+      [
+       "Đính kèm",
+       "Thêm logo và ảnh nhân vật."
+      ],
+      [
+       "Đặt khung",
+       "Chọn 9:16, độ dài 5 giây."
+      ],
+      [
+       "Tạo",
+       "Nhấn Enter, chờ. Thấy Needs attention thì trả lời."
+      ],
+      [
+       "Sửa bằng lời",
+       "Ví dụ: Make the title bigger (cho tiêu đề to hơn). Mỗi lần sửa ra một phiên bản."
+      ],
+      [
+       "Xuất",
+       "Bấm Download hoặc Export trên phiên bản đã chọn, chọn độ phân giải và 30 fps."
+      ],
+      [
+       "Xem lại",
+       "Mở file MP4 xem hết từ đầu đến cuối trước khi dùng."
+      ]
+     ],
+     "formula": [
+      [
+       "Loại",
+       "Làm cái gì",
+       "end card for a mobile game (màn kết quảng cáo game)"
+      ],
+      [
+       "Khung và độ dài",
+       "Cỡ và số giây",
+       "vertical 9:16, 5 seconds (dọc, 5 giây)"
+      ],
+      [
+       "Chữ",
+       "Ghi đúng chữ trong ngoặc kép",
+       "\"PLAY NOW\""
+      ],
+      [
+       "Bố cục",
+       "Cái gì ở đâu",
+       "logo at the top, button near the bottom (logo trên, nút dưới)"
+      ],
+      [
+       "Chuyển động",
+       "Vào và nhịp thế nào",
+       "logo drops in, button pulses (logo rơi vào, nút nhấp nháy to nhỏ)"
+      ],
+      [
+       "Màu",
+       "Nền và điểm nhấn",
+       "dark blue with gold (xanh đậm và vàng)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "make a cool end card",
+       "good": "Vertical 9:16 end card, 5 seconds. My logo drops in at the top, the hero image in the middle, a gold button with \"PLAY NOW\" near the bottom that pulses twice per second, dark blue background.",
+       "why": "Bản tốt nói rõ cỡ, chữ, vị trí và nhịp."
+      },
+      {
+       "bad": "make it better",
+       "good": "Make the button 30% bigger and slow down the last 2 seconds.",
+       "why": "Sửa từng việc cụ thể thì dễ kiểm."
+      }
+     ],
+     "errors": [
+      [
+       "Chữ sai",
+       "Đặt chữ cần hiện trong ngoặc kép và soát lại."
+      ],
+      [
+       "Không chọn được 4K",
+       "Tùy cỡ khung của bản dựng, dùng 1080p."
+      ],
+      [
+       "Mất bản đẹp cũ",
+       "Quay lại phiên bản trước, mỗi lần sửa đều được giữ."
+      ]
+     ],
+     "practice": "Làm end card 9:16 rồi yêu cầu chuyển sang 1:1.",
+     "links": [
+      {
+       "n": "Move: create and edit motion graphics with AI",
+       "u": "https://www.magnific.com/ai/docs/move"
+      },
+      {
+       "n": "Meet Magnific Move",
+       "u": "https://www.magnific.com/blog/meet-magnific-move/"
+      }
+     ],
+     "video": "Khh7OVQKu5c"
+    },
+    {
+     "id": "am-thanh",
+     "title": "Giọng đọc, SFX và nhạc",
+     "level": "Cơ bản",
+     "time": "15 phút",
+     "goal": "Có đủ VO, tiếng đánh và nhạc nền cho một quảng cáo ngắn.",
+     "why": "Video im lặng kém hấp dẫn. Ba lớp cơ bản là lời nói, tiếng động và nhạc.",
+     "steps": [
+      [
+       "Viết lời ngắn",
+       "Một đến hai câu, ví dụ: Can you save the last dragon?"
+      ],
+      [
+       "Tạo giọng",
+       "Mở Voice Generator, dán lời, chọn model và giọng, bấm Generate."
+      ],
+      [
+       "Chỉnh giọng",
+       "Đọc nhanh chậm chỉnh Speed, muốn ổn định hơn chỉnh Stability."
+      ],
+      [
+       "Tạo SFX",
+       "Mở Sound Effects, tả một tiếng duy nhất, chọn 1 đến 2 giây."
+      ],
+      [
+       "Tạo nhạc",
+       "Mở Music Generator, chọn ElevenLabs Music hoặc Google Lyria, ghi rõ không lời."
+      ],
+      [
+       "Nghe và tải",
+       "Nghe bằng tai nghe rồi tải về. Bản cũ ở tab History."
+      ],
+      [
+       "Ghép",
+       "Đưa vào phần mềm dựng, để nhạc nhỏ hơn giọng."
+      ]
+     ],
+     "formula": [
+      [
+       "Thể loại hoặc loại tiếng",
+       "Kiểu âm",
+       "epic orchestral (giao hưởng hoành tráng)"
+      ],
+      [
+       "Không khí",
+       "Cảm xúc",
+       "tense then triumphant (căng rồi chiến thắng)"
+      ],
+      [
+       "Nhạc cụ hoặc chất liệu",
+       "Nghe bằng gì",
+       "war drums and brass (trống trận và kèn đồng)"
+      ],
+      [
+       "Tốc độ",
+       "Nhanh chậm",
+       "fast, 140 BPM (nhanh)"
+      ],
+      [
+       "Lời",
+       "Có hay không",
+       "instrumental, no vocals (không lời)"
+      ]
+     ],
+     "examples": [
+      {
+       "bad": "game music",
+       "good": "Epic orchestral battle music, tense build then triumphant hit, war drums and brass, fast 140 BPM, instrumental, no vocals.",
+       "why": "Bản tốt nêu không khí, nhạc cụ, tốc độ và lời."
+      },
+      {
+       "bad": "sword sound",
+       "good": "A single fast sword swoosh followed by a heavy metal impact on stone, short tail, no music.",
+       "why": "Tả đúng một sự kiện âm thanh, có vật liệu."
+      }
+     ],
+     "errors": [
+      [
+       "Giọng đọc sai tên riêng",
+       "Viết tên theo cách phát âm."
+      ],
+      [
+       "SFX lẫn nhạc",
+       "Ghi no music."
+      ],
+      [
+       "Nhạc đè lời",
+       "Giảm âm lượng nhạc khi dựng."
+      ],
+      [
+       "Không thấy công cụ trong Spaces",
+       "Node âm thanh mở dần, dùng công cụ riêng trên web."
+      ]
+     ],
+     "practice": "Làm 1 câu VO, 1 tiếng kiếm và 1 đoạn nhạc ngắn.",
+     "links": [
+      {
+       "n": "Audio Tools",
+       "u": "https://www.magnific.com/ai/docs/audio-tools"
+      },
+      {
+       "n": "Audio credits",
+       "u": "https://www.magnific.com/ai/docs/magnific-audio-credits"
+      },
+      {
+       "n": "AI Music Generator",
+       "u": "https://www.magnific.com/ai/music-generator"
+      }
+     ],
+     "video": ""
+    },
+    {
+     "id": "spaces-nguoi-moi",
+     "title": "Spaces cho người mới",
+     "level": "Nâng cao",
+     "time": "20 phút",
+     "goal": "Dựng được sơ đồ ảnh rồi thành video và chạy lại nhiều lần.",
+     "why": "Spaces giống dây chuyền: mỗi ô làm một việc, dây nối chuyển kết quả sang ô sau.",
+     "steps": [
+      [
+       "Tạo bảng",
+       "Vào magnific.com/pikaso/spaces, bấm New Space rồi Blank Space."
+      ],
+      [
+       "Bật hiện giá",
+       "Trong phần cài đặt, bật hiển thị giá credit."
+      ],
+      [
+       "Thêm ô ảnh",
+       "Nhấn phím cách, gõ Image Generator, nhấn Enter."
+      ],
+      [
+       "Viết lời nhắc",
+       "Gõ vào ô hoặc nối từ một ô Text."
+      ],
+      [
+       "Chạy",
+       "Bấm Run, chọn ảnh ưng."
+      ],
+      [
+       "Thêm ô video",
+       "Thêm Video Generator, kéo dây từ đầu ra ảnh sang đầu vào ảnh."
+      ],
+      [
+       "Chạy video",
+       "Viết lời nhắc chuyển động rồi bấm Run."
+      ],
+      [
+       "Thử biến thể",
+       "Đổi ảnh hoặc câu nhắc để ra bản khác. Ổn thì đóng thành Flow."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Nối nhầm đầu dây",
+       "Nối đầu ra ảnh vào đầu vào ảnh."
+      ],
+      [
+       "Chạy cả sơ đồ tốn credit",
+       "Chạy từng ô và xem giá."
+      ],
+      [
+       "Gói Free không tạo thêm bảng được",
+       "Free tối đa 3 Space, xóa bớt bảng cũ."
+      ]
+     ],
+     "practice": "Dựng sơ đồ 2 ô: tạo nhân vật rồi cho nhân vật quay đầu nhìn máy.",
+     "links": [
+      {
+       "n": "Getting Started with Spaces",
+       "u": "https://www.magnific.com/ai/docs/getting-started-with-spaces"
+      },
+      {
+       "n": "Nodes & connections in Spaces",
+       "u": "https://www.magnific.com/ai/docs/nodes-and-connections"
+      },
+      {
+       "n": "Create and run Flows",
+       "u": "https://www.magnific.com/ai/docs/flows"
+      }
+     ],
+     "video": "WmdkABEq3cs"
+    },
+    {
+     "id": "tiet-kiem-credit",
+     "title": "Tiết kiệm credit, Relax mode và lỗi hay gặp",
+     "level": "Cơ bản",
+     "time": "10 phút",
+     "goal": "Làm được nhiều bản thử hơn mà vẫn không hết credit sớm.",
+     "why": "Giống quay phim: diễn thử cho đúng rồi mới quay thật. Nháp bằng đồ rẻ, chốt mới dùng đồ đắt.",
+     "steps": [
+      [
+       "Nháp bằng ảnh",
+       "Chốt bố cục bằng ảnh trước, ảnh rẻ hơn video nhiều."
+      ],
+      [
+       "Dùng Relax mode",
+       "Ở Plus và Pro, Kling 2.5 và Nano Banana 2.1 tạo không trừ credit cả năm. Kling Image 4.0 chỉ tới 25/12."
+      ],
+      [
+       "Bật công tắc",
+       "Relax mode có thể đang tắt. Tìm công tắc và nhãn Free gens trong công cụ."
+      ],
+      [
+       "Thử clip ngắn, cỡ thấp",
+       "720p trước, 1080p sau."
+      ],
+      [
+       "Biết model đắt",
+       "Seedance 2.6 1080p 4.480 credit/4 giây, Kling 4.5 Preview 1080p 1.320/4 giây. Chỉ dùng cho cảnh quan trọng."
+      ],
+      [
+       "Nhớ API vẫn trừ credit",
+       "Lượt miễn phí chỉ tính trong app. Gọi qua API vẫn tốn credit."
+      ],
+      [
+       "Ghi sổ",
+       "Mỗi video ghi lời nhắc đã dùng và số credit để lần sau lặp lại."
+      ]
+     ],
+     "formula": [],
+     "examples": [],
+     "errors": [
+      [
+       "Tưởng model nào cũng miễn phí trong Relax mode",
+       "Chỉ vài model, xem lại trang giá vì danh sách thay đổi."
+      ],
+      [
+       "Bấm tạo nhiều lần khi chờ lâu",
+       "Kiểm lịch sử trước khi bấm lại."
+      ],
+      [
+       "Để trợ lý AI tự chạy qua MCP",
+       "Dặn ước tính giá và chờ bạn đồng ý."
+      ],
+      [
+       "Thiếu credit hoặc lỗi đăng nhập",
+       "Kiểm tra đúng email tài khoản rồi liên hệ hỗ trợ của Magnific."
+      ]
+     ],
+     "practice": "Lập kế hoạch cho một video 15 giây với ngân sách 3.000 credit.",
+     "links": [
+      {
+       "n": "Magnific Pricing",
+       "u": "https://www.magnific.com/pricing"
+      },
+      {
+       "n": "Free gens models in Relax mode",
+       "u": "https://www.magnific.com/ai/docs/unlimited-models"
+      },
+      {
+       "n": "Relax mode generations and editing",
+       "u": "https://www.magnific.com/ai/docs/unlimited-image-generations-and-editing"
+      }
+     ],
+     "video": ""
+    }
+   ]
+  }
+ ]
+}
