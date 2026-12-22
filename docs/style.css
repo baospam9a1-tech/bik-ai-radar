@@ -142,9 +142,7 @@ main>section>.sec{align-items:end;margin-bottom:clamp(22px,2.6vw,36px)}main>sect
 /* chuot */
 .stage .screen{inset:-22px;width:auto;height:auto;transform:translate3d(var(--dx,0),var(--dy,0),0)}.stage.playing .screen{inset:0;transform:none}
 .tile>.media,.gallery .media{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1)}.media.lit{transition-duration:.16s}.flow .tile>.media{transform:none}
-.media::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.26),transparent 46%)}.media.lit::before{opacity:1}.media button{z-index:2}
-#cur{position:fixed;left:0;top:0;z-index:25;pointer-events:none}#cur span{display:grid;place-items:center;width:86px;height:86px;margin:-43px;border-radius:50%;background:rgba(255,255,255,.94);color:#0a1112;font-size:.86rem;font-weight:600;scale:0;opacity:0;transition:scale .45s cubic-bezier(.2,.9,.2,1),opacity .25s}#cur.on span{scale:1;opacity:1}
-.flow,.door,a.media,.media button{cursor:none}@media(hover:none),(prefers-reduced-motion:reduce){.flow{cursor:grab}.door,a.media,.media button{cursor:pointer}}.flow a{cursor:pointer}
+.media button{z-index:2}
 /* chuyen canh */
 @property --wipe{syntax:"<number>";inherits:false;initial-value:0}
 .screen>.leave.iris{animation:w1 1.05s cubic-bezier(.6,0,.15,1) both;mask-image:radial-gradient(circle at var(--ix) var(--iy),transparent calc(var(--wipe)*150vmax),#000 calc(var(--wipe)*150vmax + 2px))}
@@ -193,3 +191,23 @@ main>section>.sec h2{font-size:clamp(2.1rem,1.1rem + 3.6vw,4.4rem);font-weight:4
 .shade{inset:-3px}
 h1,h2,h3,.say h2,.open b,.goal,.mark{word-spacing:.07em}.say h2,.lead .say h1{letter-spacing:-.045em}.head h1,.article>h1,main>section>.sec h2,.more-h,.goal{letter-spacing:-.032em!important}.tile h3{letter-spacing:-.012em!important}.brand{word-spacing:.02em}
 @media(max-width:900px){.search{flex:0 1 200px;margin-left:auto}.say{left:16px}.top{padding-inline:16px 8px}main{padding-inline:16px}}
+.water{position:absolute;width:0;height:0;pointer-events:none}
+.tile .media>img,.gallery .media>img{scale:1.07}
+.door.on>img,.door.on>video{scale:1.06}
+/* chu dong */
+.w{display:inline-block;white-space:nowrap}.fx i{display:inline-block;font-style:normal;white-space:pre;text-align:center;transform-origin:50% 90%;transition:transform .35s cubic-bezier(.2,.8,.2,1),font-weight .35s}
+.fx:not(.in,.fx-door) i{opacity:0}
+.fx-flip.in i{animation:cflip .85s cubic-bezier(.16,.84,.3,1) calc(var(--i)*32ms) backwards}@keyframes cflip{from{opacity:0;transform:perspective(500px) translateY(.35em) rotateX(-100deg)}}
+.fx-blur.in i{animation:cblur 1s cubic-bezier(.16,.84,.3,1) calc(var(--i)*26ms) backwards}@keyframes cblur{from{opacity:0;filter:blur(16px);translate:calc(var(--r)*.7em) calc(var(--r)*-.5em);scale:1.5}}
+.fx-rise.in i{animation:crise .9s cubic-bezier(.16,.84,.3,1) calc(var(--i)*34ms) backwards}@keyframes crise{from{opacity:0;translate:0 .9em;rotate:14deg}}
+.fx-drop.in i{animation:cdrop 1s calc(var(--i)*45ms) backwards}@keyframes cdrop{0%{opacity:0;translate:0 -1em;rotate:calc(var(--r)*28deg);animation-timing-function:cubic-bezier(.5,0,.9,.6)}45%{opacity:1;translate:0 0;rotate:0deg;animation-timing-function:cubic-bezier(.1,.6,.4,1)}65%{translate:0 -.17em;animation-timing-function:cubic-bezier(.6,0,.9,.5)}82%{translate:0 0}91%{translate:0 -.04em}100%{translate:0 0}}
+.fx i.code{color:var(--acc);font-weight:400}
+.say h2[data-fx],.say h1[data-fx]{animation:none}
+.fx-door i{opacity:0;translate:0 .8em;rotate:10deg;transition:opacity .2s,translate .2s,rotate .2s}.door.on .fx-door i{opacity:1;translate:0 0;rotate:0deg;transition:opacity .5s,translate .8s cubic-bezier(.16,.84,.3,1),rotate .8s cubic-bezier(.16,.84,.3,1);transition-delay:calc(.28s + var(--i)*28ms)}
+.roll{display:inline-block;overflow:hidden;vertical-align:bottom;line-height:1.5}.roll>span{position:relative;display:block;transition:translate .5s cubic-bezier(.2,.8,.2,1)}.roll>span::after{content:attr(data-t);content:attr(data-t)/"";position:absolute;left:0;top:100%;white-space:nowrap}a:hover>.roll>span{translate:0 -100%}
+.tile h3 a{background:linear-gradient(100deg,var(--ink) 42%,var(--acc) 50%,var(--ink) 58%) 100% 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important}.tile:hover h3 a{background-position:0 0;transition:background-position .9s cubic-bezier(.3,.6,.3,1)}
+.door::after{background:linear-gradient(0deg,rgba(0,0,0,.94),rgba(0,0,0,.78) 26%,transparent 62%)}
+@media(prefers-reduced-motion:reduce){.roll>span,.tile:hover h3 a{transition:none!important}}
+/* hinh Seedance co san chu: day chu trong hinh len tren ten bai */
+.door.on[href$="seedance-2-6"]>:is(img,video){scale:1.36;transform-origin:50% 100%}
+@media(max-width:640px){.door.on[href$="seedance-2-6"]>:is(img,video){scale:1.02;translate:-50% -67%;transform-origin:50% 50%;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}}
