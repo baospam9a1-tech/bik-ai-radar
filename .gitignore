@@ -2,3 +2,4 @@ __pycache__/
 *.tmp
 STATE.md
 .claude/
+_lam-viec/
