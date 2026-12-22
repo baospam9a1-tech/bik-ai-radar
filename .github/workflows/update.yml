@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 12
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,6 +43,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with: { path: docs }
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # GitHub co luc liet ke goi cham vai giay sau khi tai len: cho roi dang lai
+      - name: Cho roi dang lai
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: deploy2
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
       - name: Bao do neu thu thap that bai
         if: steps.collect.outcome == 'failure'
