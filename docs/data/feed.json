@@ -21,6 +21,23 @@
    }
   },
   {
+   "id": "comentr-com-aiml-01mae52zvhw781p059b8jc3b27",
+   "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "date": "2026-12-22T06:05:14Z",
+   "collected": "2026-12-22T07:54:01Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "273 điểm, 79 bình luận trên Hacker News.",
+   "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+   "video": null
+  },
+  {
    "id": "github-com-anthropics-claude-code-releases-tag-v2-1-355",
    "title": "Claude Code v2.1.355",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
@@ -4530,7 +4547,7 @@
    "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   }
  ]
 }
