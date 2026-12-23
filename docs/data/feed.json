@@ -1,6 +1,445 @@
 {
  "items": [
   {
+   "id": "github-com-anthropics-claude-code-releases-tag-v2-1-357",
+   "title": "Claude Code v2.1.357",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "date": "2026-12-23T03:05:04Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "claude-code",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "github-com-openai-codex-releases-tag-rust-v0-180-0",
+   "title": "Codex 0.180.0",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "date": "2026-12-23T01:49:09Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "codex",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "New Features Set reasoning effort with --effort in codex exec and codex review . Local runs also support --verbosity and --reasoning-summary . ( #68370 , #68374 , #68378 ) Control service tier, approval reviewer, web search, and memory reads directly from local codex exec commands. ( #68914 , #68935 , #68944 , #68947…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51016411",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "url": "https://news.ycombinator.com/item?id=51016411",
+   "date": "2026-12-23T00:28:03Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "341 điểm, 32 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-best-ai-image-background-removers",
+   "title": "7 Best AI Image Background Removers in 2027",
+   "url": "https://higgsfield.ai/blog/best-ai-image-background-removers",
+   "date": "2026-12-23T00:02:00Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "The best AI image background remover in 2027 is Higgsfield if you want to cut out a subject and keep editing it in Layers. Photoroom suits product sellers, Pixelcut offers a low-cost subscription for unlimited individual removals, Canva fits social design, and Slazzer sells credits through subscriptions or top-ups.…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/51578a575f3aca4455f92199bab8eaec3537b2fe-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "simonwillison-net-2026-dec-22-datasette-export-database",
+   "title": "datasette-export-database 0.3a3",
+   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+   "date": "2026-12-22T23:57:20Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "simonwillison-net-2026-dec-22-llm-anthropic",
+   "title": "llm-anthropic 0.32",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "date": "2026-12-22T23:53:09Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-best-platforms-to-use-nano-banana-3",
+   "title": "11 Best Platforms to Use Nano Banana 3",
+   "url": "https://higgsfield.ai/blog/best-platforms-to-use-nano-banana-3",
+   "date": "2026-12-22T23:07:00Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image",
+    "models"
+   ],
+   "summary": "Nano Banana 3 is available in the Gemini app, Google AI Studio and the Gemini API, Higgsfield, Google Flow, fal, Runway, OpenArt, Picsart, Dreamina, CapCut, and Artlist. Use the Gemini app or Flow to try it free. Build on the Gemini API, fal or Runway Dev. Pick Higgsfield for regular image work at up to 8K, and Flow,…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/06d6b6cb0cd2b4df8869bc697642b88876af0c2a-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "mistral-ai-pricing",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "url": "https://mistral.ai/pricing/",
+   "date": "2026-12-22T22:02:33Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "New Feature",
+   "fields": [
+    "models"
+   ],
+   "summary": "235 điểm, 54 bình luận trên Hacker News.",
+   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "video": null
+  },
+  {
+   "id": "skepticalscience-com-ai-worse-for-climate-html",
+   "title": "AI is worse for the climate than previously known",
+   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "date": "2026-12-22T21:02:33Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "229 điểm, 155 bình luận trên Hacker News.",
+   "image": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-ja10jidcrf8",
+   "title": "Create live music videos with Skydive",
+   "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+   "date": "2026-12-22T21:00:18Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "A live visualizer that you can edit in the moment, with Skydive in ChatGPT",
+   "image": "https://i.ytimg.com/vi/Ja10jidCRf8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Ja10jidCRf8"
+   }
+  },
+  {
+   "id": "novation-and-ai-models-and-research-google-deepmind-gemini-post-training-qa-melvin-johnson",
+   "title": "Google got Gemini back to the frontier",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "date": "2026-12-22T19:47:35Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "352 điểm, 158 bình luận trên Hacker News.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_Option_02_-_Upd.width-1300.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "QrN2frobK_E"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-3zat8cbqkqw",
+   "title": "What's new in ChatGPT for Financial Services",
+   "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+   "date": "2026-12-22T19:47:14Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "The next generation of ChatGPT for Financial Services is here, powered by GPT-6.3 Astra. With stronger financial reasoning, more precise search, and expanded financial data, investment teams can discover opportunities, understand what’s driving performance, and bring their analysis into Excel and PowerPoint. Learn…",
+   "image": "https://i.ytimg.com/vi/3Zat8CbqKqw/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "3Zat8CbqKqw"
+   }
+  },
+  {
+   "id": "blog-comfy-org-p-build-highly-detailed-worlds-with",
+   "title": "Build highly detailed worlds with Comfy Tatami and Comfy for Unreal Engine 5",
+   "url": "https://blog.comfy.org/p/build-highly-detailed-worlds-with",
+   "date": "2026-12-22T19:46:30Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "comfy",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image",
+    "gamedev"
+   ],
+   "summary": "Turn a prompt or a photo into an editable material in Unreal Engine 5.9, now on Windows and Apple Silicon Macs.",
+   "image": "https://substackcdn.com/image/fetch/$s_!XqyI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdc36d5ce-ba0b-4d1e-93a7-e0654e97db02_3840x1608.jpeg",
+   "video": null
+  },
+  {
+   "id": "com-european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports",
+   "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+   "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+   "date": "2026-12-22T19:33:21Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/europe_EU_logo.png",
+   "video": null
+  },
+  {
+   "id": "the-decoder-com-anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work",
+   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
+   "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+   "date": "2026-12-22T19:28:55Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
+   "video": null
+  },
+  {
+   "id": "humanparadox-org-i-do-not-consent-to-be-governed-by-ai-corporations",
+   "title": "I do not consent to be governed by AI corporations",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "date": "2026-12-22T19:28:08Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "434 điểm, 207 bình luận trên Hacker News.",
+   "image": "https://bearblog.dev/static/og-image.png",
+   "video": null
+  },
+  {
+   "id": "oder-com-vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help",
+   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+   "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+   "date": "2026-12-22T19:11:10Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-xbz1ygo2nh4",
+   "title": "What happens when writing code gets easy?",
+   "url": "https://www.youtube.com/watch?v=XBz1yGo2NH4",
+   "date": "2026-12-22T19:00:30Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Before ChatGPT launched, the founders of Qodo were already asking what would happen when AI wrote most of our software. Co-founder and CPO Dedy Kredo shares why they bet on code quality becoming one of the biggest challenges in software development.",
+   "image": "https://i.ytimg.com/vi/XBz1yGo2NH4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "XBz1yGo2NH4"
+   }
+  },
+  {
+   "id": "openai-com-index-chatgpt-financial-services-updates",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "date": "2026-12-22T19:00:00Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "github-com-anthropics-claude-code-releases-tag-v2-1-356",
+   "title": "Claude Code v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "date": "2026-12-22T18:45:18Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "claude-code",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "What's changed Bug fixes and reliability improvements",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-a3h2yuifmcg",
+   "title": "Why is AI moving so fast?",
+   "url": "https://www.youtube.com/watch?v=a3H2yuIFMCg",
+   "date": "2026-12-22T18:43:46Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Why does AI seem to be moving so fast? Hilary from Anthropic explains why AI progress feels sudden, and why each step forward has been bigger than the last. Almost any useful task is a chain of small steps, and it only succeeds if every step holds. So a small gain in reliability can suddenly unlock work AI couldn't do…",
+   "image": "https://i.ytimg.com/vi/a3H2yuIFMCg/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "a3H2yuIFMCg"
+   }
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51010756",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "date": "2026-12-22T18:13:58Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "497 điểm, 502 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51010557",
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "date": "2026-12-22T18:00:00Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "313 điểm, 167 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-vaaayhnblx4",
+   "title": "ComfyUI Affiliate Program 2027: Earn 25% Recurring Commission",
+   "url": "https://www.youtube.com/watch?v=VAAAYHnBlx4",
+   "date": "2026-12-22T17:55:51Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "image",
+    "video"
+   ],
+   "summary": "Earn 25% recurring commission for 6 months by sharing ComfyUI. The Comfy Affiliate Program is open for 2027. Apply here → [UTM short link] If you make ComfyUI tutorials, share workflows or create AI art and video content, you can now earn from every paid signup you refer. Free to join, with a 90-day cookie window, so…",
+   "image": "https://i.ytimg.com/vi/VAAAYHnBlx4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "VAAAYHnBlx4"
+   }
+  },
+  {
    "id": "claude-com-changelog-claude-opus-5-6-data-retention",
    "title": "Claude Opus 5.6 requires data retention by default",
    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
@@ -89,6 +528,23 @@
    "video": null
   },
   {
+   "id": "deepmind-google-blog-bringing-real-time-security-oversight-to-ai-agents",
+   "title": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-22T14:02:46Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "youtube-com-watch-v-papih-ji1he",
    "title": "Jared Kaplan and Dianne Penn: Building for the next model",
    "url": "https://www.youtube.com/watch?v=pApih-JI1hE",
@@ -107,6 +563,23 @@
     "type": "youtube",
     "id": "pApih-JI1hE"
    }
+  },
+  {
+   "id": "openai-com-index-openai-safety-cases-update",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "date": "2026-12-22T12:00:00Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+   "video": null
   },
   {
    "id": "the-decoder-com-how-to-prompt-claude-opus-5-6-according-to-anthropics-new-guide",
@@ -162,7 +635,8 @@
    ],
    "summary": "1099 điểm, 486 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "the-decoder-com-around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
@@ -214,7 +688,8 @@
    ],
    "summary": "942 điểm, 416 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "higgsfield-ai-blog-video-ads-small-business-ai",
@@ -270,6 +745,27 @@
    "summary": "What's changed Bug fixes and reliability improvements",
    "image": "",
    "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-how-to-generate-videos-meta-muse",
+   "title": "How to Generate Videos with Meta Muse: A Step-by-Step Guide",
+   "url": "https://higgsfield.ai/blog/how-to-generate-videos-meta-muse",
+   "date": "2026-12-22T04:58:00Z",
+   "collected": "2026-12-23T06:09:32Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Generate a video with sound in Meta's Muse Video 2.0 on Higgsfield: make a reference in Muse Image 2.0, write the prompt, check the result, edit, extend and use presets.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/a6a5fddcda312cfd5ef50164031d755fbd45ba2e-2720x1536.jpg",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/5a01e1ab36c09693ea3398a36484b6f4e4d571d1.mp4"
+   }
   },
   {
    "id": "youtube-com-watch-v-yomteglyce4",
@@ -1035,7 +1531,17 @@
    ],
    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
-   "video": null
+   "video": {
+    "type": "youtube",
+    "id": "LTjFyjJPhA0"
+   },
+   "also": [
+    {
+     "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+     "source": "openai-yt",
+     "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra"
+    }
+   ]
   },
   {
    "id": "openai-com-index-introducing-gpt-6-2-cyber",
