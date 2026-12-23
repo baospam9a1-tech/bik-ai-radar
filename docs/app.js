@@ -123,7 +123,7 @@ const P={
   sec('Học bốn nền tảng chính',laps(),MORE('academy'))+
   sec('Mới từ các hãng',`<div class="flow" tabindex="0" role="region" aria-label="Mới từ các hãng, dùng phím trái phải để lướt">${quick.map(mini).join('')}</div>`,MORE('moi'))+
   sec('Thử ngay hôm nay',doors(c.filter(x=>!top.includes(x)).sort((a,b)=>!!b.frame-!!a.frame).map(asHow)),MORE('cachdung'))+
-  sec('Đồ nghề miễn phí',shelf(D.free.items.slice(0,4)),MORE('mienphi'))+
+  (D.free.items.length?sec('Đồ nghề miễn phí',shelf(D.free.items.slice(0,4)),MORE('mienphi')):'')+
   sec('Creator đang dùng ra sao',comic(D.curated.cases.slice(0,4)),MORE('creator'))+`<footer class="end"><canvas class="sea" aria-hidden="true"></canvas><p class="mark">BIK AI Radar</p><div><p>Đọc được ${D.status.ok}/${D.status.total} nguồn, cập nhật ${ago(l)}. Tự chạy mỗi sáng và chiều.</p><div class="btns"><button class="btn" data-reload>Làm mới trang</button></div></div></footer>`},
  moi(){return head('Tất cả tin mới','Bài đã phân tích nằm trên, tin máy tự gom nằm dưới. Tin tự gom giữ tiêu đề gốc tiếng Anh.')+filters()+'<div id="list"></div>'},
  cachdung(){return head('Cách dùng từng tính năng','Từng bước cụ thể: cần gì, bấm vào đâu, lời nhắc mẫu và lỗi hay gặp.')+roster(D.curated.items.map(asHow))+sec('Quy trình ghép nhiều công cụ',wfs(),MORE('workflow'))},
@@ -227,8 +227,8 @@ function render(keep){const h=location.hash.slice(2).split('?')[0],[p,...r]=h.sp
  if(!keep&&last!==h){scrollTo(0,0);if(last!==null&&!q)main.focus({preventScroll:true})}last=h}
 const lost=()=>head('Không thấy trang này')+'<p><a href="#/">Về trang Hôm nay</a></p>';
 function menu(o){nav.classList.toggle('open',o);document.documentElement.classList.toggle('mo',o);$('#menu').setAttribute('aria-expanded',o)}
-async function load(fresh){const g=async n=>{const r=await fetch(`data/${n}.json`,{cache:fresh?'reload':'no-cache'});if(!r.ok)throw Error(n);return r.json()};
- const n=['feed','curated','compare','workflows','status','guides','hubs','academy','free'],v=await Promise.all(n.map(g));D=Object.fromEntries(n.map((k,i)=>[k,v[i]]))}
+async function load(fresh){const g=async(n,i=0)=>{try{const r=await fetch(`data/${n}.json`,{cache:fresh||i?'reload':'no-cache'});if(!r.ok)throw Error(n);return await r.json()}catch(e){if(i<3){await new Promise(f=>setTimeout(f,700*(i+1)));return g(n,i+1)}if(n==='free')return{items:[]};throw e}};
+ const n=['feed','curated','compare','workflows','status','guides','hubs','academy','free'],v=await Promise.all(n.map(k=>g(k)));D=Object.fromEntries(n.map((k,i)=>[k,v[i]]))}
 document.addEventListener('click',async e=>{const b=e.target.closest('button,a');if(!b)return;const d=b.dataset;
  if(d.done){const a=done(),y=a.includes(d.done);store.set('done',y?a.filter(z=>z!==d.done):[...a,d.done]);b.setAttribute('aria-pressed',!y);b.classList.toggle('pri',y);b.textContent=y?'Đánh dấu đã học':'Đã học xong'}
  else if('hubtab'in d){$(`[data-tab="${d.hubtab}"]`).click();$('.seg').scrollIntoView({behavior:calm?'auto':'smooth',block:'start'})}
@@ -343,4 +343,5 @@ let st;$('#q').addEventListener('input',()=>{clearTimeout(st);st=setTimeout(()=>
 let shot=null;
 addEventListener('click',e=>{const a=e.target.closest?.('a[href^="#/bai/"]');shot=a?(a.closest('.tile')?.querySelector('.media')||(a.matches('.door')?a:null)||(a.closest('.stage')&&$('.screen'))):null;const st=document.documentElement.style;st.setProperty('--cx',(e.clientX||innerWidth/2)+'px');st.setProperty('--cy',(e.clientY||0)+'px')},true);
 addEventListener('hashchange',()=>{const go=()=>render(location.hash.includes('?')&&last==='sosanh');if(calm||!document.startViewTransition||document.hidden)return go();if(shot?.isConnected)shot.style.viewTransitionName='shot';const had=shot;shot=null;document.documentElement.classList.toggle('morph',!!had);let to;const t=document.startViewTransition(()=>{go();to=had&&$('.article .screen');if(to)to.style.viewTransitionName='shot'});t.ready.catch(()=>{});t.finished.finally(()=>{if(to)to.style.viewTransitionName=''})});
-load().then(()=>render()).catch(()=>{main.innerHTML=head('Chưa tải được dữ liệu','Kiểm tra mạng rồi tải lại trang. Nếu vẫn lỗi, xem lần chạy gần nhất trên GitHub.')});
+const fail=()=>{main.innerHTML=head('Trang đang tải chậm','Bấm nút dưới đây để thử lại.')+'<button class="btn pri" data-reload>Thử lại</button>'};
+load().then(()=>render()).catch(fail);
