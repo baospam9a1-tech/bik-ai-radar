@@ -71,6 +71,9 @@ class Curated(unittest.TestCase):
         T = c_load(D, 'free.json')['items']; self.assertEqual(len({t['id'] for t in T}), len(T)); self.assertEqual(T, sorted(T, key=lambda t: 'free quota unsure'.split().index(t['level'])))
         for t in T:
             self.assertTrue(all(t.get(k) for k in 'id name what limit'.split()) and all(t[k].startswith('https://') for k in ('url', 'src')), t['id'])
+            self.assertTrue(t['plain'] and len(t['how']) >= 4, t['id']); m = t['demo']
+            if m and m['type'] == 'live': self.assertIn('/'.join(m['url'].split('/')[:3]), open(os.path.join(c.ROOT, 'docs', 'index.html'), encoding='utf-8').read(), t['id'])
+            elif m: self.assertTrue(m['by'] and (m.get('url') or m.get('id')), t['id'])
             self.assertIn(t['kind'], 'video image audio 3d code agent office research'.split()); self.assertIn(t['sell'], ['yes', 'no', 'unknown', None]); self.assertRegex(t['checked'], r'^\d{4}-\d\d-\d\d$')
         A = c_load(D, 'academy.json')['items']; self.assertEqual([a['id'] for a in A], [h['id'] for h in H['items']])
         for a in A:
