@@ -1,6 +1,208 @@
 {
  "items": [
   {
+   "id": "youtube-com-watch-v-6q3of2bvs8e",
+   "title": "Runway AI Tutorial for Beginners | Official 2027 Guide",
+   "url": "https://www.youtube.com/watch?v=6Q3Of2bVS8E",
+   "date": "2026-12-23T17:31:02Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "runway-yt",
+   "platform": "Runway",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Try Runway: https://app.runwayml.com Learn how to use Runway to create images and make your first AI video. In this beginner’s tutorial, I’ll show you how to achieve better results, faster. Chapters: 00:00 Getting started with Runway 00:37 Generating your first AI image 01:03 Models, settings and credits 01:21 Image…",
+   "image": "https://i.ytimg.com/vi/6Q3Of2bVS8E/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "6Q3Of2bVS8E"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-s2-liwei2cq",
+   "title": "This AI Model Makes The Most Cinematic AI Films I've Ever Seen (Muse Video 2 Tutorial)",
+   "url": "https://www.youtube.com/watch?v=s2-LIwEI2cQ",
+   "date": "2026-12-23T16:51:48Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "I made a cinematic AI film trailer in one Claude chat with Meta's Muse Video 2. The visuals, the edit and the sound, in one day. 👉 Try Muse Video 2 on Higgsfield: https://higgsfield.ai/ab/mkusbg 🔌 Higgsfield connector for ChatGPT: https://higgsfield.ai/ab/zoceag 📝 Open project with every take:…",
+   "image": "https://i.ytimg.com/vi/s2-LIwEI2cQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "s2-LIwEI2cQ"
+   }
+  },
+  {
+   "id": "creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
+   "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+   "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+   "date": "2026-12-23T15:45:06Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Open-source Release",
+   "fields": [
+    "audio",
+    "coding",
+    "agents"
+   ],
+   "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "53M1MRb08bw"
+   }
+  },
+  {
+   "id": "decoder-com-coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
+   "title": "Coding agents can pause their own work to rewrite the software that runs them",
+   "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+   "date": "2026-12-23T15:06:09Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
+   "video": null
+  },
+  {
+   "id": "ounces-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails-1485918-0-html",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "date": "2026-12-23T13:19:20Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "414 điểm, 124 bình luận trên Hacker News.",
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Claude-5.5-structured-output-guarantee-vs.-later-models-in-Anthropics-documentation.png",
+   "video": null
+  },
+  {
+   "id": "nghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses",
+   "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+   "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+   "date": "2026-12-23T12:10:16Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "New Feature",
+   "fields": [
+    "agents"
+   ],
+   "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2-1200x670.png",
+   "video": null
+  },
+  {
+   "id": "m-anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not",
+   "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+   "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+   "date": "2026-12-23T11:25:58Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_agents_anthropic-1200x675.png",
+   "video": null
+  },
+  {
+   "id": "simonwillison-net-2026-dec-23-boris-cherny",
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "date": "2026-12-23T10:29:47Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Creator Showcase",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51020354",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "date": "2026-12-23T08:57:45Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "440 điểm, 336 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "om-how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses",
+   "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+   "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+   "date": "2026-12-23T08:35:56Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_conjecture_proof.jpg",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51019938",
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "date": "2026-12-23T08:07:08Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "1387 điểm, 591 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "github-com-anthropics-claude-code-releases-tag-v2-1-357",
    "title": "Claude Code v2.1.357",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
@@ -50,7 +252,8 @@
    ],
    "summary": "341 điểm, 32 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "higgsfield-ai-blog-best-ai-image-background-removers",
@@ -71,6 +274,43 @@
    "video": null
   },
   {
+   "id": "openai-com-index-animating-worlds",
+   "title": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "date": "2026-12-23T00:00:00Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.openai.com/ctf-cdn/c1b47b69-e43f-4295-9a17-7978682536d5/43006d76-22f6-4321-bf00-e1253ade04b6.mp4"
+   }
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-23-2026",
+   "title": "Magnific API: See which creations you have downloaded",
+   "url": "https://docs.magnific.com/changelog/2026#december-23-2026",
+   "date": "2026-12-23T00:00:00Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Every creation the API returns now says in downloaded whether you have downloaded it at least once, next to liked and mine . Endpoints: GET /v2/creations , GET /v2/projects/project_reference/creations and GET /v2/search/creations return downloaded on each creation GET /v2/creations/creation_id returns downloaded on…",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "simonwillison-net-2026-dec-22-datasette-export-database",
    "title": "datasette-export-database 0.3a3",
    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -87,7 +327,8 @@
    ],
    "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "simonwillison-net-2026-dec-22-llm-anthropic",
@@ -105,7 +346,28 @@
    ],
    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-7pg-z45kmia",
+   "title": "Our $2 Million AI Filmmaking Workflow | Free 6-Hour Masterclass",
+   "url": "https://www.youtube.com/watch?v=7PG_z45KMiA",
+   "date": "2026-12-22T23:27:49Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Workflow",
+   "fields": [
+    "video"
+   ],
+   "summary": "We spent $2,000,000 figuring out AI filmmaking. Here’s all of it, free. A six-hour masterclass with our entire workflow, plus a surprise at the end.",
+   "image": "https://i.ytimg.com/vi/7PG_z45KMiA/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "7PG_z45KMiA"
+   }
   },
   {
    "id": "higgsfield-ai-blog-best-platforms-to-use-nano-banana-3",
@@ -385,6 +647,26 @@
    }
   },
   {
+   "id": "youtube-com-watch-v-tdh8tsm9qws",
+   "title": "How to Make Your Own Anime with Kling 4.5 in Higgsfield Anime Studio",
+   "url": "https://www.youtube.com/watch?v=tDh8Tsm9Qws",
+   "date": "2026-12-22T18:19:14Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "AI anime just passed 2 billion views, and now you can make your own in Anime Studio, powered by Kling 4.5. Here’s how: 1. Open Anime Studio on Higgsfield 2. Upload your photo 3. Choose your character and the anime style you want 4. Go to the video and describe your scene 5. Pick the style, speed and color 6. Hit…",
+   "image": "https://i.ytimg.com/vi/tDh8Tsm9Qws/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "tDh8Tsm9Qws"
+   }
+  },
+  {
    "id": "news-ycombinator-com-item-id-51010756",
    "title": "Ask HN: Are you going to stop using Claude at work?",
    "url": "https://news.ycombinator.com/item?id=51010756",
@@ -399,7 +681,8 @@
    ],
    "summary": "497 điểm, 502 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "news-ycombinator-com-item-id-51010557",
@@ -416,7 +699,8 @@
    ],
    "summary": "313 điểm, 167 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "youtube-com-watch-v-vaaayhnblx4",
@@ -542,7 +826,8 @@
    ],
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "youtube-com-watch-v-papih-ji1he",
@@ -636,7 +921,7 @@
    "summary": "1099 điểm, 486 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "the-decoder-com-around-9100-malicious-skills-trick-ai-agents-into-installing-malware",
@@ -689,7 +974,7 @@
    "summary": "942 điểm, 416 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "higgsfield-ai-blog-video-ads-small-business-ai",
@@ -824,6 +1109,23 @@
    ],
    "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "docs-magnific-com-changelog-2026-december-22-2026",
+   "title": "Magnific API: Heart any creation in a project you can access",
+   "url": "https://docs.magnific.com/changelog/2026#december-22-2026",
+   "date": "2026-12-22T00:00:00Z",
+   "collected": "2026-12-23T17:54:48Z",
+   "source": "magnific",
+   "platform": "Magnific",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "Endpoint: PUT /v2/creations/ /like sets or removes your heart on a creation, the same as the web app Behavior: Who : anyone with access to the creation’s project, not only its owner; a creation you cannot see is a 404 Where : the heart is always filed in the creation’s current project, the one project_reference…",
+   "image": "",
    "video": null
   },
   {

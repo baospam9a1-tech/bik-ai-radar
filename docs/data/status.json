@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-23T06:09:32Z",
- "lastSuccess": "2026-12-23T06:09:32Z",
- "ok": 23,
+ "lastRun": "2026-12-23T17:54:48Z",
+ "lastSuccess": "2026-12-23T17:54:48Z",
+ "ok": 24,
  "total": 26,
  "sources": {
   "openai": {
@@ -11,10 +11,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 2,
+   "new": 1,
    "seconds": 0.1,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "codex": {
@@ -24,10 +24,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 1,
-   "seconds": 0.5,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 0,
+   "seconds": 0.2,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "anthropic": {
@@ -39,8 +39,8 @@
    "error": null,
    "new": 0,
    "seconds": 0.1,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "claude-code": {
@@ -50,10 +50,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 2,
-   "seconds": 0.3,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 0,
+   "seconds": 0.2,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "higgsfield": {
@@ -63,10 +63,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 3,
-   "seconds": 0.1,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 0,
+   "seconds": 0.2,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "magnific": {
@@ -76,10 +76,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 0,
-   "seconds": 0.3,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 2,
+   "seconds": 0.2,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "deepmind": {
@@ -89,10 +89,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 1,
-   "seconds": 0.3,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 0,
+   "seconds": 2.4,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "google-ai": {
@@ -103,9 +103,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.2,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "seconds": 0.3,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "runway": {
@@ -117,8 +117,8 @@
    "error": null,
    "new": 0,
    "seconds": 0.3,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "bfl": {
@@ -129,9 +129,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.4,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "seconds": 0.3,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "elevenlabs": {
@@ -142,9 +142,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.3,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "seconds": 0.2,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "comfy": {
@@ -154,10 +154,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 1,
+   "new": 0,
    "seconds": 0.1,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "comfy-gh": {
@@ -168,9 +168,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.3,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "seconds": 0.5,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "hf-blog": {
@@ -181,9 +181,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.2,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "seconds": 0.1,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "hf-trend": {
@@ -194,9 +194,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.1,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "seconds": 0.0,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "simon": {
@@ -206,10 +206,10 @@
    "tier": "creator",
    "ok": true,
    "error": null,
-   "new": 2,
-   "seconds": 0.1,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 1,
+   "seconds": 0.2,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "decoder": {
@@ -219,10 +219,10 @@
    "tier": "press",
    "ok": true,
    "error": null,
-   "new": 3,
-   "seconds": 1.0,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 5,
+   "seconds": 0.7,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "hn": {
@@ -232,10 +232,10 @@
    "tier": "community",
    "ok": true,
    "error": null,
-   "new": 7,
-   "seconds": 2.5,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 3,
+   "seconds": 1.9,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "openai-yt": {
@@ -245,10 +245,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 4,
-   "seconds": 2.0,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 0,
+   "seconds": 0.1,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "claude-yt": {
@@ -258,10 +258,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 1,
-   "seconds": 4.6,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 0,
+   "seconds": 0.0,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "higgsfield-yt": {
@@ -269,13 +269,13 @@
    "platform": "Higgsfield",
    "type": "youtube",
    "tier": "official",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "new": 0,
-   "seconds": 7.3,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-22T17:59:13Z",
-   "fails": 1
+   "ok": true,
+   "error": null,
+   "new": 3,
+   "seconds": 0.0,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
+   "fails": 0
   },
   "magnific-yt": {
    "name": "Magnific (YouTube)",
@@ -283,12 +283,12 @@
    "type": "youtube",
    "tier": "official",
    "ok": false,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "error": "nguồn trả về rỗng",
    "new": 0,
-   "seconds": 7.1,
-   "lastTry": "2026-12-23T06:09:32Z",
+   "seconds": 3.2,
+   "lastTry": "2026-12-23T17:54:48Z",
    "lastOk": null,
-   "fails": 7
+   "fails": 8
   },
   "deepmind-yt": {
    "name": "Google DeepMind (YouTube)",
@@ -298,9 +298,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 2.4,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "seconds": 0.0,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "runway-yt": {
@@ -310,10 +310,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 0,
-   "seconds": 0.0,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 1,
+   "seconds": 0.1,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   },
   "kling-yt": {
@@ -324,10 +324,10 @@
    "ok": false,
    "error": "nguồn trả về rỗng",
    "new": 0,
-   "seconds": 7.6,
-   "lastTry": "2026-12-23T06:09:32Z",
+   "seconds": 3.3,
+   "lastTry": "2026-12-23T17:54:48Z",
    "lastOk": null,
-   "fails": 7
+   "fails": 8
   },
   "comfy-yt": {
    "name": "ComfyUI (YouTube)",
@@ -336,10 +336,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 1,
-   "seconds": 0.0,
-   "lastTry": "2026-12-23T06:09:32Z",
-   "lastOk": "2026-12-23T06:09:32Z",
+   "new": 0,
+   "seconds": 0.1,
+   "lastTry": "2026-12-23T17:54:48Z",
+   "lastOk": "2026-12-23T17:54:48Z",
    "fails": 0
   }
  },
@@ -517,6 +517,13 @@
   "sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
  ],
  "history": [
+  {
+   "at": "2026-12-23T17:54:48Z",
+   "ok": 24,
+   "total": 26,
+   "added": 16,
+   "success": true
+  },
   {
    "at": "2026-12-23T06:09:32Z",
    "ok": 23,
