@@ -15,6 +15,7 @@ Mở trang web. Muốn chạy trên máy: `python -m http.server -d docs 8791` r
 | `docs/data/curated.json` | Bài phân tích và case creator, viết tay |
 | `docs/data/guides.json` | Hướng dẫn từng bước cho mỗi bài phân tích |
 | `docs/data/hubs.json` | 4 nền tảng chính: phân tích, công cụ, giá, link hướng dẫn |
+| `docs/data/free.json` | Tủ đồ nghề miễn phí: mức miễn phí, quyền thương mại, nguồn, ngày kiểm |
 | `docs/data/academy.json` | Academy: bài học cho người mới, cách viết lời nhắc |
 | `docs/data/compare.json` | Bảng so sánh model |
 | `docs/data/workflows.json` | Thư viện workflow |
