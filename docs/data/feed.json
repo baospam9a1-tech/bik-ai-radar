@@ -1,6 +1,144 @@
 {
  "items": [
   {
+   "id": "youtube-com-watch-v-0r96qvzopfi",
+   "title": "Get the most out of GPT-6.3 Astra",
+   "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+   "date": "2026-12-24T17:00:02Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive…",
+   "image": "https://i.ytimg.com/vi/0R96QvzoPfI/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "0R96QvzoPfI"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-j8knw3nhabg",
+   "title": "Stop Editing the Same AI Image Over and Over | Higgsfield",
+   "url": "https://www.youtube.com/watch?v=J8kNw3NHAbg",
+   "date": "2026-12-24T16:00:09Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Five edits on the same image, and the face is ruined. It starts with a clean character sheet. Add glasses, change the texture of the face, then keep editing the result. After five passes the skin texture falls apart and the image isn’t usable. Put that into a video model and you lose consistency from shot to shot. The…",
+   "image": "https://i.ytimg.com/vi/J8kNw3NHAbg/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "J8kNw3NHAbg"
+   }
+  },
+  {
+   "id": "reddit-com-r-codex-s-tgrc4tzo4a",
+   "title": "OpenAI has banned composing music in Codex",
+   "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "date": "2026-12-24T12:47:51Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "audio",
+    "coding"
+   ],
+   "summary": "307 điểm, 171 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-ummc5henpc0",
+   "title": "40 Tries Failed. One Simple Map Fixed It | Higgsfield",
+   "url": "https://www.youtube.com/watch?v=UMMc5heNPC0",
+   "date": "2026-12-24T12:30:00Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Benchmark",
+   "fields": [
+    "video",
+    "image",
+    "models"
+   ],
+   "summary": "About 40 tries with a prompt, and the camera move still didn’t work. What worked was a map. Drop the image of your location into Claude and ask for a simple top-down view, with one object marked as an anchor. Then describe the camera path like a clock: it starts at five o’clock, goes around the arena, passes behind…",
+   "image": "https://i.ytimg.com/vi/UMMc5heNPC0/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "UMMc5heNPC0"
+   }
+  },
+  {
+   "id": "torwire-ai-article-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "date": "2026-12-24T11:33:09Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "783 điểm, 472 bình luận trên Hacker News.",
+   "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-t4ixplv-fse",
+   "title": "Same Prompt, but One Image Ruined the Video | Higgsfield",
+   "url": "https://www.youtube.com/watch?v=t4iXplV-FsE",
+   "date": "2026-12-24T08:30:02Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "If your location image is slop, your video will be slop too. Here are two generations made with the same prompt. Only the location image changed. With the bad one, the record breaks, the lights are off and the colors are off. With the clean one, the scene works. The video model doesn’t fix a bad input. It carries the…",
+   "image": "https://i.ytimg.com/vi/t4iXplV-FsE/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "t4iXplV-FsE"
+   }
+  },
+  {
+   "id": "reddit-com-r-codex-comments-1ysbqke-did-openai-just-ban-codex-from-composing-music",
+   "title": "Did OpenAI just ban Codex from composing music through code?",
+   "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+   "date": "2026-12-24T05:23:39Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "audio",
+    "coding"
+   ],
+   "summary": "184 điểm, 68 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "github-com-anthropics-claude-code-releases-tag-v2-1-358",
    "title": "Claude Code v2.1.358",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
@@ -17,6 +155,46 @@
    "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
    "image": "",
    "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-madwlxom2i0",
+   "title": "I Shot This AI Scene by Moving My Phone | Higgsfield",
+   "url": "https://www.youtube.com/watch?v=MaDwlxOM2I0",
+   "date": "2026-12-24T00:31:58Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "That shaky camera is real. It came from a phone. The room starts as gray boxes in Blender. Then a simple vibe-coded app connects the phone to Blender, so moving the phone moves the camera. Walk to the sink, turn to the right, and the previs gets a real handheld camera. It feels lively, and the final AI scene keeps…",
+   "image": "https://i.ytimg.com/vi/MaDwlxOM2I0/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "MaDwlxOM2I0"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-lsap0vryuvy",
+   "title": "Can’t Prompt a Camera Move? Use Gray Boxes | Higgsfield",
+   "url": "https://www.youtube.com/watch?v=lsap0vRYUVY",
+   "date": "2026-12-24T00:29:01Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Some camera moves won’t come from a prompt. This scene needed a character running while the camera follows in an orbit, starting super low and then rising. Getting that with just a prompt was a struggle. So the team built a simple previs in Blender first: gray boxes, basic blocking and the camera path. That previs…",
+   "image": "https://i.ytimg.com/vi/lsap0vRYUVY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "lsap0vRYUVY"
+   }
   },
   {
    "id": "github-com-comfy-org-comfyui-releases-tag-v0-50-0",
@@ -54,6 +232,26 @@
    "video": null
   },
   {
+   "id": "youtube-com-watch-v-wekj3qe5adm",
+   "title": "Holiday Fireplace with dots",
+   "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+   "date": "2026-12-23T20:25:21Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "A little company for your last few tasks of the year. Meet your dot in ChatGPT. https://chatgpt.com/get-dot/",
+   "image": "https://i.ytimg.com/vi/wEkJ3qe5adM/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "wEkJ3qe5adM"
+   }
+  },
+  {
    "id": "m-anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
    "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
    "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
@@ -72,6 +270,23 @@
    "video": null
   },
   {
+   "id": "e2b-dev-resources-firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "date": "2026-12-23T19:56:25Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "204 điểm, 95 bình luận trên Hacker News.",
+   "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+   "video": null
+  },
+  {
    "id": "news-ycombinator-com-item-id-51027707",
    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
    "url": "https://news.ycombinator.com/item?id=51027707",
@@ -86,7 +301,29 @@
    ],
    "summary": "519 điểm, 204 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "youtube-com-watch-v-hw7z91fmvyu",
+   "title": "What did you ship in 2026 that you’re most proud of?",
+   "url": "https://www.youtube.com/watch?v=HW7Z91FmVYU",
+   "date": "2026-12-23T19:01:17Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "audio",
+    "agents"
+   ],
+   "summary": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169…",
+   "image": "https://i.ytimg.com/vi/HW7Z91FmVYU/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "HW7Z91FmVYU"
+   }
   },
   {
    "id": "adriankrebs-ch-hn-lab-sentiment",
@@ -162,7 +399,8 @@
    ],
    "summary": "251 điểm, 340 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
@@ -239,6 +477,23 @@
    "video": null
   },
   {
+   "id": "wired-com-story-former-student-tricked-me-for-new-york-times-story-about-ai",
+   "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+   "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "date": "2026-12-23T12:35:09Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "162 điểm, 106 bình luận trên Hacker News.",
+   "image": "https://media.wired.com/photos/6b25c9d3442f1ff617e83b35/191:100/w_1280,c_limit/Science_A%20Former%20Student%20Tricked%20Me%20for%20a%20New%20York%20Times%20Story.%20But%20He%20Missed%20the%20Point_v2.jpg",
+   "video": null
+  },
+  {
    "id": "nghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses",
    "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
    "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
@@ -289,7 +544,7 @@
    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to…",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "news-ycombinator-com-item-id-51020354",
@@ -307,7 +562,7 @@
    "summary": "440 điểm, 336 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "om-how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses",
@@ -342,7 +597,7 @@
    "summary": "1387 điểm, 591 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "github-com-anthropics-claude-code-releases-tag-v2-1-357",
@@ -602,6 +857,23 @@
     "type": "youtube",
     "id": "Ja10jidCRf8"
    }
+  },
+  {
+   "id": "github-com-thom-heinrich-piratecontextprotocol",
+   "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "date": "2026-12-22T20:11:22Z",
+   "collected": "2026-12-24T17:47:10Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "197 điểm, 7 bình luận trên Hacker News.",
+   "image": "https://repository-images.githubusercontent.com/1504335604/73ba33aa-ee2a-469d-9307-54f9ce8651e9",
+   "video": null
   },
   {
    "id": "novation-and-ai-models-and-research-google-deepmind-gemini-post-training-qa-melvin-johnson",
