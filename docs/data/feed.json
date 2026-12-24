@@ -1,6 +1,111 @@
 {
  "items": [
   {
+   "id": "github-com-anthropics-claude-code-releases-tag-v2-1-358",
+   "title": "Claude Code v2.1.358",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "date": "2026-12-24T03:55:01Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "claude-code",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf * , instead of asking or refusing",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "github-com-comfy-org-comfyui-releases-tag-v0-50-0",
+   "title": "ComfyUI v0.50.0",
+   "url": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0",
+   "date": "2026-12-23T23:44:35Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "comfy-gh",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "image"
+   ],
+   "summary": "What's Changed Optimize resident quantized weights for GEMM by @rattus128 in #17861 Fix portable release CI. by @comfyanonymous in #18461 Update workflow templates to v0.11.136 by @comfyui-wiki in #18463 Use comfy-kitchen mesh ops on HIP as well as CUDA by @0xDELUXA in #17581 Support bundled DFlash M8/M16 decoding for…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-how-to-make-product-photos-with-ai",
+   "title": "How to Make Product Photos With AI",
+   "url": "https://higgsfield.ai/blog/how-to-make-product-photos-with-ai",
+   "date": "2026-12-23T23:15:00Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "To make product photos with AI, photograph your product clearly with a phone. In Higgsfield, hover over Studios and open Marketing Studio. Choose Image, add your product, pick a Product shot, Ads or Marketplace style, and add a Brand Kit if the template takes one. Then describe the background and light and click…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/90db9f306fffd0bf1c170258ed5bcaa674cd2c89-1920x1080.png",
+   "video": null
+  },
+  {
+   "id": "m-anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "date": "2026-12-23T20:23:10Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_agents-1200x678.png",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51027707",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "date": "2026-12-23T19:26:21Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "519 điểm, 204 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "adriankrebs-ch-hn-lab-sentiment",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "date": "2026-12-23T17:46:50Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "397 điểm, 186 bình luận trên Hacker News.",
+   "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+   "video": null
+  },
+  {
    "id": "youtube-com-watch-v-6q3of2bvs8e",
    "title": "Runway AI Tutorial for Beginners | Official 2027 Guide",
    "url": "https://www.youtube.com/watch?v=6Q3Of2bVS8E",
@@ -43,6 +148,23 @@
    }
   },
   {
+   "id": "news-ycombinator-com-item-id-51025030",
+   "title": "Tell HN: Anthropic doesn't need you forever",
+   "url": "https://news.ycombinator.com/item?id=51025030",
+   "date": "2026-12-23T16:13:27Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "251 điểm, 340 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
    "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
    "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
@@ -80,6 +202,23 @@
    ],
    "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents…",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
+   "video": null
+  },
+  {
+   "id": "fortressofdoors-com-the-great-ai-freakout-is-coming",
+   "title": "The great AI freakout is coming",
+   "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+   "date": "2026-12-23T13:24:42Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "194 điểm, 322 bình luận trên Hacker News.",
+   "image": "https://images.unsplash.com/photo-1517594422361-5eeb8ae275a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDF8fGZpcmV8ZW58MHx8fHwxNzk4MDA1NjEwfDA&ixlib=rb-4.1.0&q=80&w=2000",
    "video": null
   },
   {
@@ -149,7 +288,8 @@
    ],
    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to…",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "news-ycombinator-com-item-id-51020354",
@@ -166,7 +306,8 @@
    ],
    "summary": "440 điểm, 336 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "om-how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses",
@@ -200,7 +341,8 @@
    ],
    "summary": "1387 điểm, 591 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "github-com-anthropics-claude-code-releases-tag-v2-1-357",
@@ -253,7 +395,7 @@
    "summary": "341 điểm, 32 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "higgsfield-ai-blog-best-ai-image-background-removers",
@@ -311,6 +453,24 @@
    "video": null
   },
   {
+   "id": "openai-com-index-surprising-agent-behavior-in-eim1",
+   "title": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "date": "2026-12-23T00:00:00Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "openai",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "agents",
+    "models"
+   ],
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
    "id": "simonwillison-net-2026-dec-22-datasette-export-database",
    "title": "datasette-export-database 0.3a3",
    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
@@ -328,7 +488,7 @@
    "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "simonwillison-net-2026-dec-22-llm-anthropic",
@@ -347,7 +507,7 @@
    "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-7pg-z45kmia",
@@ -682,7 +842,7 @@
    "summary": "497 điểm, 502 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "news-ycombinator-com-item-id-51010557",
@@ -700,7 +860,7 @@
    "summary": "313 điểm, 167 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-vaaayhnblx4",
@@ -827,7 +987,7 @@
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-papih-ji1he",
@@ -5513,6 +5673,23 @@
     "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/FRa_vkmnYG_Xo-Bv/blog__antigravity_science__figure__04.mp4"
    },
    "tries": 2
+  },
+  {
+   "id": "huggingface-co-zai-org-glm-5-4",
+   "title": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "date": "2026-12-01T12:44:53Z",
+   "collected": "2026-12-24T06:16:21Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "models"
+   ],
+   "summary": "Model text-generation đang được quan tâm trên Hugging Face. 643 lượt thích, 328 lượt tải.",
+   "image": "",
+   "video": null
   },
   {
    "id": "youtube-com-watch-v-bok4ltxjghc",
