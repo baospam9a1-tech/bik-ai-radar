@@ -1,6 +1,214 @@
 {
  "items": [
   {
+   "id": "youtube-com-watch-v-4rxyg6ifek",
+   "title": "RUN:TIME Sakuga Results | 23 Winning Films, $200,000 in Prizes",
+   "url": "https://www.youtube.com/watch?v=-4rxYG6IfEk",
+   "date": "2026-12-25T17:00:06Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "The RUN:TIME Sakuga results are out: 96 hours to make an animated short One rule: something yellow on screen 23 winning films $200,000 in prizes Congratulations to every winner of RUN:TIME Sakuga, and thank you to everyone who submitted a film.",
+   "image": "https://i.ytimg.com/vi/-4rxYG6IfEk/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "-4rxYG6IfEk"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-25-pelican-brass-band",
+   "title": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "date": "2026-12-25T15:45:33Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-xfd-bosuudq",
+   "title": "Higgsfield x Claude Opus 5.6 | CGI and VFX",
+   "url": "https://www.youtube.com/watch?v=Xfd-BoSUuDQ",
+   "date": "2026-12-25T15:00:29Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "video",
+    "agents",
+    "models"
+   ],
+   "summary": "Meet Higgsfield x Claude Opus 5.6. The most capable Opus model yet, now for CGI and VFX. • Generate 3D assets • Set up camera and lighting • Simulate destruction, smoke and fire • Rig and animate faces Try now in Claude via Higgsfield MCP.",
+   "image": "https://i.ytimg.com/vi/Xfd-BoSUuDQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "Xfd-BoSUuDQ"
+   }
+  },
+  {
+   "id": "the-decoder-com-dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately",
+   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "date": "2026-12-25T14:43:05Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+   "video": null
+  },
+  {
+   "id": "he-decoder-com-openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web",
+   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "date": "2026-12-25T14:32:20Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern-1200x675.png",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-s5np1fzg-e4",
+   "title": "Can GPT-Ada Guess the Drawing Just by Watching the Artist’s Hand?",
+   "url": "https://www.youtube.com/watch?v=S5np1FZg_E4",
+   "date": "2026-12-25T13:00:02Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "We hid the drawing and showed GPT-Ada only the artist’s hand movements. Make your guess before we reveal the sketch. Watch the full GPT-Ada experiment in the related video.",
+   "image": "https://i.ytimg.com/vi/S5np1FZg_E4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "S5np1FZg_E4"
+   }
+  },
+  {
+   "id": "simonwillison-net-2026-dec-25-building-datasette-plugins",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "date": "2026-12-25T11:31:54Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON…",
+   "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-xhnzossjhka",
+   "title": "Higgsfield API Christmas Sale | Up to 55% Off",
+   "url": "https://www.youtube.com/watch?v=xHNZOssjHKA",
+   "date": "2026-12-25T11:00:17Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Higgsfield API Christmas Sale! 🎄 Up to 55% off API models, at the lowest prices on the market. Happy Wan: 55% off Muse Video 2.0: 50% off Seedance 2.6: 30% off Kling 4.5 Preview: 30% off Live now until January 1.",
+   "image": "https://i.ytimg.com/vi/xHNZOssjHKA/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "xHNZOssjHKA"
+   }
+  },
+  {
+   "id": "r-com-ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows",
+   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "date": "2026-12-25T10:15:53Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "video",
+    "agents"
+   ],
+   "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+   "video": null
+  },
+  {
+   "id": "decoder-com-new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text",
+   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "date": "2026-12-25T09:20:41Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "New Model",
+   "fields": [
+    "models"
+   ],
+   "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+   "video": null
+  },
+  {
+   "id": "ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds",
+   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+   "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+   "date": "2026-12-25T08:00:10Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Benchmark",
+   "fields": [
+    "agents",
+    "models"
+   ],
+   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
+   "video": null
+  },
+  {
    "id": "higgsfield-ai-blog-best-ai-video-makers-for-youtube",
    "title": "7 Best AI Video Makers for YouTube",
    "url": "https://higgsfield.ai/blog/best-ai-video-makers-for-youtube",
@@ -54,6 +262,23 @@
    "video": null
   },
   {
+   "id": "higgsfield-ai-blog-best-ai-video-platforms-brand-control",
+   "title": "9 Best AI Video Platforms for Brand Control",
+   "url": "https://higgsfield.ai/blog/best-ai-video-platforms-brand-control",
+   "date": "2026-12-24T22:12:00Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Compare 9 AI video platforms for brand control, including Canva, Higgsfield, Runway, and HeyGen, by brand kits, locks, roles, approval, and SSO.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/f77209bcff10daf81500844961e8f29751cd5786-2255x1274.png",
+   "video": null
+  },
+  {
    "id": "higgsfield-ai-blog-best-ai-video-mcp-servers",
    "title": "9 Best AI Video MCP Servers for Claude, ChatGPT and Cursor in 2027",
    "url": "https://higgsfield.ai/blog/best-ai-video-mcp-servers",
@@ -90,6 +315,26 @@
    "summary": "474 điểm, 208 bình luận trên Hacker News.",
    "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
    "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-prbxqed6o6i",
+   "title": "Why Everyone Can Tell Your Shot Is AI | Higgsfield",
+   "url": "https://www.youtube.com/watch?v=PRBXqeD6o6I",
+   "date": "2026-12-24T18:30:18Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "You look at a frame for one second and think: yeah, that’s AI. Here is what gives it away. Neon signs and a cyberpunk style. Weird lighting all over the frame. Skin that looks shiny and plasticky. Now compare it with a frame from our own generation. The light is beautiful, the composition is clean and there is real…",
+   "image": "https://i.ytimg.com/vi/PRBXqeD6o6I/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "PRBXqeD6o6I"
+   }
   },
   {
    "id": "youtube-com-watch-v-0r96qvzopfi",
@@ -171,7 +416,7 @@
    "summary": "307 điểm, 171 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-ummc5henpc0",
@@ -341,7 +586,7 @@
    "summary": "184 điểm, 68 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "github-com-anthropics-claude-code-releases-tag-v2-1-358",
@@ -662,6 +907,23 @@
    ],
    "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents…",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-fermionresearch-neutrino-2",
+   "title": "FermionResearch/Neutrino-2",
+   "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+   "date": "2026-12-23T13:48:21Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "models"
+   ],
+   "summary": "Model text-generation đang được quan tâm trên Hugging Face. 398 lượt thích, 5666 lượt tải.",
+   "image": "",
    "video": null
   },
   {
@@ -1901,6 +2163,23 @@
    ],
    "summary": "The best Grok Image (Grok Imagine) alternatives in 2027 are Higgsfield, ChatGPT, Google Gemini, Midjourney, Ideogram, Recraft, Adobe Firefly, Leonardo.ai and OpenArt. Higgsfield covers editing models, typography models and open-weight models in one place. ChatGPT and Google Gemini suit quick conversational edits.…",
    "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/2eabf096c53b594c2edec4aa8ec2263b278d0b2c-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-ista-daslab-muse-glimmer-1-5-30b-gsq-rco-gguf",
+   "title": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+   "date": "2026-12-21T21:54:26Z",
+   "collected": "2026-12-25T17:48:42Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 458 lượt thích, 737113 lượt tải.",
+   "image": "",
    "video": null
   },
   {
