@@ -1,6 +1,97 @@
 {
  "items": [
   {
+   "id": "higgsfield-ai-blog-best-ai-video-makers-for-youtube",
+   "title": "7 Best AI Video Makers for YouTube",
+   "url": "https://higgsfield.ai/blog/best-ai-video-makers-for-youtube",
+   "date": "2026-12-25T06:15:07Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Compare 7 AI video makers for YouTube, including OpusClip, Higgsfield, HeyGen, and Canva, for Shorts, faceless videos, thumbnails, editing, and price.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/8570a0ad5f94589c1c533bf5ee0aa94e7768df85-2720x1536.jpg",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-most-realistic-ai-photo-generators",
+   "title": "Most Realistic AI Photo Generators",
+   "url": "https://higgsfield.ai/blog/most-realistic-ai-photo-generators",
+   "date": "2026-12-25T00:08:00Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image",
+    "models"
+   ],
+   "summary": "Compare the most realistic AI photo generators: ChatGPT, Higgsfield, Google Gemini, Midjourney, and Adobe Firefly by model, realism tools, and cost.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/099e6e40cb005c73cf10997be9d2a57e3c69001b-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-arena-zero-contest-win-for-an-original",
+   "title": "Arena Zero Contest: Win $50,000 for an Original Episode",
+   "url": "https://higgsfield.ai/blog/arena-zero-contest-win-for-an-original",
+   "date": "2026-12-24T23:13:00Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Benchmark",
+   "fields": [
+    "video"
+   ],
+   "summary": "Higgsfield’s Arena Zero Contest offers a $50,000 cash prize for the best original episode set in the world of Arena Zero. Creators can continue the story or explore a new storyline featuring characters from the series. Each episode must be 5 to 15 minutes long and produced on Higgsfield, either individually or in…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/d1c919b7c3ad0267a1937c50abf5dd682da1bc2b-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-best-ai-video-mcp-servers",
+   "title": "9 Best AI Video MCP Servers for Claude, ChatGPT and Cursor in 2027",
+   "url": "https://higgsfield.ai/blog/best-ai-video-mcp-servers",
+   "date": "2026-12-24T21:34:03Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image",
+    "agents",
+    "models"
+   ],
+   "summary": "9 AI video MCP servers for Claude, ChatGPT and Cursor compared: Higgsfield, Krea, fal, Runway, OpenArt, Artlist, invideo, HeyGen, Kapwing on their ability to generate or edit videos and images, if they are hosted and official, if their documents set up for at least two servers, and how generations are billed.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/00cbcde2714f5d8c74a5542f22b11edf12545bef-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "github-com-openai-codex-issues-70477",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "date": "2026-12-24T20:02:13Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "audio",
+    "coding"
+   ],
+   "summary": "474 điểm, 208 bình luận trên Hacker News.",
+   "image": "https://opengraph.githubassets.com/ef2a03d4c7866ab14f1564c100d0ee642857e2e51f026def29d142a678cc35de/openai/codex/issues/70477",
+   "video": null
+  },
+  {
    "id": "youtube-com-watch-v-0r96qvzopfi",
    "title": "Get the most out of GPT-6.3 Astra",
    "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
@@ -43,6 +134,27 @@
    }
   },
   {
+   "id": "coder-com-how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool",
+   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+   "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "date": "2026-12-24T15:01:33Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code's creator Boris Cherny…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.de/wp-content/uploads/2026/12/cherny_explainer_example.mp4"
+   }
+  },
+  {
    "id": "reddit-com-r-codex-s-tgrc4tzo4a",
    "title": "OpenAI has banned composing music in Codex",
    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
@@ -58,7 +170,8 @@
    ],
    "summary": "307 điểm, 171 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "youtube-com-watch-v-ummc5henpc0",
@@ -83,6 +196,23 @@
    }
   },
   {
+   "id": "the-decoder-com-gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense",
+   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+   "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+   "date": "2026-12-24T11:46:27Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the cost. Access is limited to the Fairwind Program. The article Gemini Helium for…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
+   "video": null
+  },
+  {
    "id": "torwire-ai-article-jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
@@ -98,6 +228,80 @@
    "summary": "783 điểm, 472 bình luận trên Hacker News.",
    "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
    "video": null
+  },
+  {
+   "id": "thropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research",
+   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+   "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+   "date": "2026-12-24T11:23:16Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field. The provisions feed into a broader debate over trust that intensified after a…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
+   "video": null
+  },
+  {
+   "id": "decoder-com-openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai",
+   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+   "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+   "date": "2026-12-24T09:55:58Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+   "video": null
+  },
+  {
+   "id": "opic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop",
+   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+   "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "date": "2026-12-24T09:45:30Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
+   "video": null
+  },
+  {
+   "id": "the-decoder-com-chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks",
+   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "url": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "date": "2026-12-24T08:50:06Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Tutorial",
+   "fields": [
+    "gamedev",
+    "video",
+    "audio",
+    "coding"
+   ],
+   "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right in the prompt. Songs, singing, and voice cloning are still off-limits. The article ChatGPT and Codex…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/codex_sounds.mp4"
+   }
   },
   {
    "id": "youtube-com-watch-v-t4ixplv-fse",
@@ -136,7 +340,8 @@
    ],
    "summary": "184 điểm, 68 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "github-com-anthropics-claude-code-releases-tag-v2-1-358",
@@ -302,7 +507,24 @@
    "summary": "519 điểm, 204 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
+  },
+  {
+   "id": "emafor-com-article-12-23-2026-open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "date": "2026-12-23T19:17:45Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "models"
+   ],
+   "summary": "1337 điểm, 457 bình luận trên Hacker News.",
+   "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&w=1200&h=630&q=75&auto=format",
+   "video": null
   },
   {
    "id": "youtube-com-watch-v-hw7z91fmvyu",
@@ -400,7 +622,7 @@
    "summary": "251 điểm, 340 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
@@ -3231,6 +3453,23 @@
    ],
    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "image": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-unsloth-nemochonk-nano-95b-a7b-preview-gguf",
+   "title": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "date": "2026-12-18T11:27:26Z",
+   "collected": "2026-12-25T06:15:07Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "models"
+   ],
+   "summary": "Model chưa rõ loại đang được quan tâm trên Hugging Face. 584 lượt thích, 3033715 lượt tải.",
+   "image": "",
    "video": null
   },
   {
