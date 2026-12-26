@@ -1,6 +1,169 @@
 {
  "items": [
   {
+   "id": "he-decoder-com-dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+   "date": "2026-12-26T13:36:24Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-nano-banana-3-prompt-guide",
+   "title": "Nano Banana 3 Prompt Guide: 10 Prompts and Settings That Work",
+   "url": "https://higgsfield.ai/blog/nano-banana-3-prompt-guide",
+   "date": "2026-12-26T12:36:00Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Nano Banana 3 prompt guide: 10 tested prompts on Higgsfield, from portraits to posters and SVG logos, with exact settings, takes, and credit costs.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/17d61a47a84fa0ca11c66d5e27cbf2c5f48fc41e-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "an-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half",
+   "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+   "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+   "date": "2026-12-26T11:32:50Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
+   "video": null
+  },
+  {
+   "id": "libaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all",
+   "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+   "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+   "date": "2026-12-26T10:19:36Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "New Model",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.de/wp-content/uploads/2026/12/HappyShrimp-2.0-komprimiert.mp4"
+   }
+  },
+  {
+   "id": "decoder-com-tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
+   "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+   "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+   "date": "2026-12-26T09:48:43Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Open-source Release",
+   "fields": [
+    "agents",
+    "models"
+   ],
+   "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/tencent_Logo.png",
+   "video": null
+  },
+  {
+   "id": "ecoder-com-claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data",
+   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+   "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+   "date": "2026-12-26T09:34:32Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
+   "video": null
+  },
+  {
+   "id": "the-decoder-com-mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update",
+   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+   "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+   "date": "2026-12-26T09:34:13Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
+   "video": null
+  },
+  {
+   "id": "com-researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code",
+   "title": "Researchers test AI agents on cloning popular open-source software without source code",
+   "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+   "date": "2026-12-26T08:12:33Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Open-source Release",
+   "fields": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
+   "video": null
+  },
+  {
+   "id": "hers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact",
+   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+   "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+   "date": "2026-12-26T08:00:06Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
+   "video": null
+  },
+  {
    "id": "simonwillison-net-2026-dec-26-sholto-douglas",
    "title": "Quoting Sholto Douglas, Anthropic",
    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
@@ -15,7 +178,8 @@
    ],
    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly…",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "higgsfield-ai-blog-kling-ai-alternatives-2026",
@@ -72,6 +236,29 @@
    "video": {
     "type": "mp4",
     "url": "https://the-decoder.com/wp-content/uploads/2026/12/FlashCUA-Turning-Open-Source-VLMs-into-Real-Time-Computer-Use.mp4"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-n4be-8okrfy",
+   "title": "Add Sound Effects in Claude Opus 5.6 | Higgsfield MCP x Epidemic Sound",
+   "url": "https://www.youtube.com/watch?v=N4Be_8OKRfY",
+   "date": "2026-12-25T19:00:13Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "audio",
+    "agents",
+    "models"
+   ],
+   "summary": "Higgsfield MCP x Epidemic Sound Claude Opus 5.6 now adds sound effects to your videos, straight from Epidemic Sound’s library. Connect Higgsfield MCP, drop a clip into Claude and type /sfx. • Matching sound effects, in sync • Stem layers: audio, SFX and foley on separate tracks • Export as an editable timeline No…",
+   "image": "https://i.ytimg.com/vi/N4Be_8OKRfY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "N4Be_8OKRfY"
    }
   },
   {
@@ -166,7 +353,8 @@
    ],
    "summary": "283 điểm, 191 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "youtube-com-watch-v-xfd-bosuudq",
@@ -1894,6 +2082,23 @@
     "type": "youtube",
     "id": "pApih-JI1hE"
    }
+  },
+  {
+   "id": "huggingface-co-tencent-hy4-1-flash",
+   "title": "tencent/Hy4.1-flash",
+   "url": "https://huggingface.co/tencent/Hy4.1-flash",
+   "date": "2026-12-22T12:27:47Z",
+   "collected": "2026-12-26T16:52:13Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 385 lượt thích, 4769 lượt tải.",
+   "image": "",
+   "video": null
   },
   {
    "id": "openai-com-index-openai-safety-cases-update",
