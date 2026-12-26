@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-25T17:48:42Z",
- "lastSuccess": "2026-12-25T17:48:42Z",
- "ok": 24,
+ "lastRun": "2026-12-26T06:03:16Z",
+ "lastSuccess": "2026-12-26T06:03:16Z",
+ "ok": 20,
  "total": 26,
  "sources": {
   "openai": {
@@ -13,8 +13,8 @@
    "error": null,
    "new": 0,
    "seconds": 0.1,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "codex": {
@@ -25,9 +25,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.0,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.3,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "anthropic": {
@@ -39,8 +39,8 @@
    "error": null,
    "new": 0,
    "seconds": 0.1,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "claude-code": {
@@ -51,9 +51,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.0,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.1,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "higgsfield": {
@@ -63,10 +63,10 @@
    "tier": "official",
    "ok": true,
    "error": null,
-   "new": 1,
-   "seconds": 0.2,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "new": 3,
+   "seconds": 0.4,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "magnific": {
@@ -77,9 +77,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.2,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.3,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "deepmind": {
@@ -90,9 +90,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.2,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.1,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "google-ai": {
@@ -103,9 +103,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.3,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.2,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "runway": {
@@ -116,9 +116,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.3,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.2,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "bfl": {
@@ -129,9 +129,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.4,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.2,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "elevenlabs": {
@@ -142,9 +142,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.3,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.2,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "comfy": {
@@ -155,9 +155,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.2,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 0.1,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "comfy-gh": {
@@ -169,8 +169,8 @@
    "error": null,
    "new": 0,
    "seconds": 0.4,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "hf-blog": {
@@ -182,8 +182,8 @@
    "error": null,
    "new": 0,
    "seconds": 0.1,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "hf-trend": {
@@ -193,10 +193,10 @@
    "tier": "community",
    "ok": true,
    "error": null,
-   "new": 2,
-   "seconds": 0.1,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "new": 0,
+   "seconds": 0.0,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "simon": {
@@ -206,10 +206,10 @@
    "tier": "creator",
    "ok": true,
    "error": null,
-   "new": 2,
+   "new": 1,
    "seconds": 0.1,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "decoder": {
@@ -219,10 +219,10 @@
    "tier": "press",
    "ok": true,
    "error": null,
-   "new": 5,
-   "seconds": 1.0,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "new": 2,
+   "seconds": 0.5,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "hn": {
@@ -232,10 +232,10 @@
    "tier": "community",
    "ok": true,
    "error": null,
-   "new": 0,
-   "seconds": 3.0,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "new": 1,
+   "seconds": 12.4,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "openai-yt": {
@@ -247,8 +247,8 @@
    "error": null,
    "new": 0,
    "seconds": 0.1,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "claude-yt": {
@@ -256,26 +256,26 @@
    "platform": "Anthropic",
    "type": "youtube",
    "tier": "official",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
    "new": 0,
-   "seconds": 0.0,
-   "lastTry": "2026-12-25T17:48:42Z",
+   "seconds": 6.9,
+   "lastTry": "2026-12-26T06:03:16Z",
    "lastOk": "2026-12-25T17:48:42Z",
-   "fails": 0
+   "fails": 1
   },
   "higgsfield-yt": {
    "name": "Higgsfield (YouTube)",
    "platform": "Higgsfield",
    "type": "youtube",
    "tier": "official",
-   "ok": true,
-   "error": null,
-   "new": 5,
-   "seconds": 0.9,
-   "lastTry": "2026-12-25T17:48:42Z",
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "new": 0,
+   "seconds": 6.8,
+   "lastTry": "2026-12-26T06:03:16Z",
    "lastOk": "2026-12-25T17:48:42Z",
-   "fails": 0
+   "fails": 1
   },
   "magnific-yt": {
    "name": "Magnific (YouTube)",
@@ -285,10 +285,10 @@
    "ok": false,
    "error": "nguồn trả về rỗng",
    "new": 0,
-   "seconds": 3.9,
-   "lastTry": "2026-12-25T17:48:42Z",
+   "seconds": 3.2,
+   "lastTry": "2026-12-26T06:03:16Z",
    "lastOk": null,
-   "fails": 12
+   "fails": 13
   },
   "deepmind-yt": {
    "name": "Google DeepMind (YouTube)",
@@ -298,9 +298,9 @@
    "ok": true,
    "error": null,
    "new": 0,
-   "seconds": 0.8,
-   "lastTry": "2026-12-25T17:48:42Z",
-   "lastOk": "2026-12-25T17:48:42Z",
+   "seconds": 2.6,
+   "lastTry": "2026-12-26T06:03:16Z",
+   "lastOk": "2026-12-26T06:03:16Z",
    "fails": 0
   },
   "runway-yt": {
@@ -308,13 +308,13 @@
    "platform": "Runway",
    "type": "youtube",
    "tier": "official",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
    "new": 0,
-   "seconds": 0.2,
-   "lastTry": "2026-12-25T17:48:42Z",
+   "seconds": 6.8,
+   "lastTry": "2026-12-26T06:03:16Z",
    "lastOk": "2026-12-25T17:48:42Z",
-   "fails": 0
+   "fails": 1
   },
   "kling-yt": {
    "name": "Kling AI (YouTube)",
@@ -324,23 +324,23 @@
    "ok": false,
    "error": "nguồn trả về rỗng",
    "new": 0,
-   "seconds": 4.2,
-   "lastTry": "2026-12-25T17:48:42Z",
+   "seconds": 6.2,
+   "lastTry": "2026-12-26T06:03:16Z",
    "lastOk": null,
-   "fails": 12
+   "fails": 13
   },
   "comfy-yt": {
    "name": "ComfyUI (YouTube)",
    "platform": "ComfyUI",
    "type": "youtube",
    "tier": "official",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
    "new": 0,
-   "seconds": 0.0,
-   "lastTry": "2026-12-25T17:48:42Z",
+   "seconds": 6.8,
+   "lastTry": "2026-12-26T06:03:16Z",
    "lastOk": "2026-12-25T17:48:42Z",
-   "fails": 0
+   "fails": 1
   }
  },
  "skipped": [
@@ -517,6 +517,13 @@
   "sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
  ],
  "history": [
+  {
+   "at": "2026-12-26T06:03:16Z",
+   "ok": 20,
+   "total": 26,
+   "added": 7,
+   "success": true
+  },
   {
    "at": "2026-12-25T17:48:42Z",
    "ok": 24,

@@ -1,6 +1,119 @@
 {
  "items": [
   {
+   "id": "simonwillison-net-2026-dec-26-sholto-douglas",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "date": "2026-12-26T05:10:47Z",
+   "collected": "2026-12-26T06:03:16Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-kling-ai-alternatives-2026",
+   "title": "7 Best Kling AI Alternatives",
+   "url": "https://higgsfield.ai/blog/kling-ai-alternatives-2026",
+   "date": "2026-12-25T21:32:00Z",
+   "collected": "2026-12-26T06:03:16Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Compare 7 Kling AI alternatives, including Runway, Higgsfield, Google Flow, and Luma, by Kling 4.5 Preview access, clip length, and cost per clip.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/6fbdd21d555cb6e867dd58abfd033e81b89afa79-2720x1536.jpg",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-most-realistic-ai-video-generators",
+   "title": "7 Most Realistic AI Video Generators",
+   "url": "https://higgsfield.ai/blog/most-realistic-ai-video-generators",
+   "date": "2026-12-25T20:10:00Z",
+   "collected": "2026-12-26T06:03:16Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Compare 7 realistic AI video generators on Higgsfield, from Kling 4.5 Preview to Veo 3.1, in one penalty-kick test, with clip length and cost.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/e45c3494017fe4d739469d3a9bd7ad2cc12b9f99-1920x1080.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/460cfc98b229809080e7c9f241255574f189f0d9.mp4"
+   }
+  },
+  {
+   "id": "decoder-com-flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use",
+   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "date": "2026-12-25T19:35:47Z",
+   "collected": "2026-12-26T06:03:16Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Open-source Release",
+   "fields": [
+    "agents"
+   ],
+   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/FlashCUA-Turning-Open-Source-VLMs-into-Real-Time-Computer-Use.mp4"
+   }
+  },
+  {
+   "id": "e-decoder-com-nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes",
+   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "date": "2026-12-25T18:45:28Z",
+   "collected": "2026-12-26T06:03:16Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Open-source Release",
+   "fields": [
+    "video",
+    "coding",
+    "agents"
+   ],
+   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/Nanolize-Video-2.mp4"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-best-platforms-to-use-seedance-2-6",
+   "title": "9 Best Platforms to Use Seedance 2.6",
+   "url": "https://higgsfield.ai/blog/best-platforms-to-use-seedance-2-6",
+   "date": "2026-12-25T17:43:00Z",
+   "collected": "2026-12-26T06:03:16Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "You can run Seedance 2.6 on Higgsfield, Dreamina, Runway, fal, Picsart, HeyGen, OpenArt, Krea and BytePlus. All nine make clips of 4 to 30 seconds with native sound, and eight of the nine also offer the faster, cheaper Seedance 2.6 Flash. A 10-second 720p clip costs from about $2.32 on HeyGen to about $6 on OpenArt.…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/f31cd39154c842a2e5d15e7623667e493dcf7bd7-5760x3240.jpg",
+   "video": null
+  },
+  {
    "id": "youtube-com-watch-v-4rxyg6ifek",
    "title": "RUN:TIME Sakuga Results | 23 Winning Films, $200,000 in Prizes",
    "url": "https://www.youtube.com/watch?v=-4rxYG6IfEk",
@@ -36,6 +149,23 @@
    ],
    "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
    "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51050528",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "date": "2026-12-25T15:34:21Z",
+   "collected": "2026-12-26T06:03:16Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "283 điểm, 191 bình luận trên Hacker News.",
+   "image": "",
    "video": null
   },
   {
