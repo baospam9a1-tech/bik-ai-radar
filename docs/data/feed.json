@@ -1,6 +1,270 @@
 {
  "items": [
   {
+   "id": "higgsfield-ai-blog-why-ai-video-credits-run-out",
+   "title": "Why AI Video Credits Run Out So Fast: Costs by Model and How to Save",
+   "url": "https://higgsfield.ai/blog/why-ai-video-credits-run-out",
+   "date": "2026-12-27T05:54:04Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Why AI video credits run out so fast on Higgsfield: credit costs by model and resolution, where your credits go, how refunds work, and how to plan cheaper drafts.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/33fbce976246170ab90956efd9b41d0e4ce6e064-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-fxbmnn-fpti",
+   "title": "Claude Opus 5.6 Turns Drawings Into a Cartoon",
+   "url": "https://www.youtube.com/watch?v=fXbmNn-fPtI",
+   "date": "2026-12-27T02:00:32Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "coding",
+    "models"
+   ],
+   "summary": "Claude Opus 5.6 turns drawings into a cartoon. Watch a bat and a bird jump off a real sketchbook page and come to life in full color. Claude wrote the whole 2D animation as code. What would you draw first? Subscribe to Higgsfield AI for more animation. #Claude #Animation #Drawing",
+   "image": "https://i.ytimg.com/vi/fXbmNn-fPtI/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "fXbmNn-fPtI"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-inside-higgsfield-4-how-we-make-animated-films",
+   "title": "Inside Higgsfield #4: How We Make Animated Films",
+   "url": "https://higgsfield.ai/blog/inside-higgsfield-4-how-we-make-animated-films",
+   "date": "2026-12-27T00:05:00Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "How Higgsfield Animation makes animated films with drawing, 3D and AI: Kök Börü, Passport Rush, ITOKIRI and REC, told by Amina Ömirjan and Shakh Borboev.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/16b512e9b143866d340614aec1ad25c2d557535d-5760x3240.png",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-eomvtwq9ge4",
+   "title": "Claude Opus vs GPT Astra: 3D Helicopter Rescue",
+   "url": "https://www.youtube.com/watch?v=eomVtwq9GE4",
+   "date": "2026-12-26T20:31:08Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "Claude Opus vs GPT Astra: one 3D helicopter rescue over a night city, made by two AI models. Claude Opus 5.6 is on top, GPT-6.3 Astra is below. Watch both landings on the hospital roof, then say whose pilot you would trust. Subscribe to Higgsfield AI for the next round. #Claude #ChatGPT #3DAnimation",
+   "image": "https://i.ytimg.com/vi/eomVtwq9GE4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "eomVtwq9GE4"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-zxoz0cq-lz4",
+   "title": "I Used 10 Billion Tokens to Build One Game With Claude Opus 5.6",
+   "url": "https://www.youtube.com/watch?v=ZxOz0cq-Lz4",
+   "date": "2026-12-26T20:30:14Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "gamedev",
+    "models"
+   ],
+   "summary": "🎄 Christmas Sale, up to 70% off: https://higgsfield.ai/ab/ogbupi 👉 Connect Higgsfield to Claude: https://higgsfield.ai/ab/ixadev 📄 All Prompts: https://higgsfield.ai/ab/rmxjfy 🎮Subscribe to Stefan's channel: https://www.youtube.com/@stefan_3d_ai Opus 5.6 just came out and everybody's making games with it, so I gave it…",
+   "image": "https://i.ytimg.com/vi/ZxOz0cq-Lz4/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "ZxOz0cq-Lz4"
+   }
+  },
+  {
+   "id": "ecoder-com-anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "date": "2026-12-26T19:10:36Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "New Model",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-9-best-ai-video-generators-social-media",
+   "title": "9 Best AI Video Generators for Social Media Content",
+   "url": "https://higgsfield.ai/blog/9-best-ai-video-generators-social-media",
+   "date": "2026-12-26T19:00:00Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Compare 9 AI video generators for social media, including Higgsfield, Pika, HeyGen, and CapCut, by 9:16 output, captions, direct posting, and price.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/7517cf4a270d73087cb9717ee8ee90a59eb7f786-2720x1536.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/6f8d8138a6d2a2583a0fab614643078cee728103.mp4"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-ai-video-look-real-2026",
+   "title": "How to Make AI Video Look Real, Like It Was Filmed",
+   "url": "https://higgsfield.ai/blog/ai-video-look-real-2026",
+   "date": "2026-12-26T19:00:00Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video"
+   ],
+   "summary": "Make AI video look real: set the camera, light, lens and focus, give movement weight, sync sound, match color and add grain, with before-and-after prompts.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/0ddfd8e88f20187ad2abc986b9e38e0249329158-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-d8fatby3txq",
+   "title": "Claude vs GPT-Ada: Same Prompt, 3D Snail Forest",
+   "url": "https://www.youtube.com/watch?v=d8Fatby3TXQ",
+   "date": "2026-12-26T18:28:29Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "Claude vs GPT-Ada with the same prompt. Claude Opus 5.6 is on top, GPT-Ada is below, and each had one try to build a tiny 3D forest with a slug, a beetle and a snail. One of them took about 6 hours. The other took 20 minutes. Which one is which? Subscribe to Higgsfield AI for the next round. #Claude #GPTAda…",
+   "image": "https://i.ytimg.com/vi/d8Fatby3TXQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "d8Fatby3TXQ"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-best-platforms-to-use-gpt-image-2-6",
+   "title": "7 Best Platforms to Use GPT Image 2.6",
+   "url": "https://higgsfield.ai/blog/best-platforms-to-use-gpt-image-2-6",
+   "date": "2026-12-26T18:28:00Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image",
+    "models"
+   ],
+   "summary": "GPT Image 2.6 runs in ChatGPT and on six other platforms: Higgsfield, Krea, ImagineArt, Leonardo, fal, and Replicate. Six of the seven let you choose between the model’s two versions, Flare and Sunburst; ChatGPT chooses for you. For a free first test, start in ChatGPT. For 4K, GIFs, and SVGs in one image tool, use…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/760724e9cd4f164e69bb5d8b2b29cff5ea99783b-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51063812",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "date": "2026-12-26T17:23:59Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "171 điểm, 233 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-wqmj9xc1lai",
+   "title": "Can a robot be gentle?",
+   "url": "https://www.youtube.com/watch?v=WQMj9XC1LAI",
+   "date": "2026-12-26T16:33:33Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Plenty of robots are built to take care of people. At a community café in Japan, the people take care of the robot. They call it Sho-chan, and when it drifts into the air conditioning, someone comes to the rescue. Mingyang Xu made the floating fish, and he hopes it brings people together.",
+   "image": "https://i.ytimg.com/vi/WQMj9XC1LAI/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "WQMj9XC1LAI"
+   }
+  },
+  {
+   "id": "epoch-ai-data-insights-laptop-open-models-eci-gap",
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "date": "2026-12-26T16:19:19Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "915 điểm, 371 bình luận trên Hacker News.",
+   "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+   "video": null
+  },
+  {
+   "id": "futurism-com-artificial-intelligence-story-openai-going-rogue-daughter-bologna",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "date": "2026-12-26T15:20:23Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "253 điểm, 144 bình luận trên Hacker News.",
+   "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
+   "video": null
+  },
+  {
    "id": "he-decoder-com-dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
    "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
    "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
@@ -179,7 +443,7 @@
    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly…",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "higgsfield-ai-blog-kling-ai-alternatives-2026",
@@ -354,7 +618,7 @@
    "summary": "283 điểm, 191 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-xfd-bosuudq",
@@ -886,6 +1150,23 @@
     "type": "youtube",
     "id": "t4iXplV-FsE"
    }
+  },
+  {
+   "id": "huggingface-co-inclusionai-ling-3-3-flash",
+   "title": "inclusionAI/Ling-3.3-flash",
+   "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+   "date": "2026-12-24T06:30:25Z",
+   "collected": "2026-12-27T05:54:04Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "image"
+   ],
+   "summary": "Model image-text-to-text đang được quan tâm trên Hugging Face. 386 lượt thích, 1283 lượt tải.",
+   "image": "",
+   "video": null
   },
   {
    "id": "reddit-com-r-codex-comments-1ysbqke-did-openai-just-ban-codex-from-composing-music",
