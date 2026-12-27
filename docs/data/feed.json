@@ -1,6 +1,209 @@
 {
  "items": [
   {
+   "id": "youtube-com-watch-v-hwsaw6nxczy",
+   "title": "Claude Opus 5.6 vs GPT-6.3: 3D Bike Race",
+   "url": "https://www.youtube.com/watch?v=hwsaw6NxCzY",
+   "date": "2026-12-27T17:00:04Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "Claude Opus 5.6 vs GPT-6.3: could you outrun a ghost in a 3D bike race? Ride down the mountain with Claude Opus 5.6 (top) and GPT-6.3 Astra (bottom), then tell us which bike race animation you enjoyed more. Subscribe to Higgsfield AI for the next race. #Claude #ChatGPT #3DAnimation",
+   "image": "https://i.ytimg.com/vi/hwsaw6NxCzY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "hwsaw6NxCzY"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-mx0otbsdxe8",
+   "title": "A place where the little wins add up",
+   "url": "https://www.youtube.com/watch?v=mx0oTbSDXE8",
+   "date": "2026-12-27T16:46:20Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "It’s easy to forget the little wins throughout the year. That’s why Pete built a place where they all add up. Find Little Wins at claude.ai/explore and make it your own.",
+   "image": "https://i.ytimg.com/vi/mx0oTbSDXE8/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "mx0oTbSDXE8"
+   }
+  },
+  {
+   "id": "the-decoder-com-ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "date": "2026-12-27T15:09:44Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor-1200x675.png",
+   "video": null
+  },
+  {
+   "id": "deepmind-google-blog-dedicated-cryptanalysis-safeguards-for-gemini",
+   "title": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "date": "2026-12-27T14:50:31Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "deepmind",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "isoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "date": "2026-12-27T14:19:17Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Tutorial",
+   "fields": [
+    "models"
+   ],
+   "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-un81mb1rayu",
+   "title": "GPT-Ada Builds a 3D Parthenon From 10 Prompts",
+   "url": "https://www.youtube.com/watch?v=UN81mB1RAyU",
+   "date": "2026-12-27T13:15:10Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "GPT-Ada builds a 3D Parthenon from just 10 prompts. Step inside and see how the temple might have looked, with 46 Doric columns and a gold Athena 40 feet tall. What should it build next? Subscribe to Higgsfield AI to see it. #GPTAda #Parthenon #3D",
+   "image": "https://i.ytimg.com/vi/UN81mB1RAyU/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "UN81mB1RAyU"
+   }
+  },
+  {
+   "id": "r-com-openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem",
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "date": "2026-12-27T10:45:24Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions-1200x670.png",
+   "video": null
+  },
+  {
+   "id": "simonwillison-net-2026-dec-27-hn-51072289",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "date": "2026-12-27T10:05:56Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of…",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "the-decoder-com-tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "date": "2026-12-27T09:54:10Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "gamedev",
+    "image",
+    "coding",
+    "agents"
+   ],
+   "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company's own standard for usability. The article…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+   "video": null
+  },
+  {
+   "id": "com-pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
+   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "date": "2026-12-27T09:50:42Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "audio",
+    "coding"
+   ],
+   "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else relying solely on…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+   "video": null
+  },
+  {
+   "id": "nippon-com-en-articles-58275",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "date": "2026-12-27T09:16:39Z",
+   "collected": "2026-12-27T17:24:15Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "350 điểm, 208 bình luận trên Hacker News.",
+   "image": "https://nippon.ismcdn.jp/mwimgs/7/5/1200wm/img_75aa6ddbf4f1a92c8bc0b2d4735d5a3466906.jpg",
+   "video": null
+  },
+  {
    "id": "higgsfield-ai-blog-why-ai-video-credits-run-out",
    "title": "Why AI Video Credits Run Out So Fast: Costs by Model and How to Save",
    "url": "https://higgsfield.ai/blog/why-ai-video-credits-run-out",
@@ -208,7 +411,8 @@
    ],
    "summary": "171 điểm, 233 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "youtube-com-watch-v-wqmj9xc1lai",
