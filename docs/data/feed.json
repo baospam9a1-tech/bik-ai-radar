@@ -1,6 +1,125 @@
 {
  "items": [
   {
+   "id": "news-ycombinator-com-item-id-51080871",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "date": "2026-12-28T02:37:09Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "290 điểm, 84 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "twitter-com-addyosmani-status-2137276318526148657",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "date": "2026-12-28T02:32:15Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "891 điểm, 248 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "ropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+   "date": "2026-12-28T01:04:18Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "152 điểm, 8 bình luận trên Hacker News.",
+   "image": "https://kotaku.com/app/uploads/2026/07/terminator-2d-no-fate-1200x675.jpg",
+   "video": null
+  },
+  {
+   "id": "te-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+   "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+   "date": "2026-12-28T00:07:54Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "150 điểm, 4 bình luận trên Hacker News.",
+   "image": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/THREAT%20LEVEL%20DETECTED.jpeg",
+   "video": null
+  },
+  {
+   "id": "twitter-com-nicodalporto-status-2137242152950452287",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "date": "2026-12-27T23:05:55Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "241 điểm, 226 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "ft-com-content-919bc3ef-13a5-41d0-8871-afe4666240de",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "date": "2026-12-27T19:28:49Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "216 điểm, 154 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "com-google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+   "date": "2026-12-27T18:35:03Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The…",
+   "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
+   "video": null
+  },
+  {
    "id": "youtube-com-watch-v-hwsaw6nxczy",
    "title": "Claude Opus 5.6 vs GPT-6.3: 3D Bike Race",
    "url": "https://www.youtube.com/watch?v=hwsaw6NxCzY",
@@ -73,7 +192,8 @@
    ],
    "summary": "",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "isoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
@@ -90,6 +210,23 @@
    ],
    "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content…",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+   "video": null
+  },
+  {
+   "id": "epoch-ai-data-insights-nvidia-euv-capacity-share",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "date": "2026-12-27T13:29:24Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "393 điểm, 304 bình luận trên Hacker News.",
+   "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
    "video": null
   },
   {
@@ -146,7 +283,8 @@
    ],
    "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of…",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "the-decoder-com-tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds",
@@ -412,7 +550,7 @@
    "summary": "171 điểm, 233 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "youtube-com-watch-v-wqmj9xc1lai",
@@ -5108,6 +5246,23 @@
     "type": "youtube",
     "id": "_-gRj9e2M9U"
    }
+  },
+  {
+   "id": "huggingface-co-telegrammessenger-tinyasr",
+   "title": "TelegramMessenger/TinyASR",
+   "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+   "date": "2026-12-17T03:48:21Z",
+   "collected": "2026-12-28T06:48:34Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Model automatic-speech-recognition đang được quan tâm trên Hugging Face. 719 lượt thích, 0 lượt tải.",
+   "image": "",
+   "video": null
   },
   {
    "id": "youtube-com-watch-v-h-x2-rhfvxw",
