@@ -1,6 +1,78 @@
 {
  "items": [
   {
+   "id": "emeraldbook-org-news-dec-2526-2",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "date": "2026-12-29T04:13:21Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "241 điểm, 129 bình luận trên Hacker News.",
+   "image": "https://emeraldbook.org/wp-content/uploads/2026/12/amodei-altman.jpg",
+   "video": null
+  },
+  {
+   "id": "support-claude-com-en-articles-19289096-removing-a-fraud-prevention-test-from-claude",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "date": "2026-12-29T01:18:53Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "406 điểm, 277 bình luận trên Hacker News.",
+   "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-best-free-ai-video-generators",
+   "title": "10 Best Free AI Video Generators",
+   "url": "https://higgsfield.ai/blog/best-free-ai-video-generators",
+   "date": "2026-12-29T00:17:30Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "The best free AI video generator for daily short clips with sound is Google Flow, which offers 50 free credits a day. Synthesia and HeyGen suit avatar videos, while Google Vids and Adobe Firefly offer 1080p generation. Free access varies by tool, from recurring allowances to one-time credits and short trials. This…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/d3c49f06944eaa8c4a6aae905d528940de6fdc8e-2720x1536.jpg",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-how-to-master-ai-filmmaking",
+   "title": "How to Master AI Filmmaking in 2027: From Script to Final Cut (Full Guide)",
+   "url": "https://higgsfield.ai/blog/how-to-master-ai-filmmaking",
+   "date": "2026-12-28T22:18:32Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "To make an AI film in 2026 and 2027, work through six steps. Write the script and break it into shots, then create your characters and locations. Storyboard each scene, generate each scene in Cinema Studio 4.0, and add dialogue, sound and music. Finally, fix and assemble the film. Below, we take one finished scene…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/9e6d5da4d856c8d69bf5a7c56e91dfcecfef9e7c-2720x1536.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/b60bfb900b93f5afe0618d527212cec15459fd11.mp4"
+   }
+  },
+  {
    "id": "youtube-com-watch-v-vrq1ejsllka",
    "title": "Finding a new dwarf planet with Claude",
    "url": "https://www.youtube.com/watch?v=vRQ1ejsllKA",
@@ -21,6 +93,58 @@
    }
   },
   {
+   "id": "github-com-layoutxml-umber-finch-check",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "date": "2026-12-28T20:36:56Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "891 điểm, 307 bình luận trên Hacker News.",
+   "image": "https://opengraph.githubassets.com/c5d7d1aee4e439a3d0a7ec20039554a4ef190150fa805204ad621320044d3be3/LayoutXML/Umber-Finch-check",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-higgsfield-vs-kling-2026",
+   "title": "Higgsfield vs Kling: Plans, Pricing, and Kling 4.5 Compared",
+   "url": "https://higgsfield.ai/blog/higgsfield-vs-kling-2026",
+   "date": "2026-12-28T20:19:00Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "Higgsfield vs Kling: compare plans, Kling 4.5 Preview cost per clip, clip length, reference images, character consistency, and credit rules.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/1551173dea2789c0255437ad3069b97bcb6fba23-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "fredgao-com-p-inside-the-mind-of-a-deepseek-engineer",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "date": "2026-12-28T19:51:59Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "487 điểm, 248 bình luận trên Hacker News.",
+   "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+   "video": null
+  },
+  {
    "id": "the-decoder-com-vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows",
    "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
    "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
@@ -37,6 +161,23 @@
    ],
    "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count. More precise instructions boost the share of correct solutions by an average…",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding-1200x686.png",
+   "video": null
+  },
+  {
+   "id": "omputer-com-news-security-mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "date": "2026-12-28T18:06:20Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "159 điểm, 26 bình luận trên Hacker News.",
+   "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg",
    "video": null
   },
   {
@@ -276,7 +417,7 @@
    "summary": "290 điểm, 84 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "twitter-com-addyosmani-status-2137276318526148657",
@@ -294,7 +435,7 @@
    "summary": "891 điểm, 248 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "ropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
@@ -363,7 +504,7 @@
    "summary": "241 điểm, 226 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "ft-com-content-919bc3ef-13a5-41d0-8871-afe4666240de",
@@ -381,7 +522,7 @@
    "summary": "216 điểm, 154 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "higgsfield-ai-blog-higgsfield-genkai-live-to-anime",
@@ -6480,6 +6621,23 @@
    ],
    "summary": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "huggingface-co-neuphonic-neutts-mini-1",
+   "title": "neuphonic/neutts-mini-1",
+   "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+   "date": "2026-12-15T14:57:55Z",
+   "collected": "2026-12-29T07:17:12Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "audio"
+   ],
+   "summary": "Model text-to-speech đang được quan tâm trên Hugging Face. 635 lượt thích, 11747 lượt tải.",
+   "image": "",
    "video": null
   },
   {
