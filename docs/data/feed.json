@@ -1,6 +1,294 @@
 {
  "items": [
   {
+   "id": "the-decoder-com-hacker-steals-code-from-two-of-googles-gemini-ai-models",
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+   "date": "2026-12-29T17:35:23Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies facing similar…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-sqeemc14y4e",
+   "title": "Claude vs GPT-Ada: Giant 3D Domino Effect",
+   "url": "https://www.youtube.com/watch?v=SqeEmc14Y4E",
+   "date": "2026-12-29T16:35:47Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "Claude vs GPT-Ada: can a tiny domino bring down one as tall as a skyscraper? Watch the giant 3D domino effect by Claude Opus 5.6 (top) and GPT-Ada (bottom), then tell us which fall you liked more. Subscribe to Higgsfield AI for the next test. #Claude #GPTAda #Domino",
+   "image": "https://i.ytimg.com/vi/SqeEmc14Y4E/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "SqeEmc14Y4E"
+   }
+  },
+  {
+   "id": "github-com-simeronai-marlin",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "date": "2026-12-29T15:45:09Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "251 điểm, 69 bình luận trên Hacker News.",
+   "image": "https://opengraph.githubassets.com/e1a95597da4465f4a858dce0d367083e300a3c2415b72f44224decc4d2894151/simeronAI/marlin",
+   "video": null
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "date": "2026-12-29T15:00:00Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "New Feature",
+   "fields": [
+    "models"
+   ],
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "blog-google-innovation-and-ai-technology-ai-google-ai-updates-december-2026",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "date": "2026-12-29T15:00:00Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "google-ai",
+   "platform": "Google",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Here are Google’s latest AI updates from December 2026",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+   "video": null
+  },
+  {
+   "id": "twitter-com-dennisivy11-status-2137618379943084101",
+   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+   "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+   "date": "2026-12-29T14:26:54Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "597 điểm, 265 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-c9n5c7yo7mu",
+   "title": "Make a Wish | AI Animated Sci-Fi Thriller | Higgsfield Originals (2026)",
+   "url": "https://www.youtube.com/watch?v=C9n5c7YO7mU",
+   "date": "2026-12-29T14:21:21Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "👉Try Higgsfield Anime Studio: https://higgsfield.ai/ab/twjavk 🧩The Full Project: https://higgsfield.ai/ab/nhedcb Make a Wish is an animated sci-fi thriller made with Claude and Higgsfield Kling 4.5. A birthday picnic at dusk. Vera makes a wish. Something falls from the sky. And what climbs out of the crater never…",
+   "image": "https://i.ytimg.com/vi/C9n5c7YO7mU/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "C9n5c7YO7mU"
+   }
+  },
+  {
+   "id": "innovation-and-ai-technology-safety-security-unauthorized-exfiltration-testing-environment",
+   "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "date": "2026-12-29T14:16:35Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "1000 điểm, 556 bình luận trên Hacker News.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+   "video": null
+  },
+  {
+   "id": "ropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it",
+   "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+   "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+   "date": "2026-12-29T14:02:07Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter internal reviews as it…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+   "video": null
+  },
+  {
+   "id": "ystation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out-1488073-0-html",
+   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "date": "2026-12-29T11:37:46Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "567 điểm, 313 bình luận trên Hacker News.",
+   "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
+   "video": null
+  },
+  {
+   "id": "com-ai-artificial-intelligence-1063167-anthropic-claude-umber-finch-module-device-scanner",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "date": "2026-12-29T11:12:53Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "494 điểm, 200 bình luận trên Hacker News.",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+   "video": null
+  },
+  {
+   "id": "er-com-openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo",
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+   "date": "2026-12-29T11:00:10Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most investors are balking at the company's $1.25 trillion target valuation. Like…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+   "video": null
+  },
+  {
+   "id": "ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
+   "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+   "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+   "date": "2026-12-29T10:16:13Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Pricing Update",
+   "fields": [
+    "coding",
+    "agents",
+    "models"
+   ],
+   "summary": "Microsoft researchers let AI agents code without a boss. With an approach called SMAT, any agent can recruit a teammate as soon as it spots a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests, compared with 64 percent for fixed teams, and cost just over 40 percent less. Whether agent…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg",
+   "video": null
+  },
+  {
+   "id": "the-decoder-com-amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+   "title": "Amazon's Health AI points out potential security flaws in its own code",
+   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/",
+   "date": "2026-12-29T10:01:39Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Rein Security says it used plain English to get Amazon's health assistant to describe its code and flag a potential risk to patient data. Amazon says the researchers overstated the danger. The article Amazon's Health AI points out potential security flaws in its own code appeared first on The Decoder .",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png",
+   "video": null
+  },
+  {
+   "id": "coder-com-openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/",
+   "date": "2026-12-29T09:35:14Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "You can now develop and test iPhone and iPad apps in your browser with Codex Cloud. Interactive previews work on desktop and iPhone with ChatGPT Plus, Pro, and Business, no Xcode setup required. There's no preview for Android or Apple Watch apps, and you'll still need a Mac with Xcode to install your app. The article…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_ios_dev.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.com/wp-content/uploads/2026/12/cod_ios_app.mp4"
+   }
+  },
+  {
+   "id": "thereader-mitpress-mit-edu-ai-is-making-everything-sound-the-same",
+   "title": "AI is making everything sound the same",
+   "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+   "date": "2026-12-29T05:47:47Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "151 điểm, 80 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "emeraldbook-org-news-dec-2526-2",
    "title": "Every \"rogue AI\" incident was prompted to go rogue",
    "url": "https://emeraldbook.org/news/dec-2526-2/",
@@ -202,6 +490,23 @@
     "type": "youtube",
     "id": "FZJ11qdB0Lg"
    }
+  },
+  {
+   "id": "higgsfield-ai-blog-magi-2-5-on-higgsfield",
+   "title": "MAGI-2.5 on Higgsfield: Features, Settings and Pricing",
+   "url": "https://higgsfield.ai/blog/magi-2-5-on-higgsfield",
+   "date": "2026-12-28T16:26:00Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "MAGI-2.5 by Sand AI is on Higgsfield: 1080p clips of 4 to 30 seconds with sound, up to 70 references, Edit and Extend modes. What changed, settings and pricing.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/515ca542cd75d5faf4b2061012d7f48bdf729184-3302x1857.png",
+   "video": null
   },
   {
    "id": "blog-google-products-and-platforms-products-search-new-years-resolutions-tips-2027",
@@ -821,6 +1126,23 @@
    "video": null
   },
   {
+   "id": "m-content-www-us-en-newsroom-news-artificial-intelligence-gpu-d270-frontier-ai-models-html",
+   "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "date": "2026-12-27T04:46:00Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "150 điểm, 82 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "youtube-com-watch-v-fxbmnn-fpti",
    "title": "Claude Opus 5.6 Turns Drawings Into a Cartoon",
    "url": "https://www.youtube.com/watch?v=fXbmNn-fPtI",
@@ -901,6 +1223,23 @@
     "type": "youtube",
     "id": "ZxOz0cq-Lz4"
    }
+  },
+  {
+   "id": "bartkolendowski-com-writing-biology-is-not-math-html",
+   "title": "Biology won't fall to AI the way math did",
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "date": "2026-12-26T19:49:28Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "154 điểm, 253 bình luận trên Hacker News.",
+   "image": "https://bartkolendowski.com/content/images/biology-is-not-math-social.jpg",
+   "video": null
   },
   {
    "id": "ecoder-com-anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work",
@@ -4417,6 +4756,23 @@
    "image": "",
    "video": null,
    "tries": 2
+  },
+  {
+   "id": "huggingface-co-sand-ai-magi-2",
+   "title": "sand-ai/MAGI-2",
+   "url": "https://huggingface.co/sand-ai/MAGI-2",
+   "date": "2026-12-20T10:55:29Z",
+   "collected": "2026-12-29T18:51:58Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "video"
+   ],
+   "summary": "Model text-to-video đang được quan tâm trên Hugging Face. 449 lượt thích, 80 lượt tải.",
+   "image": "",
+   "video": null
   },
   {
    "id": "compute-cheap-models-deepseek-v4-1-flash",
