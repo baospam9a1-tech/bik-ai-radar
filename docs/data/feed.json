@@ -1,6 +1,133 @@
 {
  "items": [
   {
+   "id": "higgsfield-ai-blog-best-ai-image-generators-2026",
+   "title": "Best AI Image Generators",
+   "url": "https://higgsfield.ai/blog/best-ai-image-generators-2026",
+   "date": "2026-12-30T06:41:04Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "image",
+    "models"
+   ],
+   "summary": "Compare 10 AI image generators in 2026: ChatGPT, Higgsfield Soul 2.0, Ideogram, Gemini, Recraft, Adobe Firefly, Midjourney, FLUX, Canva more, with cost per image. For image quality, the best image generation models are GPT Image 2.6 Sunburst, Nano Banana 3, Seedream 5.5, FLUX 3.1 Image and Higgsfield Soul 2.0.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/33f75171284059f4223baad0d7e8310b66b11f80-2720x1536.png",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-higgsfield-ads-studio",
+   "title": "How to Make 100+ Ad Variations From One Product",
+   "url": "https://higgsfield.ai/blog/higgsfield-ads-studio",
+   "date": "2026-12-30T02:33:55Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "agents"
+   ],
+   "summary": "Higgsfield Ads Studio turns your website into finished static ads, copy, visuals, and brand style included. How it works, the workflow, and pricing. To make 100+ ad variations from one product on Higgsfield, use Ads Studio, Higgsfield’s AI ads agent: it generates up to 100 static ads in one request at 3.5 credits each…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/2f9f782f6c30e79d8850ff0e5c1e6d86dd5c6592-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "simonwillison-net-2026-dec-30-jarvis",
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "date": "2026-12-30T01:28:11Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "audio"
+   ],
+   "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-best-free-ai-image-generators",
+   "title": "10 Best Free AI Image Generators",
+   "url": "https://higgsfield.ai/blog/best-free-ai-image-generators",
+   "date": "2026-12-29T23:31:00Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Tutorial",
+   "fields": [
+    "video",
+    "image"
+   ],
+   "summary": "The best free AI image generator depends on what the free plan must cover. Leonardo AI, Krea and Bing Image Creator refresh their free allowances every day. For one workspace with Nano Banana Pro, FLUX.2 Pro and other leading models, start on Higgsfield’s free plan. This guide compares 10 free plans by usage limits,…",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/b60d462e534637920bc30b85908c711f324dfbf9-5760x3240.jpg",
+   "video": null
+  },
+  {
+   "id": "ecoder-com-someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai",
+   "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "date": "2026-12-29T19:06:07Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the \"grand unified theory of…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "zlm1aajH6gY"
+   }
+  },
+  {
+   "id": "higgsfield-ai-blog-best-runway-ml-alternatives",
+   "title": "10 Best RunwayML Alternatives",
+   "url": "https://higgsfield.ai/blog/best-runway-ml-alternatives",
+   "date": "2026-12-29T19:00:00Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Compare 10 RunwayML alternatives, including Higgsfield, Kling AI, Dreamina, and Google Flow, by video models, clip length, price, and free access.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/3fa1a05b2631a071a4403366fea1c6f480f1721c-2720x1536.jpg",
+   "video": null
+  },
+  {
+   "id": "osano-ai-words-anthropic-is-evil",
+   "title": "Why Anthropic is a bad company",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "date": "2026-12-29T18:35:08Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "680 điểm, 308 bình luận trên Hacker News.",
+   "image": "https://osano.ai/words/og/583fa2c2-e09d-45dd-8b9f-3be817b88a78.jpg",
+   "video": null
+  },
+  {
    "id": "the-decoder-com-hacker-steals-code-from-two-of-googles-gemini-ai-models",
    "title": "Hacker steals code from two of Google's Gemini AI models",
    "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
@@ -57,6 +184,23 @@
    "video": null
   },
   {
+   "id": "reddit-com-r-claudeai-comments-1ywd1n6-so-umber-finch-is-gone-but-what-is-glistening",
+   "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "date": "2026-12-29T15:18:47Z",
+   "collected": "2026-12-30T06:41:04Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "202 điểm, 27 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026",
    "title": "60 of our biggest announcements in 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
@@ -105,7 +249,8 @@
    ],
    "summary": "597 điểm, 265 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "youtube-com-watch-v-c9n5c7yo7mu",
@@ -286,7 +431,8 @@
    ],
    "summary": "151 điểm, 80 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "emeraldbook-org-news-dec-2526-2",
@@ -1140,7 +1286,8 @@
    ],
    "summary": "150 điểm, 82 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "youtube-com-watch-v-fxbmnn-fpti",
