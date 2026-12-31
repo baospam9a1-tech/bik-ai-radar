@@ -1,6 +1,40 @@
 {
  "items": [
   {
+   "id": "declauding-org",
+   "title": "Request Your Claude Data",
+   "url": "https://declauding.org/",
+   "date": "2026-12-31T04:22:03Z",
+   "collected": "2026-12-31T06:36:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "197 điểm, 21 bình luận trên Hacker News.",
+   "image": "https://declauding.org/social.png?v=3",
+   "video": null
+  },
+  {
+   "id": "natesilver-net-p-nobody-asked-for-this-ai-future",
+   "title": "Nobody asked for this AI future",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "date": "2026-12-30T20:14:05Z",
+   "collected": "2026-12-31T06:36:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "185 điểm, 202 bình luận trên Hacker News.",
+   "image": "https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg",
+   "video": null
+  },
+  {
    "id": "the-decoder-com-medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
    "title": "Medical journal NEJM AI makes AI checks a standard part of peer review",
    "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
@@ -15,6 +49,23 @@
    ],
    "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge in submissions. Under the new policy, AI tools may flag errors but not make…",
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical-1200x678.png",
+   "video": null
+  },
+  {
+   "id": "nytimes-com-2026-12-30-technology-ai-elon-musk-spacex-anthropic-openai-html",
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "date": "2026-12-30T18:09:34Z",
+   "collected": "2026-12-31T06:36:12Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "499 điểm, 408 bình luận trên Hacker News.",
+   "image": "",
    "video": null
   },
   {
@@ -108,7 +159,8 @@
    ],
    "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague…",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "the-decoder-com-anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
@@ -196,7 +248,8 @@
    ],
    "summary": "1217 điểm, 521 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "higgsfield-ai-blog-higgsfield-ads-studio",
@@ -233,7 +286,7 @@
    "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "higgsfield-ai-blog-best-free-ai-image-generators",
@@ -420,7 +473,7 @@
    "summary": "202 điểm, 27 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "blog-google-innovation-and-ai-technology-ai-google-announcements-recap-2026",
