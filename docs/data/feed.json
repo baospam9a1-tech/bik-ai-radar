@@ -1,6 +1,194 @@
 {
  "items": [
   {
+   "id": "money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+   "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+   "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+   "date": "2026-12-31T15:09:24Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "169 điểm, 172 bình luận trên Hacker News.",
+   "image": "https://247wallst.com/wp-content/uploads/2026/12/openai-lost-more-money-in-3-months-than-anthropic-featured-1798643780142.webp",
+   "video": null
+  },
+  {
+   "id": "the-decoder-com-thinking-in-the-age-of-its-technological-reproducibility",
+   "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+   "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "date": "2026-12-31T13:59:56Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "models"
+   ],
+   "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking-1200x675.png",
+   "video": null
+  },
+  {
+   "id": "ecoder-com-claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say",
+   "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+   "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "date": "2026-12-31T13:31:12Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+   "video": null
+  },
+  {
+   "id": "om-changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human",
+   "title": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+   "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+   "date": "2026-12-31T12:33:29Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+   "video": null
+  },
+  {
+   "id": "anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority",
+   "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+   "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+   "date": "2026-12-31T11:07:55Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png",
+   "video": null
+  },
+  {
+   "id": "washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first",
+   "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+   "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+   "date": "2026-12-31T09:55:57Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png",
+   "video": null
+  },
+  {
+   "id": "nt-sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "date": "2026-12-31T09:16:33Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "431 điểm, 448 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "github-com-davidbellamy-claude-sift-beacon-evidence",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "date": "2026-12-31T08:50:46Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "1242 điểm, 414 bình luận trên Hacker News.",
+   "image": "https://opengraph.githubassets.com/5624ca3fb86c1806f0fd6f1158be7eaea01edfd70bab3e436720d4a93a91dbee/DavidBellamy/claude-sift-beacon-evidence",
+   "video": null
+  },
+  {
+   "id": "higgsfield-ai-blog-best-ai-tools-for-tiktok-videos-and-ads",
+   "title": "10 Best AI Tools for TikTok Videos and Ads",
+   "url": "https://higgsfield.ai/blog/best-ai-tools-for-tiktok-videos-and-ads",
+   "date": "2026-12-31T08:06:00Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "10 AI tools for TikTok ads and organic videos compared: Higgsfield, TikTok Symphony, HeyGen, CapCut, OpusClip and more, with monthly plans from free to $59.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/afdae46e428bd43b6fa73793b68b17e2475f9d85-2720x1536.jpg",
+   "video": null
+  },
+  {
+   "id": "reclaimthenet-org-california-outlaws-ai-tools-without-image-tagging",
+   "title": "California outlaws free AI tools that won't tag your pictures",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "date": "2026-12-31T08:00:01Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "177 điểm, 95 bình luận trên Hacker News.",
+   "image": "https://media.reclaimthenet.org/images/2026/12/0AnYwyU09jLl.jpg",
+   "video": null
+  },
+  {
+   "id": "hallattorneys-com-dockets-anthropic",
+   "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "date": "2026-12-31T05:56:02Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "200 điểm, 47 bình luận trên Hacker News.",
+   "image": "https://www.hallattorneys.com/social-image",
+   "video": null
+  },
+  {
    "id": "declauding-org",
    "title": "Request Your Claude Data",
    "url": "https://declauding.org/",
@@ -18,6 +206,47 @@
    "video": null
   },
   {
+   "id": "youtube-com-watch-v-bkvr3oztdry",
+   "title": "ChatGPT vs Claude: 3D Giant Squid Animation",
+   "url": "https://www.youtube.com/watch?v=bkvr3OZtdRY",
+   "date": "2026-12-31T04:19:09Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "ChatGPT vs Claude: would you dive 6,000 meters down with a 3D giant squid? Watch the deep sea animation by Claude Opus 5.6 (top) and GPT-6.3 Astra (bottom), then pick your favorite dive. Subscribe to Higgsfield AI and choose what we test next. #ChatGPT #Claude #DeepSea",
+   "image": "https://i.ytimg.com/vi/bkvr3OZtdRY/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "bkvr3OZtdRY"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-jl8tox4ixlq",
+   "title": "Preview iOS apps in Codex Cloud",
+   "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+   "date": "2026-12-30T22:48:47Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "openai-yt",
+   "platform": "OpenAI",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required. Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business…",
+   "image": "https://i.ytimg.com/vi/jL8TOX4IxLQ/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "jL8TOX4IxLQ"
+   }
+  },
+  {
    "id": "natesilver-net-p-nobody-asked-for-this-ai-future",
    "title": "Nobody asked for this AI future",
    "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
@@ -33,6 +262,69 @@
    "summary": "185 điểm, 202 bình luận trên Hacker News.",
    "image": "https://substackcdn.com/image/fetch/$s_!nuEM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc566c602-3c6b-442c-827d-95b55a459454_5251x3501.jpeg",
    "video": null
+  },
+  {
+   "id": "youtube-com-watch-v-pl3zdgzep0w",
+   "title": "ASUS ProArt RTX Spark × ComfyUl: From First Reference to Final Frame",
+   "url": "https://www.youtube.com/watch?v=PL3zDgzep0w",
+   "date": "2026-12-30T19:24:55Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "comfy-yt",
+   "platform": "ComfyUI",
+   "tier": "official",
+   "category": "Workflow",
+   "fields": [
+    "image",
+    "video"
+   ],
+   "summary": "ProArt is designed for creators. The new ProArt laptop with RTX Spark brings ComfyUl artists the memory for larger models and complex workflows, wherever they work. ComfyUl gives you total control of generative Al. Choose your models, connect each step on one canvas, and direct the look, the motion and the final shot.…",
+   "image": "https://i.ytimg.com/vi/PL3zDgzep0w/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "PL3zDgzep0w"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-hktpwatevs0",
+   "title": "FAIRY TALES | The Darkest AI Anime | Higgsfield Originals (2026)",
+   "url": "https://www.youtube.com/watch?v=HkTPwAtEvs0",
+   "date": "2026-12-30T19:09:24Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "higgsfield-yt",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Creator Showcase",
+   "fields": [
+    "video",
+    "models"
+   ],
+   "summary": "🌸Try Higgsfield Anime Studio: https://higgsfield.ai/ab/mizfll Fairy Tales is an AI anime anthology of four dark stories made with Higgsfield Anime Studio powered by Kling 4.5 and Claude Opus 5.6. Links: 💬 Discord: https://discord.gg/higgsfield 🐦 Twitter / X: https://x.com/higgsfield_ai 📸 Instagram:…",
+   "image": "https://i.ytimg.com/vi/HkTPwAtEvs0/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "HkTPwAtEvs0"
+   }
+  },
+  {
+   "id": "youtube-com-watch-v-zr6kxzhltu0",
+   "title": "Preserving Japanese woodworking with Claude",
+   "url": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
+   "date": "2026-12-30T18:25:12Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "claude-yt",
+   "platform": "Anthropic",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "agents",
+    "models"
+   ],
+   "summary": "Over 1,300 years ago, Hida was the only province in Japan that paid its taxes in skill. Every year, around 100 of its most highly skilled carpenters traveled to the capital to build palaces and temples via a technique known as kigumi, joining wood to wood without nails or glue. Today, the craft is rapidly…",
+   "image": "https://i.ytimg.com/vi/zr6kxzhLTU0/hqdefault.jpg",
+   "video": {
+    "type": "youtube",
+    "id": "zr6kxzhLTU0"
+   }
   },
   {
    "id": "the-decoder-com-medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review",
@@ -66,6 +358,25 @@
    ],
    "summary": "499 điểm, 408 bình luận trên Hacker News.",
    "image": "",
+   "video": null,
+   "tries": 1
+  },
+  {
+   "id": "higgsfield-ai-blog-best-elevenlabs-alternatives",
+   "title": "8 Best ElevenLabs Alternatives",
+   "url": "https://higgsfield.ai/blog/best-elevenlabs-alternatives",
+   "date": "2026-12-30T17:37:00Z",
+   "collected": "2026-12-31T18:48:30Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Pricing Update",
+   "fields": [
+    "video",
+    "audio"
+   ],
+   "summary": "Compare 8 ElevenLabs alternatives, including Higgsfield, HeyGen, Murf AI, and MiniMax Audio, by speech models, languages, voice cloning, and price.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/792b11ca180a0970a9371dc04c1ec61e6f357198-5760x3240.jpg",
    "video": null
   },
   {
@@ -160,7 +471,7 @@
    "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague…",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "the-decoder-com-anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6",
@@ -249,7 +560,7 @@
    "summary": "1217 điểm, 521 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "higgsfield-ai-blog-higgsfield-ads-studio",
