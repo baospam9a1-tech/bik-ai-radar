@@ -1,6 +1,148 @@
 {
  "items": [
   {
+   "id": "m-hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
+   "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+   "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "date": "2027-01-01T17:12:50Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Pricing Update",
+   "fields": [
+    "agents"
+   ],
+   "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases,…",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas-1200x678.png",
+   "video": null
+  },
+  {
+   "id": "e-decoder-com-spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "date": "2027-01-01T16:01:51Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "New Feature",
+   "fields": [
+    "coding"
+   ],
+   "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic appeared first on…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.com/wp-content/uploads/2027/01/Introducing-Grok-5-1.mp4"
+   }
+  },
+  {
+   "id": "timjansen-id-p-feed-post-21",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "date": "2027-01-01T15:42:20Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "166 điểm, 116 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "thereader-mitpress-mit-edu-silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "date": "2027-01-01T15:04:49Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "334 điểm, 261 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "er-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training",
+   "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+   "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "date": "2027-01-01T14:58:32Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Pricing Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: River-1 marks River…",
+   "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://the-decoder.com/wp-content/uploads/2027/01/river-1_trailer.mp4"
+   }
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51145835",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "date": "2027-01-01T12:02:37Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "381 điểm, 241 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "er-com-openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "date": "2027-01-01T09:01:47Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after mocking Anthropic,…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "video": null
+  },
+  {
+   "id": "er-com-anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift",
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "date": "2027-01-01T08:01:11Z",
+   "collected": "2027-01-01T18:52:48Z",
+   "source": "decoder",
+   "platform": "Press",
+   "tier": "press",
+   "category": "Tutorial",
+   "fields": [
+    "models"
+   ],
+   "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Claude data leak…",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+   "video": null
+  },
+  {
    "id": "broligarchy-substack-com-p-ai-isnt-out-of-control-its-ceos-are",
    "title": "AI isn't out of control. Its CEOs are",
    "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
@@ -15,7 +157,8 @@
    ],
    "summary": "156 điểm, 38 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "rg-content-article-honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -32,7 +175,8 @@
    ],
    "summary": "177 điểm, 127 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "news-ycombinator-com-item-id-51139409",
@@ -49,7 +193,8 @@
    ],
    "summary": "276 điểm, 170 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
@@ -170,7 +315,7 @@
    "summary": "431 điểm, 448 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "github-com-davidbellamy-claude-sift-beacon-evidence",
