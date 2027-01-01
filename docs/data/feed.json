@@ -1,6 +1,57 @@
 {
  "items": [
   {
+   "id": "broligarchy-substack-com-p-ai-isnt-out-of-control-its-ceos-are",
+   "title": "AI isn't out of control. Its CEOs are",
+   "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+   "date": "2027-01-01T01:20:18Z",
+   "collected": "2027-01-01T07:04:45Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "156 điểm, 38 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "rg-content-article-honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "date": "2026-12-31T22:05:10Z",
+   "collected": "2027-01-01T07:04:45Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Research",
+   "fields": [
+    "models"
+   ],
+   "summary": "177 điểm, 127 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51139409",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "date": "2026-12-31T22:05:00Z",
+   "collected": "2027-01-01T07:04:45Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "276 điểm, 170 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
    "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
@@ -118,7 +169,8 @@
    ],
    "summary": "431 điểm, 448 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "github-com-davidbellamy-claude-sift-beacon-evidence",
@@ -357,9 +409,9 @@
     "models"
    ],
    "summary": "499 điểm, 408 bình luận trên Hacker News.",
-   "image": "",
+   "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-facebookJumbo.jpg",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "higgsfield-ai-blog-best-elevenlabs-alternatives",
@@ -598,6 +650,23 @@
    "image": "",
    "video": null,
    "tries": 2
+  },
+  {
+   "id": "huggingface-co-blog-agentic-resource-discovery",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "url": "https://huggingface.co/blog/agentic-resource-discovery",
+   "date": "2026-12-30T00:00:00Z",
+   "collected": "2027-01-01T07:04:45Z",
+   "source": "hf-blog",
+   "platform": "Hugging Face",
+   "tier": "official",
+   "category": "Open-source Release",
+   "fields": [
+    "agents"
+   ],
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+   "video": null
   },
   {
    "id": "higgsfield-ai-blog-best-free-ai-image-generators",
