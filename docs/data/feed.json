@@ -1,6 +1,64 @@
 {
  "items": [
   {
+   "id": "higgsfield-ai-blog-best-automated-content-creation-tools",
+   "title": "10 Best Automated Content Creation Tools",
+   "url": "https://higgsfield.ai/blog/best-automated-content-creation-tools",
+   "date": "2027-01-02T00:49:00Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "higgsfield",
+   "platform": "Higgsfield",
+   "tier": "official",
+   "category": "Product Update",
+   "fields": [
+    "video"
+   ],
+   "summary": "Compare 10 automated content creation tools for daily videos on TikTok, Reels and LinkedIn: Higgsfield Supercomputer, Buffer, OpusClip, Predis.ai and more.",
+   "image": "https://higgsfield.ai/cdn-cgi/image/fit=scale-down,format=jpeg,onerror=redirect,width=1200,quality=85/https://cdn.sanity.io/images/s479xw3z/production/65d48de455271ab8f98b59f43966b3a0615afba9-2720x1536.png",
+   "video": {
+    "type": "mp4",
+    "url": "https://cdn.sanity.io/files/s479xw3z/production/389facd8633d5f581f1738b7adf0527b4a62baec.mp4"
+   }
+  },
+  {
+   "id": "simonwillison-net-2027-jan-1-2026-in-llms",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "date": "2027-01-01T23:58:18Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "simon",
+   "platform": "Creator",
+   "tier": "creator",
+   "category": "Product Update",
+   "fields": [
+    "coding",
+    "agents"
+   ],
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer…",
+   "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+   "video": {
+    "type": "mp4",
+    "url": "https://static.simonwillison.net/static/cors-allow/2026/fits-in-grand-canyon.mp4"
+   }
+  },
+  {
+   "id": "arxiv-org-abs-2612-49265",
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "date": "2027-01-01T20:54:03Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "audio"
+   ],
+   "summary": "199 điểm, 32 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "m-hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate",
    "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
    "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
@@ -15,6 +73,23 @@
    ],
    "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single attacker can put AI agents to work for days for as little as $30. In most cases,…",
    "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas-1200x678.png",
+   "video": null
+  },
+  {
+   "id": "ong-com-posts-3ypwxujy8wjmrtrgo-newer-claude-seems-more-willing-to-implement-user-tracking",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "date": "2027-01-01T16:38:30Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "289 điểm, 106 bình luận trên Hacker News.",
+   "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/3YpwxujY8wJmrtRgo/jjvjcbu7lxqijlyzmlkc",
    "video": null
   },
   {
@@ -52,7 +127,8 @@
    ],
    "summary": "166 điểm, 116 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "thereader-mitpress-mit-edu-silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
@@ -69,7 +145,8 @@
    ],
    "summary": "334 điểm, 261 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "er-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training",
@@ -92,6 +169,40 @@
    }
   },
   {
+   "id": "news-ycombinator-com-item-id-51147014",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "date": "2027-01-01T14:12:19Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "455 điểm, 414 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51146328",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "date": "2027-01-01T13:04:49Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "coding"
+   ],
+   "summary": "500 điểm, 992 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
+  },
+  {
    "id": "news-ycombinator-com-item-id-51145835",
    "title": "Tell HN: You can't ever change your Anthropic email",
    "url": "https://news.ycombinator.com/item?id=51145835",
@@ -106,7 +217,8 @@
    ],
    "summary": "381 điểm, 241 bình luận trên Hacker News.",
    "image": "",
-   "video": null
+   "video": null,
+   "tries": 1
   },
   {
    "id": "er-com-openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs",
@@ -158,7 +270,24 @@
    "summary": "156 điểm, 38 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
+  },
+  {
+   "id": "news-ycombinator-com-item-id-51140488",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "date": "2026-12-31T23:58:38Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "hn",
+   "platform": "Community",
+   "tier": "community",
+   "category": "Product Update",
+   "fields": [
+    "models"
+   ],
+   "summary": "156 điểm, 144 bình luận trên Hacker News.",
+   "image": "",
+   "video": null
   },
   {
    "id": "rg-content-article-honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
@@ -176,7 +305,7 @@
    "summary": "177 điểm, 127 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "news-ycombinator-com-item-id-51139409",
@@ -194,7 +323,7 @@
    "summary": "276 điểm, 170 bình luận trên Hacker News.",
    "image": "",
    "video": null,
-   "tries": 1
+   "tries": 2
   },
   {
    "id": "money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
@@ -422,6 +551,23 @@
     "type": "youtube",
     "id": "bkvr3OZtdRY"
    }
+  },
+  {
+   "id": "huggingface-co-riverai-org-river-1-base",
+   "title": "riverai-org/River-1-Base",
+   "url": "https://huggingface.co/riverai-org/River-1-Base",
+   "date": "2026-12-31T02:52:44Z",
+   "collected": "2027-01-02T06:35:25Z",
+   "source": "hf-trend",
+   "platform": "Hugging Face",
+   "tier": "community",
+   "category": "Open-source Release",
+   "fields": [
+    "models"
+   ],
+   "summary": "Model text-generation đang được quan tâm trên Hugging Face. 437 lượt thích, 15 lượt tải.",
+   "image": "",
+   "video": null
   },
   {
    "id": "youtube-com-watch-v-jl8tox4ixlq",
